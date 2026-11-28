@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">交付规格控制母版与实际文件验收</title>
+  <desc id="desc">四个阶段从去处确认、规格表、母版与派生到实际文件播放和回执。必要字段缺失或验收失败时回到确认，不发送文件。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L10 5L0 10Z" fill="#bf4f2a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="52" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / DELIVERY CONTROL / 01</text>
+  <text x="54" y="108" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="700">交付规格：先确认，再导出</text>
+  <text x="54" y="148" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18">规格表控制母版与派生版本；实际文件和回执决定能否交付。</text>
+
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="78" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">01 / CONFIRM</text>
+    <text x="78" y="286" fill="#171513" font-size="27" font-weight="700">确认去处</text>
+    <text x="78" y="330" fill="#6f675d" font-size="17">平台 · 客户 · 活动 · 归档</text>
+    <line x1="78" y1="352" x2="302" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <text x="78" y="387" fill="#171513" font-size="17">要求有来源</text>
+    <text x="78" y="417" fill="#171513" font-size="17">负责人有姓名</text>
+    <text x="78" y="447" fill="#171513" font-size="17">确认有日期</text>
+    <rect x="78" y="471" width="224" height="28" rx="6" fill="#f4f1eb"/>
+    <text x="90" y="491" fill="#6f675d" font-size="13">未知项写“待确认”</text>
+
+    <rect x="350" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="374" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">02 / SPECIFY</text>
+    <text x="374" y="286" fill="#171513" font-size="27" font-weight="700">写规格表</text>
+    <text x="374" y="330" fill="#6f675d" font-size="17">每个去处独立一行</text>
+    <line x1="374" y1="352" x2="598" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <text x="374" y="387" fill="#171513" font-size="17">画面：画幅 / 帧率</text>
+    <text x="374" y="417" fill="#171513" font-size="17">声音：声道 / 响度</text>
+    <text x="374" y="447" fill="#171513" font-size="17">文件：编码 / 色彩 / 字幕</text>
+    <rect x="374" y="471" width="224" height="28" rx="6" fill="#f4f1eb"/>
+    <text x="386" y="491" fill="#6f675d" font-size="13">必要字段不能留空</text>
+
+    <rect x="646" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="670" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">03 / DERIVE</text>
+    <text x="670" y="286" fill="#171513" font-size="27" font-weight="700">锁定再派生</text>
+    <text x="670" y="330" fill="#6f675d" font-size="17">母版不变，去处分版</text>
+    <line x1="670" y1="352" x2="894" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <rect x="670" y="378" width="224" height="52" rx="8" fill="#171513"/>
+    <text x="782" y="410" text-anchor="middle" fill="#fffdf8" font-size="18" font-weight="700">唯一母版</text>
+    <path d="M782 430V448M722 448H842" fill="none" stroke="#bf4f2a" stroke-width="2"/>
+    <rect x="670" y="448" width="104" height="34" rx="6" fill="#fffdf8" stroke="#bf4f2a"/>
+    <rect x="790" y="448" width="104" height="34" rx="6" fill="#fffdf8" stroke="#bf4f2a"/>
+    <text x="722" y="471" text-anchor="middle" fill="#171513" font-size="14">平台版</text>
+    <text x="842" y="471" text-anchor="middle" fill="#171513" font-size="14">竖版</text>
+    <text x="670" y="503" fill="#6f675d" font-size="13">不覆盖已发出的版本</text>
+
+    <rect x="942" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="966" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">04 / VERIFY</text>
+    <text x="966" y="286" fill="#171513" font-size="27" font-weight="700">验收实际文件</text>
+    <text x="966" y="330" fill="#6f675d" font-size="17">预览正常不等于通过</text>
+    <line x1="966" y1="352" x2="1190" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <text x="966" y="387" fill="#171513" font-size="17">重新读取文件参数</text>
+    <text x="966" y="417" fill="#171513" font-size="17">目标设备完整播放</text>
+    <text x="966" y="447" fill="#171513" font-size="17">取得接收方回执</text>
+    <rect x="966" y="471" width="224" height="28" rx="6" fill="#f4f1eb"/>
+    <text x="978" y="491" fill="#6f675d" font-size="13">平台处理版也要播放</text>
+
+    <path d="M326 360H344M622 360H640M918 360H936" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="54" y="560" width="1160" height="98" rx="14" fill="#171513"/>
+  <rect x="54" y="560" width="182" height="98" rx="14" fill="#bf4f2a"/>
+  <text x="145" y="602" text-anchor="middle" fill="#fffdf8" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">DECISION</text>
+  <text x="145" y="632" text-anchor="middle" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700">缺字段或未通过？</text>
+  <text x="270" y="601" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">回到规格确认，不用记忆补空</text>
+  <text x="270" y="634" fill="#d8d0c3" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="16">失败项修复后重新核对并复播；回执齐全才关闭交付。</text>
+  <path d="M1078 518V548" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="54" y="692" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">ORIGINAL TVCN EXPLANATORY DIAGRAM · NOT A TEST RESULT</text>
+  <text x="1226" y="692" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">最终对象：接收方打开的文件</text>
+</svg>

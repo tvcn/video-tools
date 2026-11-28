@@ -51,47 +51,146 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>购买 NAS/RAID：吞吐、重建与噪声</span></div>
-    <header class="article-hero"><p class="eyebrow">工具 / 购买指南</p><h1>购买 NAS/RAID：吞吐、重建与噪声</h1><p class="article-deck">NAS 不是“插上就安全”。RAID 不是备份；重建期间性能会掉，劵盘/静音/功耗都会影响工作室。先算吞吐和重建时间。</p><div class="article-meta"><span>3 分钟阅读 · 进阶</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先判断：你缺的是哪一环</a></li><li><a href="#section-2">测试口径：可复现，不写假跑分</a></li><li><a href="#section-3">价格带：先看总拥有成本</a></li><li><a href="#section-4">替代与升级：别在错误的轴上加钱</a></li><li><a href="#section-5">购买执行：带片子去，不带参数去</a></li><li><a href="#section-6">验收</a></li><li><a href="#section-7">参考与延伸阅读</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">工具 / 购买指南</p><h1>购买 NAS/RAID：吞吐、重建与噪声</h1><p class="article-deck">NAS 不是“插上就安全”。RAID 不是备份；重建期间性能会掉，劵盘/静音/功耗都会影响工作室。先算吞吐和重建时间。</p><div class="article-meta"><span>5 分钟阅读 · 进阶</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">完整例子</a></li><li><a href="#section-5">失败与修复</a></li><li><a href="#section-6">可复用产出</a></li><li><a href="#section-7">先判断：你缺的是哪一环</a></li><li><a href="#section-8">测试口径：可复现，不写假跑分</a></li><li><a href="#section-9">价格带：先看总拥有成本</a></li><li><a href="#section-10">替代与升级：别在错误的轴上加钱</a></li><li><a href="#section-11">购买执行：带片子去，不带参数去</a></li><li><a href="#section-12">验收</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
     
     
-    <article class="article-body"><h2 id="section-1">先判断：你缺的是哪一环</h2>
+    <article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="buy-nas-raid-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/buy-nas-raid.svg" width="1280" height="720" alt="购买 NAS/RAID：吞吐、重建与噪声 检查图：条件、通过线与记录">
+  <figcaption>从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>任务：用一次可复现检查，把「购买 NAS/RAID：吞吐、重建与噪声」从参数表变成能放进项目采购单的结论。</p>
+<p>结论：NAS 不是“插上就安全”。RAID 不是备份；重建期间性能会掉，劵盘/静音/功耗都会影响工作室。先算吞吐和重建时间。 先确认真实配置与使用条件，再按检查表逐项打勾；任何一项不过，都不要因为标价或参数漂亮而下单。</p>
+<h2 id="section-3">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>使用场景</td>
+<td>本页适合清单：见原文</td>
+<td>场景不匹配时不要套用</td>
+</tr>
+<tr>
+<td>现场条件</td>
+<td>本页测试口径与检查表</td>
+<td>条件变化时结论可能失效</td>
+</tr>
+<tr>
+<td>预算与供货</td>
+<td>价格带、发票与保修</td>
+<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+</tr>
+</tbody>
+</table>
+<p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p>
+<h2 id="section-4">完整例子</h2>
+<p>条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>通过线</th>
+<th>记录方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>吞吐</td>
+<td>10GbE 持续 500MB/s+</td>
+<td>100GB 拷贝</td>
+</tr>
+<tr>
+<td>重建</td>
+<td>重建时间可接受，期间可工作</td>
+<td>拔盘测试</td>
+</tr>
+<tr>
+<td>RAID</td>
+<td>RAID5/6 + 热备</td>
+<td>配置检查</td>
+</tr>
+<tr>
+<td>噪声</td>
+<td>1 米不影响录音/工作</td>
+<td>实测</td>
+</tr>
+<tr>
+<td>供电</td>
+<td>UPS 撑过短断电</td>
+<td>断电测试</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。</p>
+<h2 id="section-5">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>买回来才发现不适用</td>
+<td>场景与检查条件没有先对齐</td>
+<td>先按适用条件重选品类，再回到检查表</td>
+</tr>
+<tr>
+<td>现场表现与参数不一致</td>
+<td>只看标称参数，没有做同条件试拍</td>
+<td>用本页测试口径复做一次</td>
+</tr>
+<tr>
+<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+<td>价格、供货或版本变化</td>
+<td>记录报价日期、序列号与保修，必要时换渠道</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-6">可复用产出</h2>
+<p><a href="../../assets/templates/buy-nas-raid-record.zh.md" download>下载购买 NAS/RAID：吞吐、重建与噪声检查记录模板（Markdown）</a></p>
+<p>模板包含条件表、逐项检查、失败记录与验收栏；每次采购复制一份，只记录可观察事实。</p>
+<h2 id="section-7">先判断：你缺的是哪一环</h2>
 <p>先算并发：几个人同时剪 4K？10GbE 是底线，1GbE 只能做归档。RAID 5 适合 4 盘以上但重建慢，RAID 6 更稳；RAID 不是备份，必须再有一份异地/离线。硬盘噪声和散热要按工作室环境算。</p>
 <p><strong>适合：</strong></p>
 <ul><li>多机位/多编辑协作</li><li>长期项目归档</li><li>需要集中备份</li></ul>
 <p><strong>不适合：</strong></p>
 <ul><li>单机位轻量</li><li>把 RAID 当唯一备份</li><li>没有 UPS/运维</li></ul>
-<h2 id="section-2">测试口径：可复现，不写假跑分</h2>
+<h2 id="section-8">测试口径：可复现，不写假跑分</h2>
 <p>用 10GbE 拷 100GB 大文件，记录持续速度；拔一块盘看重建时间与性能下降；在工作室 1 米处听噪声；断电一次看 UPS 是否撑住。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>吞吐</td><td>10GbE 持续 500MB/s+</td><td>100GB 拷贝</td></tr><tr><td>重建</td><td>重建时间可接受，期间可工作</td><td>拔盘测试</td></tr><tr><td>RAID</td><td>RAID5/6 + 热备</td><td>配置检查</td></tr><tr><td>噪声</td><td>1 米不影响录音/工作</td><td>实测</td></tr><tr><td>供电</td><td>UPS 撑过短断电</td><td>断电测试</td></tr></tbody></table></div>
-<h2 id="section-3">价格带：先看总拥有成本</h2>
+<h2 id="section-9">价格带：先看总拥有成本</h2>
 <p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。以下按“能完成一类真实项目”的最低配置分档，不是入门玩具价。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>3,000–8,000</td><td>2 盘位 NAS + 2×8TB</td><td>吞吐/冗余有限</td></tr><tr><td>主力</td><td>8,000–20,000</td><td>4–6 盘位 + 10GbE + RAID5</td><td>硬盘另算</td></tr><tr><td>进阶</td><td>20,000–60,000</td><td>8+ 盘位、RAID6、UPS、异地</td><td>运维/电费</td></tr></tbody></table></div>
 <p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p>
-<h2 id="section-4">替代与升级：别在错误的轴上加钱</h2>
+<h2 id="section-10">替代与升级：别在错误的轴上加钱</h2>
 <ul><li>DAS + 双备份</li><li>云备份 + 本地盘</li><li>租后期存储</li></ul>
-<h2 id="section-5">购买执行：带片子去，不带参数去</h2>
+<h2 id="section-11">购买执行：带片子去，不带参数去</h2>
 <p>下单前按顺序做一遍；任何一步失败，都不要用“后期能修”说服自己。</p>
 <ol><li>算并发编辑人数</li><li>10GbE 拷 100GB</li><li>拔盘测重建</li><li>1 米听噪声</li><li>断电测 UPS</li></ol>
-<h2 id="section-6">验收</h2>
+<h2 id="section-12">验收</h2>
 <ul><li>10GbE 持续 500MB/s+。</li><li>重建期间可工作。</li><li>RAID5/6 + 热备。</li><li>1 米噪声可接受。</li><li>UPS 撑过短断电。</li><li>另有异地/离线备份。</li></ul>
 
 <blockquote>
 <p>意图分工：本页负责「购买 NAS/RAID：吞吐、重建与噪声」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
-    <img src="../../assets/notes/buy-nas-raid.svg" alt="购买 NAS/RAID 专题图解" loading="lazy" decoding="async" width="1280" height="720">
-    <figcaption><span>示意：吞吐、重建、RAID、噪声、供电，五项决定它能不能在工作室长期工作。</span><span class="mono">TVCN 专题图解 / 非现场照片</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / NAS</div><h3 class="diagram-title">NAS/RAID 五项检查</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/buy-nas-raid-steps.svg" alt="购买 NAS/RAID 专题图解" loading="lazy" decoding="async" width="1280" height="720"></div>
-    
-    <figcaption>示意：吞吐、重建、RAID、噪声、供电，五项决定它能不能在工作室长期工作。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure>
+<!-- INTENT_SCOPE --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
     
     
     <aside class="article-credit">
-    <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-22</span></div>
+    <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
     <div class="article-credit-grid">
       <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
       <div><b>复核环境</b><p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p></div>
@@ -103,7 +202,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-7">参考与延伸阅读</h2>
+<h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 <li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「测试口径：可复现，不写假跑分」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -117,7 +216,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

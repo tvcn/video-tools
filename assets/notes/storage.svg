@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">素材备份放行流程</title>
+  <desc id="desc">素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡；任一失败则保留原卡并重做副本。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16243a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#77e0d2"/>
+    </marker>
+    <style>
+      .title{font:700 38px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#f5f7fb}
+      .sub{font:400 20px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#aebbd0}
+      .head{font:700 24px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#f5f7fb}
+      .body{font:400 19px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#dce5f2}
+      .small{font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#aebbd0}
+      .accent{font:700 21px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#77e0d2}
+      .warn{font:700 21px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#ffd27a}
+      .flow{fill:none;stroke:#77e0d2;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="60" y="48" width="8" height="70" rx="4" fill="#77e0d2"/>
+  <text x="88" y="83" class="title">素材管理：先证明备份可用，再格式化</text>
+  <text x="88" y="116" class="sub">三份保留副本 · 两种介质 · 一份异地</text>
+
+  <rect x="60" y="286" width="230" height="124" rx="18" fill="#21304a" stroke="#71829e" stroke-width="2"/>
+  <text x="175" y="328" text-anchor="middle" class="head">素材卡</text>
+  <text x="175" y="363" text-anchor="middle" class="body">转移期间保留</text>
+  <text x="175" y="391" text-anchor="middle" class="small">未放行不清空</text>
+  <path d="M290 348 H350" class="flow"/>
+
+  <path d="M350 348 H375 V200 H400 M375 348 H400 M375 348 V496 H400" fill="none" stroke="#77e0d2" stroke-width="3"/>
+  <path d="M390 200 H400 M390 348 H400 M390 496 H400" class="flow"/>
+
+  <rect x="400" y="150" width="300" height="100" rx="18" fill="#162b38" stroke="#77e0d2" stroke-width="2"/>
+  <text x="430" y="190" class="head">工作盘</text>
+  <text x="430" y="224" class="body">用于剪辑，不作为唯一副本</text>
+  <rect x="400" y="298" width="300" height="100" rx="18" fill="#162b38" stroke="#77e0d2" stroke-width="2"/>
+  <text x="430" y="338" class="head">离线盘</text>
+  <text x="430" y="372" class="body">断开存放，独立故障域</text>
+  <rect x="400" y="446" width="300" height="100" rx="18" fill="#162b38" stroke="#77e0d2" stroke-width="2"/>
+  <text x="430" y="486" class="head">异地盘或云副本</text>
+  <text x="430" y="520" class="body">不在拍摄现场长期连接</text>
+
+  <path d="M700 200 H770 V348 H830 M700 348 H830 M700 496 H770 V348" fill="none" stroke="#77e0d2" stroke-width="3"/>
+  <path d="M812 348 H830" class="flow"/>
+
+  <rect x="830" y="190" width="390" height="316" rx="22" fill="#101b2c" stroke="#ffd27a" stroke-width="3"/>
+  <text x="1025" y="238" text-anchor="middle" class="warn">放行门</text>
+  <line x1="860" y1="258" x2="1190" y2="258" stroke="#34445e" stroke-width="2"/>
+  <circle cx="872" cy="298" r="12" fill="#77e0d2"/>
+  <text x="872" y="304" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0b1220">1</text>
+  <text x="900" y="292" class="head">校验通过</text>
+  <text x="900" y="323" class="body">校验值，或文件数与总大小</text>
+  <circle cx="872" cy="374" r="12" fill="#77e0d2"/>
+  <text x="872" y="380" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0b1220">2</text>
+  <text x="900" y="368" class="head">恢复通过</text>
+  <text x="900" y="399" class="body">从备份盘取出样本并完整播放</text>
+  <rect x="860" y="432" width="330" height="48" rx="12" fill="#173b36"/>
+  <text x="1025" y="463" text-anchor="middle" class="accent">两项都通过 → 签字后格式化</text>
+
+  <rect x="60" y="590" width="560" height="76" rx="16" fill="#2a2028" stroke="#fb7185" stroke-width="2"/>
+  <text x="88" y="624" class="warn">任一失败</text>
+  <text x="88" y="652" class="body">保留原卡，重新复制并复验</text>
+  <rect x="650" y="590" width="570" height="76" rx="16" fill="#173b36" stroke="#77e0d2" stroke-width="2"/>
+  <text x="678" y="624" class="accent">全部通过</text>
+  <text x="678" y="652" class="body">记录校验、恢复、负责人和放行时间</text>
+</svg>

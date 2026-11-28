@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>Aspect Ratio Calculator: Crop and Safe Area · TVCN</title>
-<meta name="description" content="Calculate effective pixels after crop, then safe area; vertical is not a horizontal crop.">
+<meta name="description" content="Cropping 3840×2160 to 9:16 keeps 1215×2160 and about 31.64 percent of the pixels; check delivery resolution first, then subject, action and subtitle safety sepa">
 
 <meta name="author" content="TVCN Tools Desk">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Aspect Ratio Calculator: Crop and Safe Area · TVCN">
-<meta property="og:description" content="Calculate effective pixels after crop, then safe area; vertical is not a horizontal crop.">
+<meta property="og:description" content="Cropping 3840×2160 to 9:16 keeps 1215×2160 and about 31.64 percent of the pixels; check delivery resolution first, then subject, action and subtitle safety sepa">
 <meta property="og:url" content="https://tools.tvcn.org/en/article/aspect-calculator/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="Aspect Ratio Calculator: Crop and Safe Area">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Aspect Ratio Calculator: Crop and Safe Area · TVCN">
-<meta name="twitter:description" content="Calculate effective pixels after crop, then safe area; vertical is not a horizontal crop.">
+<meta name="twitter:description" content="Cropping 3840×2160 to 9:16 keeps 1215×2160 and about 31.64 percent of the pixels; check delivery resolution first, then subject, action and subtitle safety sepa">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="Aspect Ratio Calculator: Crop and Safe Area">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Aspect Ratio Calculator: Crop and Safe Area","description":"Calculate effective pixels after crop, then safe area; vertical is not a horizontal crop.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/aspect-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Aspect Ratio Calculator: Crop and Safe Area","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/aspect-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Aspect Ratio Calculator: Crop and Safe Area","item":"https://tools.tvcn.org/en/article/aspect-calculator/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Aspect Ratio Calculator: Crop and Safe Area","description":"Cropping 3840×2160 to 9:16 keeps 1215×2160 and about 31.64 percent of the pixels; check delivery resolution first, then subject, action and subtitle safety sepa","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/aspect-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Aspect Ratio Calculator: Crop and Safe Area","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/aspect-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Aspect Ratio Calculator: Crop and Safe Area","item":"https://tools.tvcn.org/en/article/aspect-calculator/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,44 +51,282 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Aspect Ratio Calculator: Crop and Safe Area</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Calculator</p><h1>Aspect Ratio Calculator: Crop and Safe Area</h1><p class="article-deck">Calculate effective pixels after crop, then safe area; vertical is not a horizontal crop.</p><div class="article-meta"><span>4 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Formula and safe area</a></li><li><a href="#section-2">Three common conversions</a></li><li><a href="#section-3">Limits</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-7">Aspect-ratio crop calculator</a></li><li><a href="#section-8">Alternative</a></li><li><a href="#section-9">60-second test</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Calculator</p><h1>Aspect Ratio Calculator: Crop and Safe Area</h1><p class="article-deck">Cropping 3840×2160 to 9:16 keeps 1215×2160 and about 31.64 percent of the pixels; check delivery resolution first, then subject, action and subtitle safety separately.</p><div class="article-meta"><span>10 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Aspect-ratio crop calculator</a></li><li><a href="#section-4">When to use it</a></li><li><a href="#section-5">How to do it</a></li><li><a href="#section-6">Worked example</a></li><li><a href="#section-7">Decision table</a></li><li><a href="#section-8">Failures and fixes</a></li><li><a href="#section-9">Acceptance checklist</a></li><li><a href="#section-10">Reusable output</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>Aspect ratio = width ÷ height . Cropping 16:9 to 9:16 keeps width = original height × 9 ÷ 16; a 3840×2160 frame becomes 1215×2160, losing about 1312 pixels on each side.</p>
+<article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="aspect-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/aspect-calculator-en.svg" width="1280" height="720" alt="A 3840×2160 16:9 source cropped maximally to 9:16 keeps 1215×2160 and removes about 1312.5 pixels per side; subject and subtitle safety still need a separate delivery check">
+  <figcaption>Compare the source on the left, the 1215×2160 maximum retained frame in the middle and the delivery check on the right: geometric crop answers whether pixels fit, not whether the subject is safe. Position the crop, then inspect action and subtitles in the target preview. Original TVCN explanatory diagram, not a platform safe-area specification. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-1">Formula and safe area</h2><p>Aspect ratio = <strong>width ÷ height</strong>. Cropping 16:9 to 9:16 keeps width = original height × 9 ÷ 16; a 3840×2160 frame becomes 1215×2160, losing about 1312 pixels on each side.</p><h2 id="section-2">Three common conversions</h2><ul><li>16:9 → 1:1: keep 2160×2160, lose 840 pixels each side.</li><li>16:9 → 4:5: keep 1728×2160, lose 1056 each side.</li><li>When shooting 9:16, keep the subject inside the central 1080-wide safe area.</li></ul><h2 id="section-3">Limits</h2><p>A crop is not a recomposition; action and subtitles must stay inside the safe area. Platforms crop again, so check the platform preview before delivery.</p></section>
-<section><h2 id="section-4">On set</h2><p>4K 16:9 cropped to 9:16 leaves about 1215×2160. Confirm the pixels are enough and redraw safe areas per platform.</p></section>
-<section><h2 id="section-5">Do this</h2><p>An aspect-ratio calculator first computes effective pixels after crop, then the safe area; vertical is not just cropping the sides.</p><ol><li>4K 16:9 cropped to 9:16 leaves about 1215×2160.</li><li>Confirm the pixel count is enough.</li><li>Redraw the safe area for the platform.</li></ol></section>
-<section><h2 id="section-6">Avoid</h2><p>Do not crop landscape into vertical blindly; effective pixels halve and close-ups soften.</p></section>
+<h2 id="section-2">Start with the answer</h2>
+<p>The task is to turn an aspect ratio into explicit retained pixels, then decide whether that version can be delivered. The default teaching source is <strong>3840×2160 (16:9)</strong> and the target is <strong>9:16</strong>. Because the source is wider, the maximum crop keeps <strong>1215×2160</strong>, only about <strong>31.64%</strong> of the original pixels, removing about 1312.5 pixels from each side when centred.</p>
+<p>1215×2160 is a geometric maximum, not safe composition. The subject may stand on a removed side, action may leave the frame and subtitles may sit under platform controls. Check delivery pixels first, then determine crop position, subject and action margin, and subtitle safe area separately in the target preview.</p>
 <section class="calc-widget" data-calculator="aspect-calculator">
-<h2 id="section-7">Aspect-ratio crop calculator</h2>
+<h2 id="section-3">Aspect-ratio crop calculator</h2>
 <p class="calc-lede">Finds the largest crop at the target ratio and reports kept pixels and crop percentage.</p>
 <div class="calc-grid"><label class="calc-field"><span>Source width (px)</span><input type="number" inputmode="decimal" data-calc="width" data-default="3840" value="3840" step="1" min="1"></label><label class="calc-field"><span>Source height (px)</span><input type="number" inputmode="decimal" data-calc="height" data-default="2160" value="2160" step="1" min="1"></label><label class="calc-field"><span>Target ratio</span><select data-calc="ratio" data-default="9:16"><option value="1:1">1:1 square</option><option value="4:5">4:5 vertical</option><option value="9:16" selected>9:16 full screen</option><option value="16:9">16:9 horizontal</option><option value="2.35:1">2.35:1 widescreen</option></select></label></div>
 <div class="calc-output" aria-live="polite"><strong data-out="result">Crop —</strong><span data-out="detail">Protect the subject first, then trim edges; do not center-crop blindly.</span></div>
 <div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
 <p class="calc-formula">Compare source and target ratios: if wider, crop width; if taller, crop height. Keep the other axis.</p>
 <noscript><p class="calc-noscript">With JavaScript off: 3840×2160 to 9:16 keeps 1215×2160.</p></noscript>
-</section>
-<script src="/assets/calculators.js" defer></script>
-<section><p><strong>Boundary</strong></p><p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p></section>
-<section><h2 id="section-8">Alternative</h2><p>If “4K 16:9 cropped to 9:16 leaves about 1215×2160.” is not the main problem, start with the basic move behind “Confirm the pixel count is enough.”. Upgrade only after both hold.</p></section>
-<section><h2 id="section-9">60-second test</h2><p>Run a 60-second test with the gear you own, focused on “4K 16:9 cropped to 9:16 leaves about 1215×2160.”, and record one number. If the number does not change, do not add budget.</p></section>
-<h2 id="section-10">Check</h2>
-<ul><li>Cropped effective pixels are numeric, about 1215×2160.</li><li>Pixels meet delivery needs without upscaling.</li><li>The safe area is redrawn for vertical platforms, not reused from landscape.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/aspect-calculator.svg" alt="Editorial cover for Aspect Ratio Calculator: Crop and Safe Area" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/aspect-calculator-steps.svg" alt="Structure diagram for Aspect Ratio Calculator: Crop and Safe Area." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “4K 16:9 cropped to 9:16 leaves about 1215×2160.” and “Confirm the pixel count is enough.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
+</section><script src="../../../assets/calculators.js" defer></script>
 
-
+<h2 id="section-4">When to use it</h2>
+<table>
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm it</th>
+<th>Common mistake or limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source 3840×2160</td>
+<td>Source-file properties, camera specification or timeline information</td>
+<td>Treating proxy resolution as the master size</td>
+</tr>
+<tr>
+<td>Target ratio 9:16</td>
+<td>Delivery list or project brief</td>
+<td>Replacing an explicit ratio with “vertical”</td>
+</tr>
+<tr>
+<td>Target pixels and frame rate</td>
+<td>Recipient's current written specification</td>
+<td>Assuming matching ratios mean matching delivery settings</td>
+</tr>
+<tr>
+<td>Pixel aspect and display ratio</td>
+<td>Source interpretation and editing/encoding settings</td>
+<td>Ignoring non-square pixels or misinterpreting them</td>
+</tr>
+<tr>
+<td>Subject and action range</td>
+<td>Full-clip playback, rehearsal marks and storyboard</td>
+<td>Locking the crop from a poster frame or first frame</td>
+</tr>
+<tr>
+<td>Subtitle and interface occlusion</td>
+<td>Target platform preview and subtitle safe-area guidance</td>
+<td>Treating everything inside the frame as safe for subtitles</td>
+</tr>
+<tr>
+<td>Source crop, stabilization and anamorphic state</td>
+<td>Lens metadata, camera modes and effects stack</td>
+<td>Blindly cropping footage that is already cropped or transformed</td>
+</tr>
+</tbody>
+</table>
+<p>Use it to compare inscribed square, 4:5 and 9:16 crops from landscape masters and to identify pixel shortages early. It does not choose a creative crop position or simulate distortion, optical anamorphic processing, stabilization loss, secondary platform crop or subtitle readability; each needs a target-image check.</p>
+<h2 id="section-5">How to do it</h2>
+<ol>
+<li>Confirm effective source width and height from file properties, excluding proxies, display scaling and borders; record 3840×2160 here.</li>
+<li>Write target ratio and target pixels from the delivery list. Treat 9:16 as the geometric target and 1080×1920 as a separately declared teaching delivery assumption.</li>
+<li>Compare source ratio 3840÷2160 with target ratio 9÷16. The source is wider, so keep height and crop width.</li>
+<li>Keep 2160 height and calculate 2160×9÷16 = 1215 width; record the widget's integer result as 1215×2160.</li>
+<li>Recalculate total crop and retained pixel share instead of describing the result as “half the height” or a small side trim.</li>
+<li>Play the complete action and position the horizontal crop window so the subject, hands, props and critical eyeline survive the full movement.</li>
+<li>Check the target pixels for downscaling. Here 1215×2160 to 1080×1920 is proportional downscaling, but actual encoding quality still needs review.</li>
+<li>Overlay target subtitle and interface-occlusion previews, inspect line breaks, safe areas and possible secondary crop, then export a sample for sign-off.</li>
+</ol>
+<p>Geometry comes before content because enough pixels do not prove a usable composition. Content comes before delivery because a correct ratio does not prove that action or text survives. Record them separately so repositioning a crop does not require recalculating the ratio, while changing the ratio requires reviewing the full action again.</p>
+<h2 id="section-6">Worked example</h2>
+<p>Conditions: all values are teaching assumptions. A 3840×2160, 16:9, square-pixel source with no additional in-camera crop; target ratio 9:16, with 1080×1920 used separately as a teaching delivery size. No real footage or platform interface was tested.</p>
+<h3>Full substitution</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Calculation or action</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Source ratio = 3840 ÷ 2160</td>
+<td>≈ 1.7778, or 16:9</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Target ratio = 9 ÷ 16</td>
+<td>0.5625, or 9:16</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Source ratio &gt; target ratio, so keep height and crop width</td>
+<td>Retained height 2160px</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Retained width = 2160 × 9 ÷ 16</td>
+<td>1215px; rounded result 1215×2160</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Total horizontal crop = 3840 − 1215</td>
+<td>2625px; about 1312.5px per side when centred</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Retained pixels = 1215 × 2160</td>
+<td>2,624,400px</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Retained share = 2,624,400 ÷ (3840 × 2160)</td>
+<td>≈ 31.64%; about 68.36% removed</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Compare with 1080×1920</td>
+<td>Proportional reduction of about 88.89%; not a safe-composition pass</td>
+</tr>
+</tbody>
+</table>
+<p>Final decision: the geometric crop has enough pixels to reduce to 1080×1920, but do not lock a centred crop yet. Position it after reviewing the full action. If the critical subject cannot be retained, shoot natively vertical, reblock the shot or design a dedicated vertical version rather than enlarging a cropped area.</p>
+<h2 id="section-7">Decision table</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>First action</th>
+<th>Alternative</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Retained pixels meet delivery size</td>
+<td>Continue with action and subtitle checks</td>
+<td>Export a target-aspect sample</td>
+<td>Actual file matches target resolution</td>
+</tr>
+<tr>
+<td>Subject falls outside the maximum crop</td>
+<td>Move the crop window and recompose if needed</td>
+<td>Shoot natively vertical or design a separate version</td>
+<td>Full action and critical props remain visible</td>
+</tr>
+<tr>
+<td>Subject fits but action leaves the frame</td>
+<td>Reduce subject size or lengthen the shot</td>
+<td>Deliver a wider ratio</td>
+<td>Maximum action range passes preview</td>
+</tr>
+<tr>
+<td>1215×2160 must enlarge to 2160×3840</td>
+<td>Prefer a smaller delivery size or reshoot</td>
+<td>Accept enlargement and inspect the result</td>
+<td>Target-size detail passes actual viewing</td>
+</tr>
+<tr>
+<td>Platform may crop again</td>
+<td>Redraw safe areas from the current preview</td>
+<td>Submit a conservative-safe-area version</td>
+<td>Subject and subtitles survive interface states</td>
+</tr>
+<tr>
+<td>Source already has stabilization or in-camera crop</td>
+<td>Recalculate with effective post-effect pixels</td>
+<td>Export an uncropped master with effects disabled</td>
+<td>Effective dimensions match the effects stack</td>
+</tr>
+<tr>
+<td>Horizontal subtitles become too long vertically</td>
+<td>Reflow lines and reposition them</td>
+<td>Shorten the translation or make a subtitle-specific version</td>
+<td>Target-aspect text remains readable and avoids the subject</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">Failures and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Actual cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Calculator result is treated as a safe area</td>
+<td>Maximum inscribed crop describes only geometry</td>
+<td>Record subject, action, subtitle and interface ranges separately</td>
+</tr>
+<tr>
+<td>Landscape-to-vertical crop shows half a person</td>
+<td>Centre cropping was not positioned for the content</td>
+<td>Move the window per shot or reshoot</td>
+</tr>
+<tr>
+<td>Retained pixels display about 32%</td>
+<td>A 16:9 frame has much more area than an inscribed 9:16 frame</td>
+<td>Verify 1215×2160 and 2,624,400px instead of calling it an error</td>
+</tr>
+<tr>
+<td>Each side is recorded as 1312px</td>
+<td>The 0.5px rounding difference was ignored</td>
+<td>Record 1312.5px theoretical crop and the implementation's pixel-alignment rule</td>
+</tr>
+<tr>
+<td>Ratio is correct but the image stretches</td>
+<td>Output ratio differs or pixel aspect is interpreted incorrectly</td>
+<td>Scale proportionally and inspect source, sequence and output pixel aspect</td>
+</tr>
+<tr>
+<td>Preview passes but the published version crops</td>
+<td>The target region/version interface preview was not used</td>
+<td>Redraw safe areas from the current preview and export a test</td>
+</tr>
+<tr>
+<td>Enlarged detail remains unacceptable</td>
+<td>1215×2160 is insufficient for the higher output size</td>
+<td>Use a higher-resolution source, native vertical capture or a smaller delivery</td>
+</tr>
+</tbody>
+</table>
+<h3>Avoid</h3>
+<p>Do not call the maximum crop safe composition. Do not decide a whole shot from one still. Do not ignore proxies or in-camera crop. Do not stretch non-proportionally to fill a ratio. Do not promise subtitle safety without the target preview.</p>
+<h2 id="section-9">Acceptance checklist</h2>
+<ul>
+<li>[ ] Effective source size is confirmed as 3840×2160 with proxies, display scaling and extra crop excluded.</li>
+<li>[ ] Target 9:16 and delivery pixels are recorded separately; 1080×1920 is labelled as a teaching assumption.</li>
+<li>[ ] Ratio comparison is correct and the rounded retained size is reproducible as 1215×2160.</li>
+<li>[ ] Total horizontal crop is 2625px and centred crop is about 1312.5px per side.</li>
+<li>[ ] Retained pixels are 2,624,400, about 31.64%, with about 68.36% removed rather than a vague “half.”</li>
+<li>[ ] Crop position follows full action; subject, hands, props and critical eyeline remain visible.</li>
+<li>[ ] Subtitles, interface occlusion and possible secondary crop are checked in the target aspect.</li>
+<li>[ ] Exported sample size, ratio and appearance pass review; the example is not presented as platform guidance.</li>
+</ul>
+<h2 id="section-10">Reusable output</h2>
+<p><a href="../../../assets/templates/aspect-calculator-record.en.md" download>Download the aspect-conversion and safe-composition record template (Markdown)</a></p>
+<p>The template covers effective source size, target ratio, retained pixels, crop position, full action range, subtitle safe area and export review. Add a row for each shot or version and retain the earlier crop position for rollback.</p>
+<h2 id="section-11">Limits</h2>
+<ul>
+<li>The calculator finds the largest integer-inscribed crop at the target ratio; it does not choose a creative position or prove subject, action, subtitle or platform-interface safety.</li>
+<li>3840×2160, 9:16 and 1080×1920 are teaching assumptions. This page contains no real-footage, platform-preview or sharpness test.</li>
+<li>The model does not handle pixel aspect ratio, anamorphic lenses, stabilization, additional crop, secondary crop or non-proportional output; inspect the real file and effects stack.</li>
+<li>Final acceptance uses the target delivery file, target-aspect playback and recipient preview; sufficient maximum pixels are only one condition.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
-<div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
+<div><b>Known failure</b><p>Known limits: maximum inscribed crop ignores subject position, action margin, subtitles, secondary platform crop, pixel aspect ratio, anamorphic processing and output scaling. Integer rounding can also create small differences in retained proportions.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-11">Experience note</h2>
-<p>Experience note:This page documents the parameter limits of “Aspect Ratio Calculator: Crop and Safe Area”, drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.</p></aside>
+<h2 id="section-12">Experience note</h2>
+<p>Experience note: This page provides transparent ratio comparison, pixel recalculation and composition-check methods. It does not use real footage, a platform preview or a sharpness test as evidence. 3840×2160, 9:16 and 1080×1920 are teaching assumptions; 1215×2160, 31.64% and side crop are recalculated from the stated geometry and are not platform safe-area guidance. Use it for landscape-master crop comparison and pre-delivery checks, not to establish universal safe areas, replace creative composition, certify platform compliance or prove enlarged image quality. Final acceptance uses the target file, full action and recipient preview.</p></aside>
 <div class="related"><a href="/article/audio-interface/">Audio Interface: Inputs and Gain <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/audio-noise-fix/">Audio Noise Fix: Start With the Room <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </main>
@@ -96,7 +334,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>

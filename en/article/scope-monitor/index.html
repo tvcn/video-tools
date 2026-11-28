@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>Scope Monitor: Exposure and Color Together · TVCN</title>
-<meta name="description" content="A scope monitor shows exposure and color together; a histogram alone misses skin drift.">
+<meta name="description" content="Lock the model, connection, format, color space and signal range first. Then use waveform for levels and vectorscope for casts, with decision tables, test steps">
 
 <meta name="author" content="TVCN Tools Desk">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Scope Monitor: Exposure and Color Together · TVCN">
-<meta property="og:description" content="A scope monitor shows exposure and color together; a histogram alone misses skin drift.">
+<meta property="og:description" content="Lock the model, connection, format, color space and signal range first. Then use waveform for levels and vectorscope for casts, with decision tables, test steps">
 <meta property="og:url" content="https://tools.tvcn.org/en/article/scope-monitor/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="Scope Monitor: Exposure and Color Together">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Scope Monitor: Exposure and Color Together · TVCN">
-<meta name="twitter:description" content="A scope monitor shows exposure and color together; a histogram alone misses skin drift.">
+<meta name="twitter:description" content="Lock the model, connection, format, color space and signal range first. Then use waveform for levels and vectorscope for casts, with decision tables, test steps">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="Scope Monitor: Exposure and Color Together">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Scope Monitor: Exposure and Color Together","description":"A scope monitor shows exposure and color together; a histogram alone misses skin drift.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/scope-monitor/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Scope Monitor: Exposure and Color Together","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/scope-monitor/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Scope Monitor: Exposure and Color Together","item":"https://tools.tvcn.org/en/article/scope-monitor/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Scope Monitor: Exposure and Color Together","description":"Lock the model, connection, format, color space and signal range first. Then use waveform for levels and vectorscope for casts, with decision tables, test steps","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/scope-monitor/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Scope Monitor: Exposure and Color Together","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/scope-monitor/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Scope Monitor: Exposure and Color Together","item":"https://tools.tvcn.org/en/article/scope-monitor/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,22 +51,403 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Scope Monitor: Exposure and Color Together</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Scope Monitor: Exposure and Color Together</h1><p class="article-deck">A scope monitor shows exposure and color together; a histogram alone misses skin drift.</p><div class="article-meta"><span>3 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">What to compare first</a></li><li><a href="#section-3">On set</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Avoid</a></li><li><a href="#section-5">Check</a></li><li><a href="#section-6">Boundary</a></li><li><a href="#section-7">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Scope Monitor: Exposure and Color Together</h1><p class="article-deck">Lock the model, connection, format, color space and signal range first. Then use waveform for levels and vectorscope for casts, with decision tables, test steps, fixes and a fillable record template.</p><div class="article-meta"><span>12 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Task and answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">What to compare first</a></li><li><a href="#section-5">What it cannot do</a></li><li><a href="#section-6">How to do it</a></li><li><a href="#section-7">Worked example: fix the chain before lowering exposure</a></li><li><a href="#section-8">Waveform and vector judgment table</a></li><li><a href="#section-9">Decision table</a></li><li><a href="#section-10">Failures and fixes</a></li><li><a href="#section-11">Acceptance checklist</a></li><li><a href="#section-12">Reusable output</a></li><li><a href="#section-13">Limits</a></li><li><a href="#section-14">Sources / Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>A scope reads signal, not composition or performance. Treating the waveform as the only proof of “correct exposure” protects highlights while leaving the face without direction.</p>
+<article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="scope-monitor-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/scope-monitor-en.svg" width="1280" height="720" alt="A waveform and a vectorscope sit side by side, separating level violations from color casts and pointing to different fixes.">
+  <figcaption>Check waveform limits first, then vector drift. Fix levels through signal range and LUT; fix casts through white balance. Return to the image only when both are stable. Original TVCN explanatory diagram, not a test photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-1">What to compare first</h2><ul><li><strong>Waveform and vector:</strong> it must show luma waveform and vectorscope together; a histogram alone cannot judge skin or black level.</li><li><strong>Inputs and zoom:</strong> confirm 3G/6G/12G SDI or HDMI version, and whether it can magnify a critical area to 1:1 pixels.</li><li><strong>Power and brightness:</strong> it must run from mains or long batteries on set; screen brightness must survive exteriors, not only a dark room.</li></ul></section>
-<section><h2 id="section-3">On set</h2><p>Switch the scope to waveform and vectorscope and shoot a grey card. Black at 0, white at 100, skin line on target.</p></section>
-<section><h2 id="section-4">Do this</h2><p>A scope monitor shows exposure and color together; a histogram alone misses skin shift.</p><ol><li>Switch the scope to waveform and vectorscope.</li><li>Shoot a gray card.</li><li>Black at 0, white at 100, skin on the target line.</li></ol></section>
-<section><h2 id="section-5">Avoid</h2><p>Do not read the histogram alone; skin can go green while the histogram looks perfect.</p></section>
-<h2 id="section-5">Check</h2>
-<ul><li>Both waveform and vectorscope are used.</li><li>Gray card reads black at 0 and white at 100.</li><li>Skin sits near the target line and any shift is named.</li></ul>
-
-<section><h2 id="section-6">Boundary</h2><p>This page only covers “Scope Monitor: Exposure and Color Together”; it does not replace Media Bay: Offload and Name on Set, Shotgun Mic: Point It, Get Close, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/scope-monitor.svg" alt="Editorial cover for Scope Monitor: Exposure and Color Together" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/scope-monitor-steps.svg" alt="Structure diagram for Scope Monitor: Exposure and Color Together." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Switch the scope to waveform and vectorscope.” and “Shoot a gray card.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
-
-
+<h2 id="section-2">Task and answer</h2>
+<p>The task is to answer two different questions on set: has the signal lost shadow or highlight detail, and has color shifted? Lock a known reference into the chain first. Read waveform for level and vectorscope for cast, then use the subject image to decide exposure and white balance. A gray card is a midtone reference; it must not produce both 0 and 100 at once. The skin-line target is not a universal pass mark for every light, person or grade.</p>
+<p>This page reports no physical test of a specific scope model. Model capabilities come from public manufacturer specifications. The readings in the example are teaching assumptions, not a test report.</p>
+<h2 id="section-3">When to use it</h2>
+<table>
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm it</th>
+<th>Common mistake or limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scope model and firmware</td>
+<td>Model label, manufacturer specifications, firmware page</td>
+<td>Mixing the ports, bit depth and display modes of different models</td>
+</tr>
+<tr>
+<td>Input and signal format</td>
+<td>Camera output menu, scope status page, cable label</td>
+<td>Connecting SDI to an HDMI-only input, or feeding 12G to a 6G-only model</td>
+</tr>
+<tr>
+<td>Resolution, frame rate and scan type</td>
+<td>Camera and scope status pages</td>
+<td>Checking image size without confirming the actual format</td>
+</tr>
+<tr>
+<td>Color space and transfer function</td>
+<td>Camera menu and delivery specification</td>
+<td>Judging Rec.709 SDR, Log, HLG and PQ against one scale</td>
+</tr>
+<tr>
+<td>Signal range</td>
+<td>Camera output, recorder menu and scope range setting</td>
+<td>Comparing full-range 0–255 directly with video-range 16–235</td>
+</tr>
+<tr>
+<td>LUT and monitoring path</td>
+<td>Separate notes for camera, recorder and monitor</td>
+<td>Interpreting LUT-processed video as if it were raw Log</td>
+</tr>
+<tr>
+<td>Test reference</td>
+<td>Bars, gray card, chart and known gray step pattern</td>
+<td>Substituting white paper or memory for a repeatable reference</td>
+</tr>
+</tbody>
+</table>
+<p>Use this workflow for camera, lighting, DIT, video village and quick signal-chain diagnosis. You need to distinguish exposure, white balance, LUT and range. If a problem appears on only one display, calibrate that display first. If the recording differs from monitoring, inspect the recorder path.</p>
+<h2 id="section-4">What to compare first</h2>
+<table>
+<thead>
+<tr>
+<th>Capability</th>
+<th>Condition to confirm</th>
+<th>Field trade-off</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Waveform and vectorscope</td>
+<td>At least switchable waveform and vectorscope views</td>
+<td>A single screen works, but log each switch instead of comparing from memory</td>
+</tr>
+<tr>
+<td>Input rate</td>
+<td>Maximum SDI rate or HDMI version covers the camera output</td>
+<td>Public SmartScope Duo 4K specifications list 6G-SDI; do not assume 12G-SDI</td>
+</tr>
+<tr>
+<td>Display and source routing</td>
+<td>Independent source, scope and LUT bypass per screen</td>
+<td>With multiple cameras, identify the source on each screen first</td>
+</tr>
+<tr>
+<td>Range and scale</td>
+<td>0–100 IRE or equivalent, with sub-black and super-white visible</td>
+<td>A histogram alone cannot locate which part of the image caused the level</td>
+</tr>
+<tr>
+<td>Power and mounting</td>
+<td>Battery, mains power, cooling and rack security</td>
+<td>Avoid turning power or heat into a new failure on long recordings</td>
+</tr>
+<tr>
+<td>Record method</td>
+<td>Screenshot, preset save, or at least photos of status and readings</td>
+<td>Without a record, the setup is hard to reproduce</td>
+</tr>
+</tbody>
+</table>
+<h3>Common signal scales</h3>
+<p>These are common SDR nominal video-range examples, not universal targets for every camera, Log or HDR mode. Convert percentages or 10-bit values according to the actual device menu.</p>
+<table>
+<thead>
+<tr>
+<th>Signal condition</th>
+<th style="text-align: right;">Black</th>
+<th style="text-align: right;">White</th>
+<th style="text-align: right;">Neutral chroma</th>
+<th>Important limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rec.709 SDR, video range, 8-bit equivalent</td>
+<td style="text-align: right;">16, about 0 IRE</td>
+<td style="text-align: right;">235, about 100 IRE</td>
+<td style="text-align: right;">Cb/Cr 128</td>
+<td>Brief excursions may be overshoot or a delivery-limit failure</td>
+</tr>
+<tr>
+<td>Rec.709 SDR, video range, 10-bit equivalent</td>
+<td style="text-align: right;">64, about 0 IRE</td>
+<td style="text-align: right;">940, about 100 IRE</td>
+<td style="text-align: right;">Cb/Cr 512</td>
+<td>Never judge a 10-bit display against 8-bit 16 and 235</td>
+</tr>
+<tr>
+<td>Full range, 8-bit equivalent</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">Depends on RGB or YCbCr path</td>
+<td>Sender, receiver and file flags must agree</td>
+</tr>
+<tr>
+<td>Log or HDR</td>
+<td style="text-align: right;">Do not use the table above</td>
+<td style="text-align: right;">Do not use the table above</td>
+<td style="text-align: right;">Depends on the encoding</td>
+<td>Confirm monitoring LUT, display EOTF and delivery target first</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-5">What it cannot do</h2>
+<p>A scope describes the current input signal. It cannot judge composition, performance, narrative priority, flattering skin or whether the recorded file is correct. A flat gray-card trace proves a level, not a lighting position. A vector cluster near a target does not replace watching the finished scene. Final acceptance must use the recorded image on the target display.</p>
+<h2 id="section-6">How to do it</h2>
+<ol>
+<li>Write the task and chain: camera model, output format, connector, cable, recorder or monitor model, firmware, LUT and range. Establish which point the scope is reading.</li>
+<li>Feed a known reference. Use bars or a gray-step pattern with defined levels. Check a 75% bar pattern against its own definition; do not demand 100 IRE from it.</li>
+<li>Confirm range. Compare black and white with the current mode. If the whole trace is raised or lowered, check full/video range, LUT and input settings before relighting.</li>
+<li>Read waveform. Horizontal position maps across the image; vertical position shows level. Find sustained flat tops at 0 or 100 IRE and use the image to distinguish clipping, overshoot and the test pattern itself.</li>
+<li>Read vectorscope. Establish a reference with the gray card or chart under the current light, then compare skin and props. Distance from center mainly suggests saturation; direction suggests hue. Do not memorize one skin-line position.</li>
+<li>Change one variable at a time: aperture, shutter, ISO, white balance, tint, LUT or range. Repeat the same frame and record the result.</li>
+<li>Play the recording. Confirm that monitoring and recording use the same route. Recheck the recorded file on the target player or in post before calling it accepted.</li>
+</ol>
+<p>This order removes chain errors before changing photographic settings, preventing a range or LUT fault from becoming an unnecessary lighting rebuild.</p>
+<h2 id="section-7">Worked example: fix the chain before lowering exposure</h2>
+<p>Conditions: this teaching setup is 1080p25, Rec.709 SDR, video range, no Log in the camera and no creative LUT in the monitor. A 3G-SDI signal enters a SmartScope Duo 4K. A face has bright highlights and a white shirt approaches clipping. The readings below are hypothetical, not measurements from that model.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Action</th>
+<th>Reading and result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Send a known gray-step reference and record model, format, range and LUT state</td>
+<td>Black is about 0 IRE and white about 100 IRE, so chain range agrees</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Photograph the gray card and record only its midtone position</td>
+<td>The card sits in the midtone region; it is not required to produce both endpoints</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Photograph the subject and inspect face and shirt</td>
+<td>Face highlights stay near 100 IRE and the shirt has a flat top, suggesting excess exposure</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Keep white balance fixed and lower exposure in third-stop increments</td>
+<td>The flat top disappears, facial detail remains and the gray-card level falls as expected</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Compare vectors with the reference under the same light</td>
+<td>Skin shows no strong directional shift; do not move it toward a target by guesswork</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Record and play the same take</td>
+<td>Highlight detail survives and monitoring matches the recording, so accept the new exposure</td>
+</tr>
+</tbody>
+</table>
+<p>The decision is to lower exposure, not add saturation or move the skin line. If the gray-step reference is itself high, repair range first. If skin is green while waveform is normal, inspect white balance and tint. If only the recording is wrong, inspect the recording route.</p>
+<h2 id="section-8">Waveform and vector judgment table</h2>
+<table>
+<thead>
+<tr>
+<th>Signal observation</th>
+<th>More likely meaning</th>
+<th>First action</th>
+<th>Do not do first</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Black near 10 IRE and white near 90 IRE</td>
+<td>Compressed or remapped range</td>
+<td>Check sender and receiver range, LUT and converter</td>
+<td>Raise black toward 0 immediately</td>
+</tr>
+<tr>
+<td>Sustained flat top with white highlights</td>
+<td>Highlight clipping</td>
+<td>Lower exposure or light, then play the recording</td>
+<td>Hide it by lowering monitor brightness</td>
+</tr>
+<tr>
+<td>Trace pressed against 0 IRE with dead shadows</td>
+<td>Shadow clipping or wrong black level</td>
+<td>Use a gray-step reference to separate signal fault from underexposure</td>
+<td>Raise black in every case</td>
+</tr>
+<tr>
+<td>Whole vector display off-center, including gray card</td>
+<td>White balance, tint or chain cast</td>
+<td>Reset white balance under the key light; check LUT and converter</td>
+<td>Correct only the skin</td>
+</tr>
+<tr>
+<td>Skin is off but the gray card is correct</td>
+<td>Colored reflection, makeup, wardrobe or creative cast</td>
+<td>Decide whether to keep it, then correct that element</td>
+<td>Destroy the gray-card reference</td>
+</tr>
+<tr>
+<td>Vector trace very round or scattered</td>
+<td>Excess saturation, noise or compression</td>
+<td>Check image and gamut display; add light or reduce saturation if needed</td>
+<td>Use saturation instead of lighting</td>
+</tr>
+<tr>
+<td>Two screens disagree</td>
+<td>Different source, range or LUT routing</td>
+<td>Select one source and bypass LUT on both</td>
+<td>Change both devices at once</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-9">Decision table</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>First action</th>
+<th>Alternative</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gray-step black and white are wrong</td>
+<td>Repair range and LUT chain</td>
+<td>Swap a converter or input</td>
+<td>Recheck the pattern and status pages</td>
+</tr>
+<tr>
+<td>Reference is correct but face highlights clip</td>
+<td>Adjust exposure or light</td>
+<td>Change lens, position or diffusion</td>
+<td>Repeat and play the recording</td>
+</tr>
+<tr>
+<td>Reference and card are correct but skin is green</td>
+<td>Inspect light, tint and subject surface</td>
+<td>Keep the creative cast and record it</td>
+<td>Compare direction against the same reference</td>
+</tr>
+<tr>
+<td>Only the monitored image is wrong</td>
+<td>Check monitoring LUT and display range</td>
+<td>Cross-check with a clean output and second display</td>
+<td>Bypass the LUT and compare</td>
+</tr>
+<tr>
+<td>Only the recording is wrong</td>
+<td>Check recorder codec, flags and output route</td>
+<td>Scope the recorder playback output</td>
+<td>Recheck the file in the target software</td>
+</tr>
+<tr>
+<td>UHD is black but HD works</td>
+<td>Use a rate-compatible scope or converter</td>
+<td>Lower output to a shared format</td>
+<td>Confirm both status pages and cable rating</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-10">Failures and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Actual cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Washed-out image with black near 10 IRE</td>
+<td>Full-range signal interpreted as video range</td>
+<td>Align range settings and flags across camera, converter, monitor and file</td>
+</tr>
+<tr>
+<td>Gray card is on target but skin is still wrong</td>
+<td>Colored reflection, makeup or local light on the subject</td>
+<td>Inspect nearby reflective surfaces and sources instead of changing global white balance again</td>
+</tr>
+<tr>
+<td>Skin looks good but the recording clips</td>
+<td>Scope reads a post-LUT monitor feed while recording uses another route</td>
+<td>Bypass LUT, scope recorder playback and inspect the actual file</td>
+</tr>
+<tr>
+<td>Two scopes disagree after a cable change</td>
+<td>Different range, LUT or source settings</td>
+<td>Lock one input and one setting, then bypass items one at a time</td>
+</tr>
+<tr>
+<td>UHD is black while HD works</td>
+<td>Scope maximum rate is below the camera output</td>
+<td>Use a compatible device or lower output to a shared format</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-11">Acceptance checklist</h2>
+<ul>
+<li>[ ] Model, firmware, connection, format, color space, range and LUT are recorded.</li>
+<li>[ ] Black and white from a known reference match the current mode.</li>
+<li>[ ] Both waveform and vectorscope were viewed, with key readings or screenshots saved.</li>
+<li>[ ] Only one variable changed between comparisons.</li>
+<li>[ ] The recording was rechecked on the target player or in post.</li>
+<li>[ ] Neither the gray card, skin line nor histogram was treated as the sole pass mark.</li>
+</ul>
+<h2 id="section-12">Reusable output</h2>
+<p>Download and duplicate the <a href="../../../assets/templates/scope-monitor-record.en.md">scope field record template</a>. Keep one row per shot or significant setting change.</p>
+<table>
+<thead>
+<tr>
+<th>Shot or timecode</th>
+<th>Model and input format</th>
+<th>Range / LUT</th>
+<th>Reference result</th>
+<th>Subject waveform</th>
+<th>Vector observation</th>
+<th>Decision and recheck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example: A01 / 00:01:12</td>
+<td>SmartScope Duo 4K / 1080p25 3G-SDI</td>
+<td>Video / none</td>
+<td>Endpoints agree</td>
+<td>Face highlight flat top</td>
+<td>Card normal, slight green cast</td>
+<td>Lower exposure, then inspect tint</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-13">Limits</h2>
+<ul>
+<li>Values such as 16–235 and 64–940 are common SDR nominal video-range examples, not confirmed targets for Log, HLG, PQ or full-range chains.</li>
+<li>No physical test of SmartScope Duo 4K or another model was performed. This page claims no unit-level accuracy, latency, color temperature or battery runtime.</li>
+<li>Whether a brief excursion is acceptable depends on the delivery specification, codec and grade. One fixed percentage cannot govern every creative choice.</li>
+<li>Scope readings describe the current chain. They are not an artistic score and do not replace file, target-display or delivery checks.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
@@ -76,8 +457,13 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-7">Experience note</h2>
-<p>Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Scope Monitor: Exposure and Color Together”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
+<h2 id="section-14">Sources / Experience note</h2>
+<ul>
+<li><a href="https://www.blackmagicdesign.com/products/smartview/scopes">Blackmagic Design: SmartScope features</a> — Accessed 2026-11-28. Supports waveform level display, vector direction and magnitude, dual-screen combinations and histogram use; it is not a physical test by TVCN.</li>
+<li><a href="https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07">Blackmagic Design: SmartScope Duo 4K specifications</a> — Accessed 2026-11-28. Used to confirm the listed SD/HD/6G-SDI inputs, dual displays and scope types; it does not prove unlisted 12G or HDMI capability.</li>
+<li><a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R Recommendation BT.709</a> — Accessed 2026-11-28. Confirms Rec.709 as the HDTV production and exchange parameter standard; range examples still require the actual signal mode.</li>
+</ul>
+<p>Experience note: this page separates public specifications, common SDR signal interpretation and field troubleshooting order. No model-specific physical measurements are claimed. Every example is a teaching assumption; actual menus, project specifications and recorded files govern acceptance.</p></aside>
 <div class="related"><a href="/article/set-mediabay/">Media Bay: Offload and Name on Set <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/shotgun-mic/">Shotgun Mic: Point It, Get Close <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </main>
@@ -85,7 +471,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>

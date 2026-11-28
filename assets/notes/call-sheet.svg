@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">通告单：到访、时间块与版本变更三块联动</title>
+  <desc id="desc">左侧是集合、地址、入口和联系人，中间是按时间排列且带负责人和条件的工作块，右侧是当前版本与变更回执。三块共同保证现场使用同一份计划。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3d6d8a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#b56e36"/>
+  <text x="54" y="52" fill="#b56e36" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / CALL SHEET / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="38" font-weight="700">一张纸，三块写清</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="17">能到、能做、能同步；集合不是开机，口头通知不算变更。</text>
+
+  <rect x="54" y="180" width="360" height="424" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <rect x="54" y="180" width="360" height="62" rx="16" fill="#3d6d8a"/>
+  <text x="80" y="218" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="23" font-weight="700">01 / 到访信息</text>
+  <text x="80" y="274" fill="#3d6d8a" font-family="Consolas,monospace" font-size="15">CALL 06:30 · ROLL 08:00</text>
+  <line x1="80" y1="290" x2="388" y2="290" stroke="#171513" stroke-opacity=".14"/>
+  <g font-family="Microsoft YaHei,Noto Sans SC,sans-serif">
+    <text x="80" y="326" fill="#171513" font-size="18" font-weight="700">地址写到能导航</text>
+    <text x="80" y="351" fill="#6f675d" font-size="15">门牌 · 入口 · 楼层 · 货梯</text>
+    <text x="80" y="392" fill="#171513" font-size="18" font-weight="700">车停哪里、货从哪里进</text>
+    <text x="80" y="417" fill="#6f675d" font-size="15">停车 · 装卸 · 集合点</text>
+    <text x="80" y="458" fill="#171513" font-size="18" font-weight="700">现场联系人可接通</text>
+    <text x="80" y="483" fill="#6f675d" font-size="15">姓名 · 职务 · 手机 · 备用联系人</text>
+    <text x="80" y="524" fill="#171513" font-size="18" font-weight="700">天气与备用地点</text>
+    <text x="80" y="549" fill="#6f675d" font-size="15">触发条件 · 决策人 · 通知路径</text>
+  </g>
+  <rect x="80" y="566" width="308" height="24" rx="12" fill="#e2eff2"/>
+  <text x="234" y="583" text-anchor="middle" fill="#3d6d8a" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="13">让第一次来的人不问路</text>
+
+  <line x1="414" y1="392" x2="448" y2="392" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="460" y="180" width="360" height="424" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <rect x="460" y="180" width="360" height="62" rx="16" fill="#171513"/>
+  <text x="486" y="218" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="23" font-weight="700">02 / 时间块</text>
+  <text x="486" y="274" fill="#6f675d" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="15">每行一个事件，不按部门写半天</text>
+
+  <g font-family="Microsoft YaHei,Noto Sans SC,sans-serif">
+    <rect x="486" y="294" width="308" height="58" rx="8" fill="#e2eff2"/>
+    <text x="502" y="318" fill="#3d6d8a" font-family="Consolas,monospace" font-size="16" font-weight="700">07:40</text>
+    <text x="580" y="318" fill="#171513" font-size="16" font-weight="700">到场与安全提示</text>
+    <text x="502" y="340" fill="#6f675d" font-size="13">负责人：场务 · 条件：场地开放</text>
+
+    <rect x="486" y="364" width="308" height="58" rx="8" fill="#f6e8d8"/>
+    <text x="502" y="388" fill="#9a572a" font-family="Consolas,monospace" font-size="16" font-weight="700">08:00</text>
+    <text x="580" y="388" fill="#171513" font-size="16" font-weight="700">访谈第一镜</text>
+    <text x="502" y="410" fill="#6f675d" font-size="13">负责人：摄影 · 条件：声音测试通过</text>
+
+    <rect x="486" y="434" width="308" height="58" rx="8" fill="#e9e7e1"/>
+    <text x="502" y="458" fill="#665f55" font-family="Consolas,monospace" font-size="16" font-weight="700">09:30</text>
+    <text x="580" y="458" fill="#171513" font-size="16" font-weight="700">备份与转场</text>
+    <text x="502" y="480" fill="#6f675d" font-size="13">负责人：制片 · 条件：文件已校验</text>
+
+    <rect x="486" y="504" width="308" height="58" rx="8" fill="#e9e7e1"/>
+    <text x="502" y="528" fill="#665f55" font-family="Consolas,monospace" font-size="16" font-weight="700">12:30</text>
+    <text x="580" y="528" fill="#171513" font-size="16" font-weight="700">午饭</text>
+    <text x="502" y="550" fill="#6f675d" font-size="13">负责人：制片 · 条件：送餐到达</text>
+  </g>
+  <text x="486" y="589" fill="#3d6d8a" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="13">负责人 · 条件 · 完成信号</text>
+
+  <line x1="820" y1="392" x2="854" y2="392" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="866" y="180" width="360" height="424" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <rect x="866" y="180" width="360" height="62" rx="16" fill="#b56e36"/>
+  <text x="892" y="218" fill="#ffffff" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="23" font-weight="700">03 / 版本与变更</text>
+  <rect x="892" y="270" width="308" height="94" rx="10" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="912" y="302" fill="#9a572a" font-family="Consolas,monospace" font-size="22" font-weight="700">V2 REPLACES V1</text>
+  <text x="912" y="332" fill="#171513" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="16">当前版 · 日期 · 发出时间</text>
+  <text x="912" y="352" fill="#6f675d" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="13">固定链接或附件，不让“最新版”靠猜</text>
+
+  <g font-family="Microsoft YaHei,Noto Sans SC,sans-serif">
+    <text x="892" y="400" fill="#171513" font-size="18" font-weight="700">每次改动写四件事</text>
+    <text x="912" y="432" fill="#3d6d8a" font-size="16">01 改了什么</text>
+    <text x="912" y="460" fill="#3d6d8a" font-size="16">02 为什么改</text>
+    <text x="912" y="488" fill="#3d6d8a" font-size="16">03 谁受影响</text>
+    <text x="912" y="516" fill="#3d6d8a" font-size="16">04 何时生效</text>
+    <line x1="892" y1="536" x2="1200" y2="536" stroke="#171513" stroke-opacity=".14"/>
+    <text x="892" y="567" fill="#171513" font-size="16" font-weight="700">发出 ≠ 读到</text>
+    <text x="1018" y="567" fill="#b56e36" font-size="16" font-weight="700">收关键岗位回执</text>
+  </g>
+
+  <rect x="54" y="630" width="1172" height="42" rx="10" fill="#14242e"/>
+  <text x="234" y="657" text-anchor="middle" fill="#b9fff7" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="17">能到：入口与联系人</text>
+  <text x="640" y="657" text-anchor="middle" fill="#b9fff7" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="17">能做：时间块与条件</text>
+  <text x="1046" y="657" text-anchor="middle" fill="#ffd2a8" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="17">能同步：当前版与回执</text>
+  <line x1="54" y1="692" x2="1226" y2="692" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="713" fill="#6f675d" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="12">原创教学示意 · 时间与人员均为虚构，不对应真实项目</text>
+</svg>

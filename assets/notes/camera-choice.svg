@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">相机选型：六项约束进入三道门槛</title>
+  <desc id="desc">交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机。图中候选与结果均为教学设定。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3d6d8a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#66735c"/>
+  <text x="54" y="52" fill="#66735c" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / CAMERA CHOICE / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="38" font-weight="700">先过门槛，再比参数</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="17">硬条件失败就换候选或改工作方式，不靠品牌偏好抵消。</text>
+
+  <text x="54" y="184" fill="#66735c" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="18" font-weight="700">A / 六项约束：每项都要有确认来源</text>
+  <g font-family="Microsoft YaHei,Noto Sans SC,sans-serif">
+    <rect x="54" y="200" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="76" y="227" fill="#171513" font-size="18" font-weight="700">交付</text><text x="158" y="227" fill="#6f675d" font-size="15">分辨率 · 帧率 · 编码 · 色彩</text>
+    <text x="76" y="249" fill="#66735c" font-family="Consolas,monospace" font-size="12">PROJECT SPEC / POST LEAD</text>
+
+    <rect x="454" y="200" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="476" y="227" fill="#171513" font-size="18" font-weight="700">时长</text><text x="558" y="227" fill="#6f675d" font-size="15">单条 · 全天 · 温度 · 散热</text>
+    <text x="476" y="249" fill="#66735c" font-family="Consolas,monospace" font-size="12">SHOT PLAN / TEST</text>
+
+    <rect x="854" y="200" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="876" y="227" fill="#171513" font-size="18" font-weight="700">机动性</text><text x="978" y="227" fill="#6f675d" font-size="15">谁扛 · 多久 · 是否移动</text>
+    <text x="876" y="249" fill="#66735c" font-family="Consolas,monospace" font-size="12">OPERATOR / SHOOT PLAN</text>
+
+    <rect x="54" y="276" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="76" y="303" fill="#171513" font-size="18" font-weight="700">镜头</text><text x="158" y="303" fill="#6f675d" font-size="15">卡口 · 像场 · 视角 · 裁切</text>
+    <text x="76" y="325" fill="#66735c" font-family="Consolas,monospace" font-size="12">LENS SPEC / SENSOR MODE</text>
+
+    <rect x="454" y="276" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="476" y="303" fill="#171513" font-size="18" font-weight="700">供电存储</text><text x="598" y="303" fill="#6f675d" font-size="15">电池 · 卡 · 写入 · 备份</text>
+    <text x="476" y="325" fill="#66735c" font-family="Consolas,monospace" font-size="12">CODEC BITRATE / MEDIA TEST</text>
+
+    <rect x="854" y="276" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="876" y="303" fill="#171513" font-size="18" font-weight="700">总预算</text><text x="978" y="303" fill="#6f675d" font-size="15">镜头 · 配件 · 备份 · 售后</text>
+    <text x="876" y="325" fill="#66735c" font-family="Consolas,monospace" font-size="12">QUOTE / RENTAL TERMS</text>
+  </g>
+
+  <line x1="640" y1="338" x2="640" y2="365" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="54" y="385" fill="#66735c" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="18" font-weight="700">B / 三道门槛：全部通过才进入比较</text>
+
+  <g font-family="Microsoft YaHei,Noto Sans SC,sans-serif">
+    <rect x="54" y="402" width="372" height="102" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+    <text x="76" y="432" fill="#3d6d8a" font-size="21" font-weight="700">GATE 1 / 交付</text>
+    <text x="76" y="461" fill="#171513" font-size="15">实际文件满足格式、位深与色彩</text>
+    <text x="76" y="487" fill="#6f675d" font-size="13">不能只看监看画面</text>
+
+    <rect x="454" y="402" width="372" height="102" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+    <text x="476" y="432" fill="#9a572a" font-size="21" font-weight="700">GATE 2 / 拍摄日</text>
+    <text x="476" y="461" fill="#171513" font-size="15">长录、电、卡、声音与重量可用</text>
+    <text x="476" y="487" fill="#6f675d" font-size="13">测试条件要接近项目</text>
+
+    <rect x="854" y="402" width="372" height="102" rx="12" fill="#e6e9df" stroke="#66735c"/>
+    <text x="876" y="432" fill="#4f5d47" font-size="21" font-weight="700">GATE 3 / 系统成本</text>
+    <text x="876" y="461" fill="#171513" font-size="15">全部必需项目在预算内</text>
+    <text x="876" y="487" fill="#6f675d" font-size="13">不是只算机身价</text>
+
+    <line x1="426" y1="453" x2="446" y2="453" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="826" y1="453" x2="846" y2="453" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <line x1="640" y1="504" x2="640" y2="531" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="54" y="553" fill="#66735c" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="18" font-weight="700">C / 候选比较：只比较通过者</text>
+
+  <g font-family="Microsoft YaHei,Noto Sans SC,sans-serif">
+    <rect x="54" y="570" width="372" height="92" rx="12" fill="#e6e9df" stroke="#66735c"/>
+    <text x="76" y="600" fill="#4f5d47" font-size="21" font-weight="700">候选 A / 通过</text>
+    <text x="76" y="628" fill="#171513" font-size="15">进入画质、对焦与手感比较</text>
+    <text x="76" y="649" fill="#6f675d" font-size="13">教学设定 · 92 成本单位</text>
+
+    <rect x="454" y="570" width="372" height="92" rx="12" fill="#eee2df" stroke="#a15f54"/>
+    <text x="476" y="600" fill="#8d4c42" font-size="21" font-weight="700">候选 B / 超预算</text>
+    <text x="476" y="628" fill="#171513" font-size="15">4K60 不能抵消硬条件失败</text>
+    <text x="476" y="649" fill="#6f675d" font-size="13">教学设定 · 104 成本单位</text>
+
+    <rect x="854" y="570" width="372" height="92" rx="12" fill="#eee2df" stroke="#a15f54"/>
+    <text x="876" y="600" fill="#8d4c42" font-size="21" font-weight="700">候选 C / 格式失败</text>
+    <text x="876" y="628" fill="#171513" font-size="15">目标模式只有 8-bit，淘汰</text>
+    <text x="876" y="649" fill="#6f675d" font-size="13">教学设定 · 88 成本单位</text>
+  </g>
+
+  <line x1="54" y1="683" x2="1226" y2="683" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="706" fill="#6f675d" font-family="Microsoft YaHei,Noto Sans SC,sans-serif" font-size="12">原创教学示意 · 候选机、成本与结果均为虚构，不对应真实报价或实测</text>
+</svg>

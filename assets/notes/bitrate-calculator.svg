@@ -1,43 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="码率体积计算器：文件多大">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(61,109,138,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#3d6d8a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#3d6d8a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#3d6d8a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 07 / CALCULATOR</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">239 / 348</text>
-<circle cx="1010" cy="320" r="145" fill="none" stroke="#f3efe7" stroke-opacity=".3"/>
-<line x1="1128.0" y1="320.0" x2="1155.0" y2="320.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1124.0" y1="350.5" x2="1137.5" y2="354.2" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1112.2" y1="379.0" x2="1124.3" y2="386.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1093.4" y1="403.4" x2="1103.3" y2="413.3" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1069.0" y1="422.2" x2="1076.0" y2="434.3" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1040.5" y1="434.0" x2="1044.2" y2="447.5" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1010.0" y1="438.0" x2="1010.0" y2="465.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="979.5" y1="434.0" x2="975.8" y2="447.5" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="951.0" y1="422.2" x2="944.0" y2="434.3" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="926.6" y1="403.4" x2="916.7" y2="413.3" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="907.8" y1="379.0" x2="895.7" y2="386.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="896.0" y1="350.5" x2="882.5" y2="354.2" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="892.0" y1="320.0" x2="865.0" y2="320.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="896.0" y1="289.5" x2="882.5" y2="285.8" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="907.8" y1="261.0" x2="895.7" y2="254.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="926.6" y1="236.6" x2="916.7" y2="226.7" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="951.0" y1="217.8" x2="944.0" y2="205.7" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="979.5" y1="206.0" x2="975.8" y2="192.5" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1010.0" y1="202.0" x2="1010.0" y2="175.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1040.5" y1="206.0" x2="1044.2" y2="192.5" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1069.0" y1="217.8" x2="1076.0" y2="205.7" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1093.4" y1="236.6" x2="1103.3" y2="226.7" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1112.2" y1="261.0" x2="1124.3" y2="254.0" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1124.0" y1="289.5" x2="1137.5" y2="285.8" stroke="#3d6d8a" stroke-opacity=".7"/>
-<line x1="1010" y1="320" x2="1046.2" y2="226.8" stroke="#3d6d8a" stroke-width="2"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">码率体积计算器：文件多大</tspan></text>
-<text x="72" y="411.6" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">Bitrate Calculator: How</tspan><tspan x="72" dy="22">Big Is the File?</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#3d6d8a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">BITRATE-CALCULATOR</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+<title>先算平均，再查峰值与副本</title>
+<desc>53.3 Mbps 只回答十分钟内装四 GB 所需的纯视频平均码率 平均进入规划，峰值进入编码与传输，副本进入存储；三条出口不能互替。</desc>
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#3d6d8a"/>
+<text x="54" y="54" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#3d6d8a" letter-spacing="2">TVCN / BATCH 06 / ORIGINAL DIAGRAM</text>
+<text x="54" y="110" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#171513">先算平均，再查峰值与副本</text>
+<text x="54" y="145" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#59605c">53.3 Mbps 只回答十分钟内装四 GB 所需的纯视频平均码率</text>
+<rect x="54" y="172" width="360" height="202" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".22"/><text x="74" y="212" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#171513">平均视频码率</text><text x="74" y="250" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">10 分钟＝600 秒</text><text x="74" y="282" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">4 GB＝4,000 MB</text><text x="74" y="314" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">4,000÷600×8＝53.3</text><text x="74" y="346" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">按十进制体积计算</text><text x="74" y="348" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#bf4f2a">十进制 GB 不等于 GiB</text>
+<rect x="460" y="172" width="360" height="202" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".22"/><text x="480" y="212" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#171513">VBR 峰值</text><text x="480" y="250" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">平均值藏住瞬时冲高</text><text x="480" y="282" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">复杂画面会短时超过均值</text><text x="480" y="314" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">峰值用于编码和传输检查</text><text x="480" y="348" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#bf4f2a">峰值不能替代平均数</text>
+<rect x="866" y="172" width="360" height="202" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".22"/><text x="886" y="212" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#171513">副本容量</text><text x="886" y="250" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">文件数乘副本数</text><text x="886" y="282" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">另加音频与封装</text><text x="886" y="314" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">预留重剪和补录</text><text x="886" y="348" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#bf4f2a">空间足够不等于卡速合格</text>
+<path d="M414 273 H454" stroke="#bf4f2a" stroke-width="3"/><path d="M820 273 H860" stroke="#bf4f2a" stroke-width="3"/>
+<rect x="54" y="430" width="218" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="68" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">时长</text><text x="68" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">先换成秒</text>
+<rect x="292" y="430" width="218" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="306" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">体积</text><text x="306" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">分清 GB/GiB</text>
+<rect x="530" y="430" width="218" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="544" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">视频</text><text x="544" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">只算平均</text>
+<rect x="768" y="430" width="218" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="782" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">峰值</text><text x="782" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">另测路径</text>
+<rect x="1006" y="430" width="218" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="1020" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">副本</text><text x="1020" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">加余量</text>
+<text x="54" y="568" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#171513">核查路径</text>
+<rect x="54" y="586" width="1172" height="64" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+<text x="74" y="625" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#171513">平均进入规划，峰值进入编码与传输，副本进入存储；三条出口不能互替。</text>
+<text x="54" y="684" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14" fill="#6f675d">原创教学示意，不是实拍或产品实测</text>
 </svg>

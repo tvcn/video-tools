@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Delivery specifications control the master and actual-file acceptance</title>
+  <desc id="desc">Four stages run from destination confirmation and a specification sheet to mastering, derivation, actual-file playback and receipt. Missing fields or failed checks return to confirmation instead of sending the file.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L10 5L0 10Z" fill="#bf4f2a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="52" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / DELIVERY CONTROL / 01</text>
+  <text x="54" y="108" fill="#171513" font-family="Inter,Arial,sans-serif" font-size="36" font-weight="700">Confirm first. Export second.</text>
+  <text x="54" y="148" fill="#6f675d" font-family="Inter,Arial,sans-serif" font-size="18">One specification sheet controls the master and derivatives; actual files and receipts close delivery.</text>
+
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="54" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="78" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">01 / CONFIRM</text>
+    <text x="78" y="286" fill="#171513" font-size="27" font-weight="700">Name destinations</text>
+    <text x="78" y="330" fill="#6f675d" font-size="16">Platform · client · event · archive</text>
+    <line x1="78" y1="352" x2="302" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <text x="78" y="387" fill="#171513" font-size="16">Requirement has a source</text>
+    <text x="78" y="417" fill="#171513" font-size="16">Owner has a name</text>
+    <text x="78" y="447" fill="#171513" font-size="16">Confirmation has a date</text>
+    <rect x="78" y="471" width="224" height="28" rx="6" fill="#f4f1eb"/>
+    <text x="90" y="491" fill="#6f675d" font-size="13">Unknown means pending</text>
+
+    <rect x="350" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="374" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">02 / SPECIFY</text>
+    <text x="374" y="286" fill="#171513" font-size="27" font-weight="700">Write the sheet</text>
+    <text x="374" y="330" fill="#6f675d" font-size="16">One row for each destination</text>
+    <line x1="374" y1="352" x2="598" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <text x="374" y="387" fill="#171513" font-size="16">Picture: frame / frame rate</text>
+    <text x="374" y="417" fill="#171513" font-size="16">Sound: channels / loudness</text>
+    <text x="374" y="447" fill="#171513" font-size="16">File: codec / colour / subtitles</text>
+    <rect x="374" y="471" width="224" height="28" rx="6" fill="#f4f1eb"/>
+    <text x="386" y="491" fill="#6f675d" font-size="13">Required fields cannot be blank</text>
+
+    <rect x="646" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="670" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">03 / DERIVE</text>
+    <text x="670" y="286" fill="#171513" font-size="27" font-weight="700">Lock, then derive</text>
+    <text x="670" y="330" fill="#6f675d" font-size="16">Keep master; split versions</text>
+    <line x1="670" y1="352" x2="894" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <rect x="670" y="378" width="224" height="52" rx="8" fill="#171513"/>
+    <text x="782" y="410" text-anchor="middle" fill="#fffdf8" font-size="18" font-weight="700">Single master</text>
+    <path d="M782 430V448M722 448H842" fill="none" stroke="#bf4f2a" stroke-width="2"/>
+    <rect x="670" y="448" width="104" height="34" rx="6" fill="#fffdf8" stroke="#bf4f2a"/>
+    <rect x="790" y="448" width="104" height="34" rx="6" fill="#fffdf8" stroke="#bf4f2a"/>
+    <text x="722" y="471" text-anchor="middle" fill="#171513" font-size="14">Platform</text>
+    <text x="842" y="471" text-anchor="middle" fill="#171513" font-size="14">Vertical</text>
+    <text x="670" y="503" fill="#6f675d" font-size="13">Never overwrite a released version</text>
+
+    <rect x="942" y="202" width="272" height="316" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+    <text x="966" y="238" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">04 / VERIFY</text>
+    <text x="966" y="286" fill="#171513" font-size="27" font-weight="700">Inspect real files</text>
+    <text x="966" y="330" fill="#6f675d" font-size="16">Preview is not acceptance</text>
+    <line x1="966" y1="352" x2="1190" y2="352" stroke="#171513" stroke-opacity=".12"/>
+    <text x="966" y="387" fill="#171513" font-size="16">Read actual file parameters</text>
+    <text x="966" y="417" fill="#171513" font-size="16">Play through on target device</text>
+    <text x="966" y="447" fill="#171513" font-size="16">Collect recipient receipt</text>
+    <rect x="966" y="471" width="224" height="28" rx="6" fill="#f4f1eb"/>
+    <text x="978" y="491" fill="#6f675d" font-size="13">Play the processed platform file</text>
+
+    <path d="M326 360H344M622 360H640M918 360H936" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="54" y="560" width="1160" height="98" rx="14" fill="#171513"/>
+  <rect x="54" y="560" width="182" height="98" rx="14" fill="#bf4f2a"/>
+  <text x="145" y="602" text-anchor="middle" fill="#fffdf8" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1.5">DECISION</text>
+  <text x="145" y="632" text-anchor="middle" fill="#fffdf8" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">Missing or failed?</text>
+  <text x="270" y="601" fill="#fffdf8" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">Return to confirmation. Never fill gaps from memory.</text>
+  <text x="270" y="634" fill="#d8d0c3" font-family="Inter,Arial,sans-serif" font-size="16">Repair, reinspect and replay. Delivery closes only when every receipt is complete.</text>
+  <path d="M1078 518V548" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="54" y="692" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">ORIGINAL TVCN EXPLANATORY DIAGRAM · NOT A TEST RESULT</text>
+  <text x="1226" y="692" text-anchor="end" fill="#6f675d" font-family="Inter,Arial,sans-serif" font-size="12">Accept the file the recipient opens</text>
+</svg>

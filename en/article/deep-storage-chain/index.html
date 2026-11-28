@@ -31,7 +31,7 @@
 <meta name="twitter:description" content="Storage is not one drive; it is a chain from card to work disk, backup and offline media.">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="Storage chain: card, SSD, NAS and LTO">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Storage chain: card, SSD, NAS and LTO","description":"Storage is not one drive; it is a chain from card to work disk, backup and offline media.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/deep-storage-chain/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Storage chain: card, SSD, NAS and LTO","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/deep-storage-chain/","datePublished":"2026-11-20","dateModified":"2026-11-27"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Storage chain: card, SSD, NAS and LTO","item":"https://tools.tvcn.org/en/article/deep-storage-chain/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Storage chain: card, SSD, NAS and LTO","description":"Storage is not one drive; it is a chain from card to work disk, backup and offline media.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/deep-storage-chain/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Storage chain: card, SSD, NAS and LTO","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/deep-storage-chain/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Storage chain: card, SSD, NAS and LTO","item":"https://tools.tvcn.org/en/article/deep-storage-chain/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,23 +51,194 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Storage chain: card, SSD, NAS and LTO</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Deep guide</p><h1>Storage chain: card, SSD, NAS and LTO</h1><p class="article-deck">Storage is not one drive; it is a chain from card to work disk, backup and offline media.</p><div class="article-meta"><span>5 min read · Deep guide</span><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Problem</a></li><li><a href="#section-2">Judgement</a></li><li><a href="#section-3">Method</a></li><li><a href="#section-4">Field test</a></li><li><a href="#section-5">Failure table</a></li><li><a href="#section-6">Acceptance</a></li><li><a href="#section-7">Alternatives</a></li><li><a href="#section-8">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Deep guide</p><h1>Storage chain: card, SSD, NAS and LTO</h1><p class="article-deck">Storage is not one drive; it is a chain from card to work disk, backup and offline media.</p><div class="article-meta"><span>8 min read · Deep guide</span><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundaries</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
-<article class="article-body"><p>Storage is not one drive; it is a chain from card to work disk, backup and offline media. One page of &amp;quot;storage&amp;quot; solves one local problem; joining &amp;quot;storage&amp;quot;, &amp;quot;SSD RAID: Edit Array, Not Archive&amp;quot; and &amp;quot;3-2-1 Backup: Finish It Today&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<article class="article-body"><p>Storage is not one drive; it is a chain from card to work disk, backup and offline media. This page joins storage, SSD RAID: Edit Array, Not Archive and 3-2-1 Backup: Finish It Today into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="deep-storage-chain-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-storage-chain-en.svg" width="1280" height="720" alt="Decision map for Storage chain: card, SSD, NAS and LTO: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from storage on the left: set the input with RAID 0 holds working media only and originals are backed up elsewhere, act with A RAID 1 or NAS backup job runs, and accept with A full-drive test logs the write-speed drop. Return to the single page when a gate fails. Original TVCN diagram, not a photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;storage&quot;: RAID 0 holds working media only and originals are backed up elsewhere.</li><li>Second gate in &quot;SSD RAID: Edit Array, Not Archive&quot;: A RAID 1 or NAS backup job runs.</li><li>Third gate in &quot;3-2-1 Backup: Finish It Today&quot;: A full-drive test logs the write-speed drop.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Build RAID 0 for working media only.&quot; from &quot;storage&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;storage&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Set RAID 1 or NAS for backup..</li><li>Use the third page as a control: Fill the drive and measure the speed drop..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;RAID 0 holds working media only and originals are backed up elsew…&quot; from &quot;storage&quot;, then version B using &quot;A RAID 1 or NAS backup job runs.&quot; from &quot;SSD RAID: Edit Array, Not Archive&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;3-2-1 Backup: Finish It Today&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not make RAID 0 the only storage; one drive failure takes all …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not plan to back up tomorrow; if the card is lost, three copie…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Only the result is kept, not the condition</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>RAID 0 holds working media only and originals are backed up elsewhere.</li><li>A RAID 1 or NAS backup job runs.</li><li>A full-drive test logs the write-speed drop.</li><li>Three copies complete the same day with matching file counts.</li><li>Two media types are used, one offsite or cloud.</li><li>The card is formatted only after all three are confirmed.</li><li>Confirm the card plays back before copying</li><li>Copy to the first working drive</li><li>Verify file count and decode with a checksum tool</li><li>Rename date_project_camera_card</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "storage", go back to <a href="https://tools.tvcn.org/en/article/storage/">storage</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tools.tvcn.org/en/article/ssd-raid/">SSD RAID: Edit Array, Not Archive</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tools.tvcn.org/en/article/backup-3-2-1/">3-2-1 Backup: Finish It Today</a> as a self-test sheet.</li></ul></section><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/deep-storage-chain-en.svg" alt="Editorial cover for Storage chain: card, SSD, NAS and LTO" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/deep-storage-chain-steps.svg" alt="Diagram: Storage chain: card, SSD, NAS and LTO." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Read &quot;storage&quot; and &quot;SSD RAID: Edit Array, Not Archive&quot;: write the condition first, then check whether the failure can be recorded. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
-
-
+<h2 id="section-2">Start with the answer</h2>
+<p>Task: in one working session, join storage, SSD RAID: Edit Array, Not Archive and 3-2-1 Backup: Finish It Today into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.</p>
+<p>Conclusion: set the input with RAID 0 holds working media only and originals are backed up elsewhere, run one minimal action with A RAID 1 or NAS backup job runs, and judge hand-off with A full-drive test logs the write-speed drop. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.</p>
+<h2 id="section-3">Conditions</h2>
+<table>
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm</th>
+<th>Not applicable / common error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input for storage</td>
+<td>Single page, material list and on-site record</td>
+<td>Do not make RAID 0 the only storage; one drive failure takes all …</td>
+</tr>
+<tr>
+<td>Intermediate result of SSD RAID: Edit Array, Not Archive</td>
+<td>Single page, sample or project file</td>
+<td>Do not plan to back up tomorrow; if the card is lost, three copie…</td>
+</tr>
+<tr>
+<td>Hand-off gate of 3-2-1 Backup: Finish It Today</td>
+<td>Single page and a third review</td>
+<td>Only the result is kept, not the condition</td>
+</tr>
+<tr>
+<td>Record and playback</td>
+<td>Same record sheet, same conditions</td>
+<td>Recording only conclusions makes the result irreproducible</td>
+</tr>
+<tr>
+<td>Time and equipment</td>
+<td>Call sheet, equipment list or project version</td>
+<td>Changing two things at once prevents attribution</td>
+</tr>
+</tbody>
+</table>
+<p>This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.</p>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li>Write material, environment and acceptance in three rows; copy RAID 0 holds working media only and originals are backed up elsewhere into the first row.</li>
+<li>Run only storage for 20 minutes. Do not add the method from SSD RAID: Edit Array, Not Archive.</li>
+<li>Attach SSD RAID: Edit Array, Not Archive: treat A RAID 1 or NAS backup job runs as a mid-point gate and stop there if it fails.</li>
+<li>Use 3-2-1 Backup: Finish It Today as a control and judge the visible change with A full-drive test logs the write-speed drop.</li>
+<li>Change one variable per round; archive the failed and successful versions together.</li>
+<li>Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.</li>
+</ol>
+<p>This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.</p>
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Operation</th>
+<th>Result and check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Write the condition sheet with RAID 0 holds working media only and originals are backed up elsewhere and lock material and equipment</td>
+<td>Three rows complete; another person can restate the input</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Make version A using only storage</td>
+<td>Continue only when RAID 0 holds working media only and originals are backed up elsewhere holds</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Make version B by adding SSD RAID: Edit Array, Not Archive and checking A RAID 1 or NAS backup job runs</td>
+<td>The two versions differ in one variable</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Review with 3-2-1 Backup: Finish It Today against A full-drive test logs the write-speed drop</td>
+<td>Keep the change if a difference is observable; otherwise revert</td>
+</tr>
+</tbody>
+</table>
+<p>Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.</p>
+<h2 id="section-6">Decision table</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Preferred action</th>
+<th>Alternative</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Do not make RAID 0 the only storage; one drive failure takes all …</td>
+<td>Rewrite row one of the condition sheet as a tickable version of RAID 0 holds working media only and originals are backed up elsewhere</td>
+<td>Return to the single page storage</td>
+<td>A third person can restate the input</td>
+</tr>
+<tr>
+<td>Do not plan to back up tomorrow; if the card is lost, three copie…</td>
+<td>Revert to fallback and keep one change</td>
+<td>Isolate the point in a 10-minute test</td>
+<td>Playbacks differ in one variable only</td>
+</tr>
+<tr>
+<td>Only the result is kept, not the condition</td>
+<td>Rewrite A full-drive test logs the write-speed drop as a visible or audible action</td>
+<td>Move to a closer observation point</td>
+<td>The change is visible without explanation</td>
+</tr>
+<tr>
+<td>The next person cannot repeat the result</td>
+<td>Complete the variable log and keep the failed version</td>
+<td>Agree a same-condition review time</td>
+<td>They finish one independent run from the record</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">Failure and fix</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Real cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Do not make RAID 0 the only storage; one drive failure takes all …</td>
+<td>Input conditions were never written in a checkable form</td>
+<td>Rewrite row one with RAID 0 holds working media only and originals are backed up elsewhere</td>
+</tr>
+<tr>
+<td>Do not plan to back up tomorrow; if the card is lost, three copie…</td>
+<td>Both versions changed several factors, so nothing can be attributed</td>
+<td>Revert and keep a single change</td>
+</tr>
+<tr>
+<td>Only the result is kept, not the condition</td>
+<td>The acceptance line states a conclusion, not an observable signal</td>
+<td>Rewrite A full-drive test logs the write-speed drop as a concrete action or state</td>
+</tr>
+<tr>
+<td>Another person cannot repeat the result</td>
+<td>Failed versions and the variable log were not kept</td>
+<td>Archive the failure and complete the log</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">Acceptance checklist</h2>
+<ul>
+<li>[ ] RAID 0 holds working media only and originals are backed up elsewhere</li>
+<li>[ ] A RAID 1 or NAS backup job runs</li>
+<li>[ ] A full-drive test logs the write-speed drop</li>
+<li>[ ] Three copies complete the same day with matching file counts</li>
+<li>[ ] Two media types are used, one offsite or cloud</li>
+<li>[ ] The card is formatted only after all three are confirmed</li>
+<li>[ ] All three gates (RAID 0 holds working media only and originals are backed up elsewhere; A RAID 1 or NAS backup job runs; A full-drive test logs the write-speed drop) were checked and ticked in the record.</li>
+<li>[ ] Both the fallback and the candidate version have records and the failure reason is traceable.</li>
+</ul>
+<h2 id="section-9">Reusable output</h2>
+<p><a href="../../../assets/templates/deep-storage-chain-record.en.md" download>Download the Storage chain: card, SSD, NAS and LTO record template (Markdown)</a></p>
+<p>The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.</p>
+<h2 id="section-10">Boundaries</h2>
+<ul>
+<li>This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.</li>
+<li>Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.</li>
+<li>Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
@@ -77,7 +248,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-8">References and further reading</h2>
+<h2 id="section-11">References and further reading</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
@@ -90,7 +261,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>

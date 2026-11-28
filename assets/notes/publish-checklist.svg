@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">发布前十二项检查与放行决策</title>
+  <desc id="desc">授权、技术、发布三组各四项检查汇入放行门。任一阻断项未关闭就暂停；十二项都有证据后，私密上传并用手机复核，再公开。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16243a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#77e0d2"/>
+    </marker>
+    <style>
+      .title{font:700 38px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#f5f7fb}
+      .sub{font:400 20px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#aebbd0}
+      .head{font:700 25px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#f5f7fb}
+      .body{font:400 19px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#dce5f2}
+      .small{font:400 17px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#aebbd0}
+      .accent{font:700 21px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#77e0d2}
+      .warn{font:700 21px 'Microsoft YaHei','PingFang SC',sans-serif;fill:#ffd27a}
+      .flow{fill:none;stroke:#77e0d2;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="60" y="48" width="8" height="70" rx="4" fill="#77e0d2"/>
+  <text x="88" y="83" class="title">发布前 12 项：有证据才放行</text>
+  <text x="88" y="116" class="sub">授权、技术、发布三组，每组四项；不靠“应该没问题”</text>
+
+  <rect x="60" y="150" width="370" height="330" rx="20" fill="#15243a" stroke="#77e0d2" stroke-width="2"/>
+  <rect x="60" y="150" width="370" height="62" rx="20" fill="#173b36"/>
+  <text x="245" y="190" text-anchor="middle" class="head">授权 · 4 项</text>
+  <text x="92" y="247" class="body">01  音乐、素材、字体许可</text>
+  <line x1="88" y1="267" x2="402" y2="267" stroke="#2b3c55"/>
+  <text x="92" y="302" class="body">02  肖像与场地签署</text>
+  <line x1="88" y1="322" x2="402" y2="322" stroke="#2b3c55"/>
+  <text x="92" y="357" class="body">03  生成素材记录与披露</text>
+  <line x1="88" y1="377" x2="402" y2="377" stroke="#2b3c55"/>
+  <text x="92" y="412" class="body">04  期限、地区、平台可查</text>
+  <text x="92" y="451" class="small">证据：许可、签署、授权索引</text>
+
+  <rect x="455" y="150" width="370" height="330" rx="20" fill="#15243a" stroke="#77e0d2" stroke-width="2"/>
+  <rect x="455" y="150" width="370" height="62" rx="20" fill="#173b36"/>
+  <text x="640" y="190" text-anchor="middle" class="head">技术 · 4 项</text>
+  <text x="487" y="247" class="body">05  导出规格符合目标</text>
+  <line x1="483" y1="267" x2="797" y2="267" stroke="#2b3c55"/>
+  <text x="487" y="302" class="body">06  声音读数符合目标</text>
+  <line x1="483" y1="322" x2="797" y2="322" stroke="#2b3c55"/>
+  <text x="487" y="357" class="body">07  最终成片完整回放</text>
+  <line x1="483" y1="377" x2="797" y2="377" stroke="#2b3c55"/>
+  <text x="487" y="412" class="body">08  字幕文字、时码、安全区</text>
+  <text x="487" y="451" class="small">证据：媒体信息、读数、回放记录</text>
+
+  <rect x="850" y="150" width="370" height="330" rx="20" fill="#15243a" stroke="#77e0d2" stroke-width="2"/>
+  <rect x="850" y="150" width="370" height="62" rx="20" fill="#173b36"/>
+  <text x="1035" y="190" text-anchor="middle" class="head">发布 · 4 项</text>
+  <text x="882" y="247" class="body">09  标题说明不误导</text>
+  <line x1="878" y1="267" x2="1192" y2="267" stroke="#2b3c55"/>
+  <text x="882" y="302" class="body">10  封面缩略图不裁主体</text>
+  <line x1="878" y1="322" x2="1192" y2="322" stroke="#2b3c55"/>
+  <text x="882" y="357" class="body">11  备份与版本已锁定</text>
+  <line x1="878" y1="377" x2="1192" y2="377" stroke="#2b3c55"/>
+  <text x="882" y="412" class="body">12  时间、时区、私密预览</text>
+  <text x="882" y="451" class="small">证据：预览截图、归档、发布记录</text>
+
+  <path d="M245 480 V510 H420 M640 480 V510 H640 M1035 480 V510 H860 M420 510 H860" fill="none" stroke="#77e0d2" stroke-width="3"/>
+  <path d="M640 500 V530" class="flow"/>
+
+  <rect x="60" y="530" width="1160" height="112" rx="20" fill="#101b2c" stroke="#ffd27a" stroke-width="3"/>
+  <text x="92" y="568" class="warn">放行门</text>
+  <rect x="230" y="550" width="400" height="72" rx="14" fill="#2a2028" stroke="#fb7185" stroke-width="2"/>
+  <text x="250" y="580" class="warn">任一阻断项未关闭</text>
+  <text x="250" y="608" class="body">暂停发布，修复并复验</text>
+  <rect x="670" y="550" width="520" height="72" rx="14" fill="#173b36" stroke="#77e0d2" stroke-width="2"/>
+  <text x="690" y="580" class="accent">12 项均有证据</text>
+  <text x="690" y="608" class="body">私密上传 → 手机复核 → 批准公开</text>
+
+  <text x="640" y="684" text-anchor="middle" class="sub">决策依据：授权缺口、成片故障或发布信息错误，都不能带到公开页面。</text>
+</svg>

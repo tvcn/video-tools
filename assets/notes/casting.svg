@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>选角与安全同意流程</title>
+  <desc>选角从角色动作开始，依次核对知情同意、试镜安全、可重复任务和备选方案，最终形成带撤回窗口的录用记录。</desc>
+  <style>
+    .bg{fill:#f4f1eb}.panel{fill:#fffdf8;stroke:#171513;stroke-opacity:.18;stroke-width:2}.title{font:700 34px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.sub{font:400 18px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#59605c}.n{font:700 18px ui-monospace,Consolas,monospace;fill:#fff}.h{font:700 24px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.b{font:400 18px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#303430}.line{stroke:#3d6d8a;stroke-width:3;fill:none}.circle{fill:#3d6d8a}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="64">先写角色要做什么，再处理同意与安全</text>
+  <text class="sub" x="64" y="102">试镜不是收集隐私，也不要求高风险表演；每一步都要能停、能撤回、能换备选。</text>
+  <rect class="panel" x="64" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="98" cy="208" r="17"/><text class="n" x="98" y="214" text-anchor="middle">1</text>
+  <text class="h" x="130" y="216">角色动作</text>
+  <text class="b" x="88" y="270">写具体任务和难度</text>
+  <text class="b" x="88" y="308">标明服装、设备与风险</text>
+  <text class="b" x="88" y="346">不索取无关个人信息</text>
+  <rect class="panel" x="309" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="343" cy="208" r="17"/><text class="n" x="343" y="214" text-anchor="middle">2</text>
+  <text class="h" x="375" y="216">知情同意</text>
+  <text class="b" x="333" y="270">用途、期限和平台</text>
+  <text class="b" x="333" y="308">可拒绝和可撤回片段</text>
+  <text class="b" x="333" y="346">未成年人需监护流程</text>
+  <rect class="panel" x="554" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="588" cy="208" r="17"/><text class="n" x="588" y="214" text-anchor="middle">3</text>
+  <text class="h" x="620" y="216">安全试镜</text>
+  <text class="b" x="578" y="270">场地、路线和陪试人员</text>
+  <text class="b" x="578" y="308">停止词与休息安排</text>
+  <text class="b" x="578" y="346">高风险动作交专业人员</text>
+  <rect class="panel" x="799" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="833" cy="208" r="17"/><text class="n" x="833" y="214" text-anchor="middle">4</text>
+  <text class="h" x="865" y="216">可复现反馈</text>
+  <text class="b" x="823" y="270">同一场景比较表演</text>
+  <text class="b" x="823" y="308">记录选择与放弃原因</text>
+  <text class="b" x="823" y="346">避免临场无限加戏</text>
+  <rect class="panel" x="1044" y="168" width="172" height="260" rx="14"/>
+  <circle class="circle" cx="1078" cy="208" r="17"/><text class="n" x="1078" y="214" text-anchor="middle">5</text>
+  <text class="h" x="1100" y="216">录用</text>
+  <text class="b" x="1068" y="270">档期与报价</text>
+  <text class="b" x="1068" y="308">使用范围</text>
+  <text class="b" x="1068" y="346">备份人选</text>
+  <path class="line" d="M279 298 L309 298 M524 298 L554 298 M769 298 L799 298 M1014 298 L1044 298"/>
+  <rect class="panel" x="64" y="482" width="1152" height="140" rx="16"/>
+  <text class="h" x="94" y="532">录用记录必须闭合</text>
+  <text class="b" x="94" y="572">角色版本 · 同意版本 · 风险检查 · 试镜条次 · 选择依据 · 撤回窗口 · 备份人 · 通知对象</text>
+  <text class="b" x="94" y="604">任何一项缺失，都先补记录，不要求演员用现场即兴弥补制片缺口。</text>
+</svg>

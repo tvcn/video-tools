@@ -31,7 +31,7 @@
 <meta name="twitter:description" content="备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="3-2-1 备份：从卡到异地">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"3-2-1 备份：从卡到异地","description":"备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/deep-backup-321/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"3-2-1 备份：从卡到异地","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/deep-backup-321/","datePublished":"2026-11-20","dateModified":"2026-11-27"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"3-2-1 备份：从卡到异地","item":"https://tools.tvcn.org/article/deep-backup-321/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"3-2-1 备份：从卡到异地","description":"备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/deep-backup-321/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"3-2-1 备份：从卡到异地","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/deep-backup-321/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"3-2-1 备份：从卡到异地","item":"https://tools.tvcn.org/article/deep-backup-321/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,23 +51,194 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>3-2-1 备份：从卡到异地</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 深读</p><h1>3-2-1 备份：从卡到异地</h1><p class="article-deck">备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。</p><div class="article-meta"><span>4 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">问题</a></li><li><a href="#section-2">判断</a></li><li><a href="#section-3">做法</a></li><li><a href="#section-4">现场案例</a></li><li><a href="#section-5">失败表</a></li><li><a href="#section-6">验收</a></li><li><a href="#section-7">替代方案</a></li><li><a href="#section-8">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 深读</p><h1>3-2-1 备份：从卡到异地</h1><p class="article-deck">备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。</p><div class="article-meta"><span>7 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
-<article class="article-body"><p>备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。 单看《3-2-1 备份：当天做完》只能解决一个局部；把《3-2-1 备份：当天做完》《NAS：团队共享》《LTO 归档：长期冷备》接成一条链，才会暴露“条件没写、变量太多、结果无法复现”的真问题。</p>
+<article class="article-body"><p>备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。 本页把「3-2-1 备份：当天做完」「NAS：团队共享」「LTO 归档：长期冷备」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="deep-backup-321-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-backup-321.svg" width="1280" height="720" alt="3-2-1 备份：从卡到异地 决策图：从条件经三道门槛到同条件对照与验收。">
+  <figcaption>从左侧「3-2-1 备份：当天做完」向右看：先用「当天完成三份拷贝，文件数一致」定输入，再用「使用两种介质，其中一份在异地或云端」做动作，最后用「卡格式化发生在三份确认之后」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-
-<section><h2 id="section-1">问题</h2><p>这一页的问题不是“方法不够多”，而是三个环节各自成立、合起来却不成立：条件没写、变量太多、结果不能复现。</p><p>本页按“先定条件—再做判断—只改一个变量—留下证据”的顺序；每一步都能被下一个人复述，才算完成。</p></section>
-<section><h2 id="section-2">判断</h2><ul><li>《3-2-1 备份：当天做完》的第一道门槛：当天完成三份拷贝，文件数一致</li><li>《NAS：团队共享》的第二道门槛：使用两种介质，其中一份在异地或云端</li><li>《LTO 归档：长期冷备》的第三道门槛：卡格式化发生在三份确认之后</li></ul><p>三条里有一条不成立，就先回到对应单页；不要用整条链掩盖一个没解决的单点。</p></section>
-<section><h2 id="section-3">做法</h2><ol><li>先写条件：把《3-2-1 备份：当天做完》里“当天拷卡到 SSD”落到一张三行表：素材、环境、验收。</li><li>再做一次最小动作：只按《3-2-1 备份：当天做完》的步骤做 30 秒，不加入第二页的方法。</li><li>把《NAS：团队共享》的步骤接上：再拷到另一块硬盘。</li><li>用《LTO 归档：长期冷备》做对照：最后传 NAS 或云，三份完成再格式化卡。</li><li>每改一次只动一个变量；其他条件写进记录，不靠记忆。</li><li>把失败也拍下来：失败版本和成功版本并排，才知道哪一步不能省。</li><li>让下一个人按记录复现一次；他做不出来，说明记录还不够。</li></ol></section>
-<section><h2 id="section-4">现场案例</h2><p>可复现实验（不是客户案例）：拿 30 秒素材，先按《3-2-1 备份：当天做完》的“当天完成三份拷贝，文件数一致”做 A 版；再按《NAS：团队共享》的“使用两种介质，其中一份在异地或云端”做 B 版；两版只允许一个变量不同。把两版并排看，记录《LTO 归档：长期冷备》里最先崩的是哪一项：条件、动作还是验收。如果一次就成功，说明变量还不够多，再加一个现实限制重做。</p></section>
-<section><h2 id="section-5">失败表</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>现象</th><th>原因</th><th>替换动作</th></tr></thead><tbody><tr><td>别把“明天再备份”当计划；卡一丢，三份都来不及</td><td>条件没写清</td><td>回到第一页重写三行表</td></tr><tr><td>别给全组读写权限；两个人同时改一个文件，版本就没了</td><td>条件没写清</td><td>回到第一页重写三行表</td></tr><tr><td>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完</td><td>条件没写清</td><td>回到第一页重写三行表</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">验收</h2><ul><li>当天完成三份拷贝，文件数一致。</li><li>使用两种介质，其中一份在异地或云端。</li><li>卡格式化发生在三份确认之后。</li><li>先确认卡上素材能正常回放</li><li>拷到第一块工作盘</li><li>用校验工具比对文件数量和解码</li><li>改名为日期_项目_机位_卡号</li><li>拷到第二块备份盘</li><li>用户组和只读权限已配置，不是全员可写。</li><li>回收站开启，删除的文件能找回。</li></ul></section>
-<section><h2 id="section-7">替代方案</h2><ul><li>只处理《3-2-1 备份：当天做完》里的单点问题：回到<a href="https://tools.tvcn.org/article/backup-3-2-1/">《3-2-1 备份：当天做完》</a>，不要用整条链。</li><li>只比较两个动作：看<a href="https://tools.tvcn.org/article/nas/">《NAS：团队共享》</a>，先不改第三页。</li><li>只做验收：看<a href="https://tools.tvcn.org/article/lto-archive/">《LTO 归档：长期冷备》</a>，把判断表拿去做自测。</li></ul></section><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/deep-backup-321.svg" alt="3-2-1 备份：从卡到异地 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/deep-backup-321-steps.svg" alt="3-2-1 备份：从卡到异地的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“3-2-1 备份：当天做完”和“NAS：团队共享”两处，先定条件，再看失败能不能被记录下来。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
-
-
+<h2 id="section-2">先看结论</h2>
+<p>任务：在一次工作会话中把「3-2-1 备份：当天做完」「NAS：团队共享」「LTO 归档：长期冷备」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
+<p>结论：先用「当天完成三份拷贝，文件数一致」确定输入；再用「使用两种介质，其中一份在异地或云端」做一次最小动作；最后用「卡格式化发生在三份确认之后」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<h2 id="section-3">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「3-2-1 备份：当天做完」的输入</td>
+<td>对应单页、素材清单与现场记录</td>
+<td>别把“明天再备份”当计划；卡一丢，三份都来不及</td>
+</tr>
+<tr>
+<td>「NAS：团队共享」的中间结果</td>
+<td>对应单页、样片或工程文件</td>
+<td>别给全组读写权限；两个人同时改一个文件，版本就没了</td>
+</tr>
+<tr>
+<td>「LTO 归档：长期冷备」的交接判据</td>
+<td>对应单页与第三次复核</td>
+<td>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完</td>
+</tr>
+<tr>
+<td>记录与回放</td>
+<td>同一份记录表、同一组条件</td>
+<td>只记结论不记条件，下一个人无法复做</td>
+</tr>
+<tr>
+<td>时间与设备</td>
+<td>通告单、设备清单或工程版本</td>
+<td>同时改两处，结果无法归因</td>
+</tr>
+</tbody>
+</table>
+<p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>用三行表写下素材、环境与验收判据，第一行直接抄入「当天完成三份拷贝，文件数一致」。</li>
+<li>只按「3-2-1 备份：当天做完」做 20 分钟最小动作，不加入「NAS：团队共享」的方法。</li>
+<li>接上「NAS：团队共享」：把「使用两种介质，其中一份在异地或云端」作为中途检查点，达不到就停在这里修。</li>
+<li>用「LTO 归档：长期冷备」做对照，按「卡格式化发生在三份确认之后」判断变化是否可见。</li>
+<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
+<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+</ol>
+<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
+<h2 id="section-5">完整例子</h2>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>操作</th>
+<th>结果与判据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>按「当天完成三份拷贝，文件数一致」写条件表并锁定素材与设备</td>
+<td>三行齐全，下一个人能读出输入</td>
+</tr>
+<tr>
+<td>2</td>
+<td>做 A 版，只执行「3-2-1 备份：当天做完」</td>
+<td>「当天完成三份拷贝，文件数一致」成立再继续，否则停在单点</td>
+</tr>
+<tr>
+<td>3</td>
+<td>做 B 版，加入「NAS：团队共享」并检查「使用两种介质，其中一份在异地或云端」</td>
+<td>两版只有一个变量不同</td>
+</tr>
+<tr>
+<td>4</td>
+<td>用「LTO 归档：长期冷备」复核「卡格式化发生在三份确认之后」</td>
+<td>能指出可观察变化则保留，否则撤销</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<h2 id="section-6">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>别把“明天再备份”当计划；卡一丢，三份都来不及</td>
+<td>回到条件表第一行，把「当天完成三份拷贝，文件数一致」写成可勾选判据</td>
+<td>先退回「3-2-1 备份：当天做完」单页</td>
+<td>第三个人能照表复述输入</td>
+</tr>
+<tr>
+<td>别给全组读写权限；两个人同时改一个文件，版本就没了</td>
+<td>退回保底版本，只保留一个改动再重做</td>
+<td>缩短到 10 分钟只测这一点</td>
+<td>两版回放只有一个变量不同</td>
+</tr>
+<tr>
+<td>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完</td>
+<td>把「卡格式化发生在三份确认之后」改写成能看见或听到的动作</td>
+<td>换一个更近的观察点</td>
+<td>不看说明也能指出变化</td>
+</tr>
+<tr>
+<td>交接后对方复做不出来</td>
+<td>补齐变量日志与失败版本</td>
+<td>约定同条件复核时间</td>
+<td>对方按记录独立完成一次</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>别把“明天再备份”当计划；卡一丢，三份都来不及</td>
+<td>输入条件没有落到可核对的记录</td>
+<td>用「当天完成三份拷贝，文件数一致」重写条件表第一行</td>
+</tr>
+<tr>
+<td>别给全组读写权限；两个人同时改一个文件，版本就没了</td>
+<td>两版同时改动多个因素，无法归因</td>
+<td>退回保底版本，只保留一个改动</td>
+</tr>
+<tr>
+<td>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完</td>
+<td>验收句只写结论，没有可观察信号</td>
+<td>把「卡格式化发生在三份确认之后」改成具体动作或状态</td>
+</tr>
+<tr>
+<td>下一个人照记录做不出同样结果</td>
+<td>失败版本与变量日志没有留存</td>
+<td>存档失败版本并补写变量日志</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">验收清单</h2>
+<ul>
+<li>[ ] 当天完成三份拷贝，文件数一致</li>
+<li>[ ] 使用两种介质，其中一份在异地或云端</li>
+<li>[ ] 卡格式化发生在三份确认之后</li>
+<li>[ ] 先确认卡上素材能正常回放</li>
+<li>[ ] 拷到第一块工作盘</li>
+<li>[ ] 用校验工具比对文件数量和解码</li>
+<li>[ ] 已用「当天完成三份拷贝，文件数一致」「使用两种介质，其中一份在异地或云端」「卡格式化发生在三份确认之后」逐项判定并留下勾选记录。</li>
+<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+</ul>
+<h2 id="section-9">可复用产出</h2>
+<p><a href="../../assets/templates/deep-backup-321-record.zh.md" download>下载3-2-1 备份：从卡到异地记录模板（Markdown）</a></p>
+<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<h2 id="section-10">边界</h2>
+<ul>
+<li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
+<li>来源只支撑术语与通用规则，不验证本页的条件组合、时间数值与验收门槛。</li>
+<li>设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。</li>
+</ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
 <div><b>复核环境</b><p>Windows 11 + Chrome；按公开资料与现场手册复核；不声称逐帧实测。</p></div>
@@ -77,7 +248,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-8">参考与延伸阅读</h2>
+<h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 <li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「判断」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -90,7 +261,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

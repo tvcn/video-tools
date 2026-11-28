@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>中央预备调用回路</title>
+  <desc>拍摄、后期、器材与场地四个预算块只共用一笔中央预备；超支先减范围，确需调用时经过审批并更新四块余额。</desc>
+  <style>
+    .bg{fill:#f4f1eb}.panel{fill:#fffdf8;stroke:#171513;stroke-opacity:.18;stroke-width:2}.band{fill:#e8eef2}.title{font:700 34px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.sub{font:400 18px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#59605c}.h{font:700 24px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.b{font:400 19px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#303430}.small{font:400 16px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#59605c}.accent{fill:#3d6d8a}.warn{fill:#b05a4d}.line{stroke:#3d6d8a;stroke-width:3;fill:none}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="64">中央预备：只计提一次，调用要留证据</text>
+  <text class="sub" x="64" y="102">预备金不是利润，也不是每块预算的隐藏缓冲。先在同一块内减范围，再决定是否申请调用。</text>
+  <g>
+    <rect class="panel" x="64" y="158" width="245" height="150" rx="14"/>
+    <text class="h" x="88" y="202">拍摄执行</text>
+    <text class="b" x="88" y="244">人员、交通、餐费</text>
+    <text class="small" x="88" y="278">超支：先删最低优先级镜头</text>
+  </g>
+  <g>
+    <rect class="panel" x="329" y="158" width="245" height="150" rx="14"/>
+    <text class="h" x="353" y="202">后期</text>
+    <text class="b" x="353" y="244">剪辑、调色、混音</text>
+    <text class="small" x="353" y="278">超支：先减修改轮次</text>
+  </g>
+  <g>
+    <rect class="panel" x="594" y="158" width="245" height="150" rx="14"/>
+    <text class="h" x="618" y="202">器材与场地</text>
+    <text class="b" x="618" y="244">租赁、运输、许可</text>
+    <text class="small" x="618" y="278">超支：比较替代方案</text>
+  </g>
+  <g>
+    <rect class="panel" x="859" y="158" width="245" height="150" rx="14"/>
+    <circle class="warn" cx="893" cy="197" r="10"/>
+    <text class="h" x="915" y="205">中央预备</text>
+    <text class="b" x="883" y="246">全项目只留一笔</text>
+    <text class="small" x="883" y="280">用途、批准人与额度写清</text>
+  </g>
+  <path class="line" d="M186 308 L186 378 L598 378 L598 430"/>
+  <path class="line" d="M451 308 L451 378 L598 378"/>
+  <path class="line" d="M716 308 L716 378 L650 378"/>
+  <path class="line" d="M981 308 L981 378 L702 378 L702 430"/>
+  <g>
+    <rect class="band" x="220" y="430" width="330" height="160" rx="16"/>
+    <text class="h" x="250" y="478">1. 触发条件</text>
+    <text class="b" x="250" y="522">补拍、改期、已批变更</text>
+    <text class="small" x="250" y="556">日常可预见支出不得挤占预备</text>
+  </g>
+  <g>
+    <rect class="band" x="570" y="430" width="330" height="160" rx="16"/>
+    <text class="h" x="600" y="478">2. 审批调用</text>
+    <text class="b" x="600" y="522">一笔调出，一笔调入</text>
+    <text class="small" x="600" y="556">保留负责人、日期和原因</text>
+  </g>
+  <g>
+    <rect class="band" x="920" y="430" width="245" height="160" rx="16"/>
+    <text class="h" x="950" y="478">3. 重新闭合</text>
+    <text class="b" x="950" y="522">四块加未分配</text>
+    <text class="small" x="950" y="556">必须等于预算总额</text>
+  </g>
+  <path class="line" d="M550 510 L570 510 M900 510 L920 510"/>
+  <line x1="64" y1="644" x2="1164" y2="644" stroke="#171513" stroke-opacity=".14"/>
+  <text class="small" x="64" y="678">TVCN 原创示意：先减范围，再调用；批准记录必须回到预算表。</text>
+</svg>

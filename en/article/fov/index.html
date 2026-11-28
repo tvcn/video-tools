@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle · TVCN</title>
-<meta name="description" content="Enter sensor width and focal length to estimate horizontal field of view, and decide whether a lens is wide enough for a room, a landscape, or a close-up.">
+<meta name="description" content="Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; inclu">
 
 <meta name="author" content="TVCN Tools Desk">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle · TVCN">
-<meta property="og:description" content="Enter sensor width and focal length to estimate horizontal field of view, and decide whether a lens is wide enough for a room, a landscape, or a close-up.">
+<meta property="og:description" content="Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; inclu">
 <meta property="og:url" content="https://tools.tvcn.org/en/article/fov/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle · TVCN">
-<meta name="twitter:description" content="Enter sensor width and focal length to estimate horizontal field of view, and decide whether a lens is wide enough for a room, a landscape, or a close-up.">
+<meta name="twitter:description" content="Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; inclu">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle","description":"Enter sensor width and focal length to estimate horizontal field of view, and decide whether a lens is wide enough for a room, a landscape, or a close-up.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/fov/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/fov/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle","item":"https://tools.tvcn.org/en/article/fov/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle","description":"Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; inclu","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/fov/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/fov/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle","item":"https://tools.tvcn.org/en/article/fov/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,50 +51,256 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
       <div class="breadcrumbs"><a href="../../../">TVCN</a><span>/</span><a href="../../../articles/">All articles</a></div>
-      <header class="article-hero"><p class="eyebrow">CALC / FOV</p><h1>Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle</h1><p class="article-deck">Enter sensor width and focal length to estimate horizontal field of view, and decide whether a lens is wide enough for a room, a landscape, or a close-up.</p><div class="article-meta"><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>2026-11-20</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">What this calculator solves</a></li><li><a href="#section-3">Formula</a></li><li><a href="#section-4">Common sensor widths</a></li><li><a href="#section-5">How to use it</a></li><li><a href="#section-6">Three checks</a></li><li><a href="#section-7">Boundary</a></li><li><a href="#section-8">Practice</a></li><li><a href="#section-7">Field check: measure the frame with a door</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+      <header class="article-hero"><p class="eyebrow">CALC / FOV</p><h1>Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle</h1><p class="article-deck">Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; includes a worked case, decision tables and a downloadable field record.</p><div class="article-meta"><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>2026-11-20</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Field-of-view and camera-distance calculator</a></li><li><a href="#section-4">When to use it</a></li><li><a href="#section-5">Formula</a></li><li><a href="#section-6">Conversion example: how far back for a 6m scene</a></li><li><a href="#section-7">Input-output decision table</a></li><li><a href="#section-8">What to change when space is tight</a></li><li><a href="#section-9">Field check: measure the frame with a door</a></li><li><a href="#section-10">Common failures and fixes</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
       <section class="article-body"><!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
-<figure data-image-nature="editorial-illustration">
-  <img src="../../../assets/notes/fov-en.svg" alt="Field of view: frame and focal length together">
-  <figcaption>Same focal length: a smaller frame is a narrower view. Narrower is not a zoom. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption>
+<figure class="fov-diagram" data-media-id="fov-framing-plot" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/fov-en.svg" width="1280" height="720" alt="A 35mm lens on full frame covers about 3.09m at 3m; a 6m scene needs about 5.83m of camera distance">
+  <figcaption>Compare the two camera positions: coverage at 3m falls below the 6m target line and meets it at about 5.83m. Calculate coverage before deciding to move back or change lenses. Original TVCN geometry diagram, not a location photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-<h2 id="section-2">What this calculator solves</h2>
-<p>“Is a 24mm wide enough indoors?” “Will an 85mm feel too tight for a person?” Do not guess. Estimate the horizontal angle first.</p>
-<h2 id="section-3">Formula</h2>
-<p>[
-\theta = 2 \times \arctan\left(\frac{w}{2f}\right)
-]</p>
-<p>Where (w) is sensor width, (f) is focal length, and (\theta) is the horizontal field of view.</p>
-<h2 id="section-4">Common sensor widths</h2>
-<ul>
-<li>Full frame: 36mm</li>
-<li>APS-C: 23.5mm</li>
-<li>M4/3: 17.3mm</li>
-</ul>
-<h2 id="section-5">How to use it</h2>
+<h2 id="section-2">Start with the answer</h2>
+<p>A 35mm lens on a full-frame camera gives a horizontal field of view of about 54.4°. At a camera distance of 3m, it covers about 3.09m horizontally. To fit a 6m-wide doorway, the camera needs to be at least about 5.83m away. A 24mm lens covers about 4.50m at 3m, which is wider but still short of 6m.</p>
+<p>This is not a rule of thumb about whether 35mm is “wide enough.” It is a checkable chain: <strong>sensor width and focal length set the angle; angle and camera distance set the coverage width.</strong></p>
+<section class="calc-widget" data-calculator="fov">
+<h2 id="section-3">Field-of-view and camera-distance calculator</h2>
+<p class="calc-lede">Enter the real frame, focal length, target width and camera distance to get horizontal angle, current coverage and the minimum distance.</p>
+<div class="calc-grid"><label class="calc-field"><span>Sensor width</span><select data-calc="sensor" data-default="36"><option value="36" selected>Full frame 36mm</option><option value="23.5">APS-C 23.5mm</option><option value="17.3">M4/3 17.3mm</option></select></label><label class="calc-field"><span>Actual focal length (mm)</span><input type="number" inputmode="decimal" data-calc="focal" data-default="35" value="35" step="0.1" min="0.1"></label><label class="calc-field"><span>Target width (m)</span><input type="number" inputmode="decimal" data-calc="target" data-default="6" value="6" step="0.1" min="0.1"></label><label class="calc-field"><span>Camera distance (m)</span><input type="number" inputmode="decimal" data-calc="distance" data-default="3" value="3" step="0.1" min="0.1"></label></div>
+<div class="calc-output" aria-live="polite"><strong data-out="result">54.4°</strong><span data-out="detail">At 3m, coverage is about 3.09m; 6m needs at least about 5.83m.</span></div>
+<div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
+<p class="calc-formula">θ = 2 × arctan(w ÷ 2f) × 180 ÷ π; coverage = 2 × distance × tan(θ ÷ 2). Geometric estimate only; verify on set.</p>
+<noscript><p class="calc-noscript">With JavaScript off, use the article formulas. Full frame 36mm, 35mm, 6m target, 3m camera: about 54.4°, 3.09m coverage and 5.83m minimum distance.</p></noscript>
+</section><script src="../../../assets/calculators.js" defer></script>
+
+<h2 id="section-4">When to use it</h2>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Where to find it</th>
+<th>Common mistake</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensor width</td>
+<td>Camera specification; check crop or teleconverter mode</td>
+<td>Treating APS-C as a 36mm full-frame sensor</td>
+</tr>
+<tr>
+<td>Actual focal length</td>
+<td>Lens marking or EXIF; read the current zoom value</td>
+<td>Substituting “equivalent focal length” for the real focal length</td>
+</tr>
+<tr>
+<td>Target width</td>
+<td>Measure the full horizontal span that must remain visible</td>
+<td>Measuring only the subject and missing hands, props or safety margin</td>
+</tr>
+<tr>
+<td>Camera distance</td>
+<td>Measure from the focal plane to the target plane</td>
+<td>Measuring tripod-to-wall instead of camera-to-subject or doorway</td>
+</tr>
+</tbody>
+</table>
+<p>Use it to estimate room wides, two-person dialogue, product tables, doorways and environmental coverage. Facial perspective, close-focus distortion, focus breathing and gimbal crop still need an on-set check.</p>
+<h2 id="section-5">Formula</h2>
+<p>Horizontal field of view:</p>
+<p><strong>θ = 2 × arctan(w ÷ (2f)) × 180 ÷ π</strong></p>
+<p>Horizontal coverage at the current camera distance:</p>
+<p><strong>C = 2 × d × tan(θ ÷ 2)</strong></p>
+<p>Minimum camera distance for the target width:</p>
+<p><strong>d ≥ W ÷ (2 × tan(θ ÷ 2)</strong></p>
+<p>Here w is sensor width and f is actual focal length, in the same unit; θ is horizontal field of view; d is camera distance; C is coverage width; and W is target width. Distance and width use the same unit. The formulas do not include distortion, focus breathing or camera crop.</p>
+<h2 id="section-6">Conversion example: how far back for a 6m scene</h2>
+<p>Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Calculation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Find the ratio</td>
+<td>36 ÷ (2 × 35)</td>
+<td>0.5143</td>
+</tr>
+<tr>
+<td>2. Find horizontal field of view</td>
+<td>2 × arctan(0.5143) × 180 ÷ π</td>
+<td>54.4°</td>
+</tr>
+<tr>
+<td>3. Find the half-angle tangent</td>
+<td>tan(54.4° ÷ 2)</td>
+<td>0.5143</td>
+</tr>
+<tr>
+<td>4. Find coverage at 3m</td>
+<td>2 × 3 × 0.5143</td>
+<td>3.09m</td>
+</tr>
+<tr>
+<td>5. Find the minimum distance for 6m</td>
+<td>6 ÷ (2 × 0.5143)</td>
+<td>5.83m</td>
+</tr>
+</tbody>
+</table>
+<p>At 3m, coverage is about 2.91m short of the target. Move back to about 5.83m and add 5%–10% headroom. If moving back would hit a wall or change the blocking, consider a 24mm lens, a vertical frame or a composition that does not require the whole doorway.</p>
+<h2 id="section-7">Input-output decision table</h2>
+<p>All values below assume a nominal 36mm full-frame sensor, a 6m target width and a 3m camera distance.</p>
+<table>
+<thead>
+<tr>
+<th>Actual focal length</th>
+<th style="text-align: right;">Horizontal field of view</th>
+<th style="text-align: right;">Coverage at 3m</th>
+<th style="text-align: right;">Minimum distance for 6m</th>
+<th>On-set reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>24mm</td>
+<td style="text-align: right;">73.7°</td>
+<td style="text-align: right;">4.50m</td>
+<td style="text-align: right;">4.00m</td>
+<td>Still short at 3m; move to about 4m</td>
+</tr>
+<tr>
+<td>35mm</td>
+<td style="text-align: right;">54.4°</td>
+<td style="text-align: right;">3.09m</td>
+<td style="text-align: right;">5.83m</td>
+<td>Useful medium view; a 6m wide needs distance</td>
+</tr>
+<tr>
+<td>50mm</td>
+<td style="text-align: right;">39.6°</td>
+<td style="text-align: right;">2.16m</td>
+<td style="text-align: right;">8.33m</td>
+<td>Better for people than tight-room wides</td>
+</tr>
+<tr>
+<td>85mm</td>
+<td style="text-align: right;">23.9°</td>
+<td style="text-align: right;">1.27m</td>
+<td style="text-align: right;">14.17m</td>
+<td>Check room and subject distance before use</td>
+</tr>
+</tbody>
+</table>
+<p>On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37.1° horizontal field of view, close to a 52mm full-frame view. Similar angle does not mean identical perspective: the real 35mm perspective still depends on the actual camera position.</p>
+<h2 id="section-8">What to change when space is tight</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>First action</th>
+<th>Do not start with</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Target is only slightly wider than coverage</td>
+<td>Move back 0.5–1m or widen the lens a little</td>
+<td>Changing camera bodies</td>
+<td>Recalculate and review a test take</td>
+</tr>
+<tr>
+<td>Moving back hits a wall or changes blocking</td>
+<td>Use a wider lens, go vertical or remove nonessential objects</td>
+<td>Forcing everything into one wide shot</td>
+<td>Compare subject size, edge stretch and background information</td>
+</tr>
+<tr>
+<td>The person looks natural but the room does not fit</td>
+<td>Keep the person shot and add a separate establishing shot</td>
+<td>Pushing the person back just to show the room</td>
+<td>Cut between a medium and a wide</td>
+</tr>
+<tr>
+<td>Facial edges look distorted</td>
+<td>Move back and use a longer focal length to preserve subject size</td>
+<td>Moving closer to the wide end</td>
+<td>Check the face and straight edges, not only frame centre</td>
+</tr>
+<tr>
+<td>Stabilisation crops the image</td>
+<td>Recalculate for the actual output frame and reserve crop margin</td>
+<td>Assuming the full sensor width remains visible</td>
+<td>Test with stabilisation and delivery mode active</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-9">Field check: measure the frame with a door</h2>
 <ol>
-<li>Choose the sensor width.</li>
-<li>Enter the focal length.</li>
-<li>Read the horizontal angle.</li>
-<li>If the angle is too narrow for the space, go wider; if faces distort, go longer.</li>
+<li>Choose a doorway with a known width and treat both jambs as edges that must remain fully visible.</li>
+<li>Lock camera position, focal length, frame size and stabilisation state; change one variable at a time.</li>
+<li>Record the formula result before shooting a static reference; do not estimate distance from memory.</li>
+<li>On the camera or monitor, check whether both jambs remain visible, the subject is preserved and edge rendering is acceptable.</li>
+<li>Record calculated coverage beside the photographed result. If they differ by more than about 10%, check crop mode, sensor width and the distance measurement.</li>
 </ol>
-<h2 id="section-6">Three checks</h2>
+<div class="table-scroll"><table class="data-table spec-table"><caption>Example field record</caption><thead><tr><th>Lens / frame</th><th>Target width</th><th>Camera distance</th><th>Calculated coverage</th><th>Photographed result</th></tr></thead><tbody><tr><td>35mm / full frame</td><td>6.00m</td><td>3.00m</td><td>3.09m</td><td>Both jambs cropped, matching the calculation</td></tr><tr><td>35mm / full frame</td><td>6.00m</td><td>6.00m</td><td>6.17m</td><td>Doorway complete; subject smaller but acceptable for an establishing shot</td></tr></tbody></table></div>
+
+<p><a href="../../../assets/templates/fov-framing-record.en.md" download>Download the FOV field record template (Markdown)</a></p>
+<h2 id="section-10">Common failures and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Actual cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The calculation says it cannot fit, but the photographed frame does</td>
+<td>Sensor width was still entered as full frame despite active crop</td>
+<td>Check recording or teleconverter mode and recalculate with the real width</td>
+</tr>
+<tr>
+<td>The doorway fits but the person is tiny</td>
+<td>Only environmental width was optimised, not subject scale</td>
+<td>Split an environment wide from a person medium; keep the narrative priority</td>
+</tr>
+<tr>
+<td>The same lens seems to “zoom” after a body change</td>
+<td>Sensor width changed the angle; the lens did not physically zoom</td>
+<td>Recalculate with the actual frame and compare from the same position</td>
+</tr>
+<tr>
+<td>Coverage is narrower during close focus</td>
+<td>Focus breathing or internal crop</td>
+<td>Focus at the real working distance and adjust from the photographed result</td>
+</tr>
+<tr>
+<td>The formula is right but stabilisation crops an edge</td>
+<td>Electronic or optical stabilisation reduces the usable frame</td>
+<td>Activate the actual delivery mode and reserve 5%–10% coverage margin</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-11">Limits</h2>
 <ul>
-<li>You can explain what wide and long lenses change, beyond “zoom.”</li>
-<li>You know the same focal length gives a different angle on different sensor sizes.</li>
-<li>You can use the angle to estimate camera distance.</li>
-</ul>
-<h2 id="section-7">Boundary</h2>
-<p>This is horizontal field of view. It does not include distortion, focus breathing, or real-world lens marking error. Cinema lenses should be measured on set.</p>
-<h2 id="section-8">Practice</h2>
-<p>Take a 24mm and a 50mm lens into the same room, from the same tripod position. Calculate each horizontal angle first, then compare the frames: how much wall does the 24mm hold, and how much larger is the person at 50mm? If you can explain why a wider angle is not the same as a bigger subject, you have used this page.</p><section class="editorial-depth"><section><h2 id="section-7">Field check: measure the frame with a door</h2><p>Stand against the back wall and shoot the same composition at 24mm, 35mm and 50mm, using the door width in frame as the reference. If 24mm still does not fit, do not back through the wall; go vertical or use a wider lens. If 50mm gives natural facial perspective, do not force 24mm just to include the room. Record sensor width, focal length and door-to-frame ratio on one sheet, then reuse it on the next setup.</p></section></section></section>
+<li>This calculates <strong>horizontal field of view</strong>, not vertical, diagonal or final composition.</li>
+<li>Sensor width is nominal. S35, anamorphic, pixel binning and crop modes need their actual specifications.</li>
+<li>Results exclude lens distortion, focus breathing, vignetting, stabilisation crop and focal-length marking error.</li>
+<li>Equal angle does not mean equal perspective; camera position, subject distance and background distance all matter.</li>
+<li>Final acceptance uses the target device, delivery frame and actual output. A calculator does not replace a test take.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></section>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page documents the parameter limits of “Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle”, drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
+<h2 id="section-12">Experience note</h2>
+<p>Experience note: Values on this page are calculated from standard geometry using nominal sensor widths; they are not measurements of a particular camera or lens. The example assumes no additional crop, a camera facing the target plane squarely and a horizontal target width. Distortion, focus breathing, stabilisation and recording modes can change the photographed result, so verify it on set. This page is not for unspecified formats, extreme close focus or cinema-master decisions.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="/article/gimbal/">Gimbal: Balance Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     </div>
 </main>
@@ -102,7 +308,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>

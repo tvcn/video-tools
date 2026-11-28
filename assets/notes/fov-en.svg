@@ -1,42 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Field of view: frame and focal length together">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#3d6d8a"/>
-<text x="54" y="58" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / TOOLS / FOV</text>
-<text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700">Field of view: frame and focal length together</text>
-<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TOOLS / CALCULATOR</text>
-<rect x="54" y="174" width="566" height="412" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
-<text x="82" y="212" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">θ = 2 × arctan(w / 2f)</text>
-<line x1="254" y1="310" x2="254" y2="486" stroke="#171513" stroke-width="4"/>
-<text x="214" y="530" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="13">w = 36mm</text>
-<circle cx="560" cy="398" r="7" fill="#3d6d8a"/>
-<line x1="560" y1="398" x2="254" y2="310" stroke="#3d6d8a" stroke-width="2"/>
-<line x1="560" y1="398" x2="254" y2="486" stroke="#3d6d8a" stroke-width="2"/>
-<line x1="560" y1="398" x2="254" y2="398" stroke="#171513" stroke-opacity=".38" stroke-dasharray="6 8"/>
-<text x="390" y="386" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="13">f</text>
-<text x="386" y="440" fill="#3d6d8a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">horizontal angle θ</text>
-<text x="570" y="322" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">LENS</text>
-<text x="232" y="298" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">SENSOR</text>
-<text x="82" y="566" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">Same focal length: a smaller frame is a narrower view.</text>
-<rect x="642" y="174" width="584" height="412" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
-<text x="666" y="242" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">Frame and horizontal angle</text>
-<text x="666" y="206" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">24mm / 50mm / 85mm</text>
-<line x1="666" y1="236" x2="1226" y2="236" stroke="#171513" stroke-opacity=".12"/>
-<text x="666" y="270" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">Full frame 36mm</text>
-<text x="930" y="270" text-anchor="end" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="24" font-weight="700">73.7°</text>
-<text x="1060" y="270" text-anchor="end" fill="#171513" font-family="ui-monospace,Consolas,monospace" font-size="22">39.6°</text>
-<text x="1190" y="270" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="22">23.9°</text>
-<line x1="666" y1="324" x2="1226" y2="324" stroke="#171513" stroke-opacity=".12"/>
-<text x="666" y="358" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">APS-C 23.5mm</text>
-<text x="930" y="358" text-anchor="end" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="24" font-weight="700">52.2°</text>
-<text x="1060" y="358" text-anchor="end" fill="#171513" font-family="ui-monospace,Consolas,monospace" font-size="22">26.4°</text>
-<text x="1190" y="358" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="22">15.7°</text>
-<line x1="666" y1="412" x2="1226" y2="412" stroke="#171513" stroke-opacity=".12"/>
-<text x="666" y="446" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">M4/3 17.3mm</text>
-<text x="930" y="446" text-anchor="end" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="24" font-weight="700">39.6°</text>
-<text x="1060" y="446" text-anchor="end" fill="#171513" font-family="ui-monospace,Consolas,monospace" font-size="22">19.6°</text>
-<text x="1190" y="446" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="22">11.6°</text>
-<text x="82" y="616" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15">A narrower view is not a zoom: perspective, distortion, and compression change too.</text>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL CALCULATOR DIAGRAM</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">Read focal length and frame together</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Camera distance and horizontal coverage for a 35mm lens on full frame</title>
+  <desc id="desc">At 3 metres the frame covers about 3.09 metres, below a 6 metre target. About 5.83 metres of camera distance covers 6 metres.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / TOOLS / FOV</text>
+  <text x="54" y="104" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Calculate coverage before choosing a position</text>
+  <text x="54" y="136" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Full-frame 35mm · 6m target width · horizontal geometric estimate</text>
+
+  <rect x="54" y="166" width="738" height="478" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="82" y="202" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">More distance gives more horizontal coverage</text>
+  <text x="82" y="226" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">C = 2 × d × tan(θ ÷ 2)</text>
+
+  <g stroke="#171513" stroke-opacity=".10" stroke-width="1">
+    <line x1="120" y1="560" x2="720" y2="560"/>
+    <line x1="120" y1="293.3" x2="720" y2="293.3"/>
+    <line x1="120" y1="346.7" x2="720" y2="346.7"/>
+    <line x1="120" y1="400" x2="720" y2="400"/>
+    <line x1="120" y1="453.3" x2="720" y2="453.3"/>
+    <line x1="120" y1="506.7" x2="720" y2="506.7"/>
+    <line x1="240" y1="240" x2="240" y2="560"/>
+    <line x1="360" y1="240" x2="360" y2="560"/>
+    <line x1="480" y1="240" x2="480" y2="560"/>
+    <line x1="600" y1="240" x2="600" y2="560"/>
+    <line x1="720" y1="240" x2="720" y2="560"/>
+  </g>
+  <g fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="11">
+    <text x="120" y="580" text-anchor="middle">0</text><text x="240" y="580" text-anchor="middle">2</text><text x="360" y="580" text-anchor="middle">4</text><text x="480" y="580" text-anchor="middle">6</text><text x="600" y="580" text-anchor="middle">8</text><text x="720" y="580" text-anchor="middle">10</text>
+    <text x="104" y="564" text-anchor="end">0</text><text x="104" y="510" text-anchor="end">2</text><text x="104" y="457" text-anchor="end">4</text><text x="104" y="404" text-anchor="end">6</text><text x="104" y="350" text-anchor="end">8</text><text x="104" y="297" text-anchor="end">10</text><text x="104" y="244" text-anchor="end">12</text>
+  </g>
+  <text x="420" y="612" text-anchor="middle" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">Camera distance d (m)</text>
+  <text x="72" y="400" text-anchor="middle" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13" transform="rotate(-90 72 400)">Horizontal coverage C (m)</text>
+
+  <line x1="120" y1="400" x2="720" y2="400" stroke="#b96a35" stroke-width="2" stroke-dasharray="8 7"/>
+  <rect x="526" y="374" width="182" height="28" rx="6" fill="#fff3e8"/>
+  <text x="617" y="393" text-anchor="middle" fill="#9a4f20" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">6m target width</text>
+
+  <line x1="120" y1="560" x2="720" y2="285.7" stroke="#3d6d8a" stroke-width="4"/>
+  <text x="528" y="304" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">35mm coverage</text>
+
+  <line x1="300" y1="477.7" x2="300" y2="560" stroke="#b4473c" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="300" cy="477.7" r="8" fill="#b4473c" stroke="#fffdf8" stroke-width="3"/>
+  <rect x="142" y="434" width="146" height="48" rx="8" fill="#fff0ed"/>
+  <text x="156" y="454" fill="#9c3028" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">3m position</text>
+  <text x="156" y="472" fill="#9c3028" font-family="ui-monospace,Consolas,monospace" font-size="12">only 3.09m wide</text>
+
+  <line x1="469.8" y1="400" x2="469.8" y2="560" stroke="#2f7658" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="469.8" cy="400" r="8" fill="#2f7658" stroke="#fffdf8" stroke-width="3"/>
+  <rect x="486" y="416" width="196" height="50" rx="8" fill="#eaf6ef"/>
+  <text x="500" y="437" fill="#246348" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">about 5.83m away</text>
+  <text x="500" y="456" fill="#246348" font-family="ui-monospace,Consolas,monospace" font-size="12">covers 6m exactly</text>
+
+  <rect x="816" y="166" width="410" height="478" rx="14" fill="#171513"/>
+  <text x="850" y="208" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="1">FULL FRAME / 35MM</text>
+  <text x="850" y="254" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="16">Horizontal field of view</text>
+  <text x="850" y="298" fill="#9fc6da" font-family="ui-monospace,Consolas,monospace" font-size="44" font-weight="700">54.4°</text>
+  <line x1="850" y1="326" x2="1192" y2="326" stroke="#fffdf8" stroke-opacity=".16"/>
+
+  <text x="850" y="364" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="14">Coverage at 3m</text>
+  <text x="1192" y="364" text-anchor="end" fill="#f0a79f" font-family="ui-monospace,Consolas,monospace" font-size="25" font-weight="700">3.09m</text>
+  <text x="850" y="410" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="14">Minimum for 6m</text>
+  <text x="1192" y="410" text-anchor="end" fill="#9bd4b8" font-family="ui-monospace,Consolas,monospace" font-size="25" font-weight="700">5.83m</text>
+  <text x="850" y="456" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="14">24mm coverage at 3m</text>
+  <text x="1192" y="456" text-anchor="end" fill="#fffdf8" font-family="ui-monospace,Consolas,monospace" font-size="25" font-weight="700">4.50m</text>
+
+  <rect x="850" y="492" width="342" height="112" rx="10" fill="#262421" stroke="#fffdf8" stroke-opacity=".12"/>
+  <text x="872" y="524" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Move back before changing lenses</text>
+  <text x="872" y="552" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="12">35mm needs about 5.83m. If space is tight,</text>
+  <text x="872" y="576" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="12">compare 24mm, vertical framing or split shots.</text>
+
+  <line x1="54" y1="674" x2="1226" y2="674" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="700" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="11">TVCN ORIGINAL DIAGRAM · GEOMETRIC ESTIMATE</text>
+  <text x="1226" y="700" text-anchor="end" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="11">Verify estimates on set</text>
 </svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Twelve pre-publication checks and release decision</title>
+  <desc id="desc">Four rights, four technical and four publishing checks feed a release gate. Pause while any blocker is open; once all twelve have evidence, upload privately, review on a phone and approve publication.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16243a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#77e0d2"/>
+    </marker>
+    <style>
+      .title{font:700 37px Arial,Helvetica,sans-serif;fill:#f5f7fb}
+      .sub{font:400 20px Arial,Helvetica,sans-serif;fill:#aebbd0}
+      .head{font:700 25px Arial,Helvetica,sans-serif;fill:#f5f7fb}
+      .body{font:400 18px Arial,Helvetica,sans-serif;fill:#dce5f2}
+      .small{font:400 16px Arial,Helvetica,sans-serif;fill:#aebbd0}
+      .accent{font:700 20px Arial,Helvetica,sans-serif;fill:#77e0d2}
+      .warn{font:700 20px Arial,Helvetica,sans-serif;fill:#ffd27a}
+      .flow{fill:none;stroke:#77e0d2;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="60" y="48" width="8" height="70" rx="4" fill="#77e0d2"/>
+  <text x="88" y="83" class="title">12 checks before publishing: evidence first</text>
+  <text x="88" y="116" class="sub">Rights, technical and publishing · four checks each · no assumptions</text>
+
+  <rect x="60" y="150" width="370" height="330" rx="20" fill="#15243a" stroke="#77e0d2" stroke-width="2"/>
+  <rect x="60" y="150" width="370" height="62" rx="20" fill="#173b36"/>
+  <text x="245" y="190" text-anchor="middle" class="head">Rights · 4 checks</text>
+  <text x="88" y="247" class="body">01  Music, asset and font licences</text>
+  <line x1="88" y1="267" x2="402" y2="267" stroke="#2b3c55"/>
+  <text x="88" y="302" class="body">02  Likeness and location releases</text>
+  <line x1="88" y1="322" x2="402" y2="322" stroke="#2b3c55"/>
+  <text x="88" y="357" class="body">03  Generated-media record and label</text>
+  <line x1="88" y1="377" x2="402" y2="377" stroke="#2b3c55"/>
+  <text x="88" y="412" class="body">04  Term, territory and platform</text>
+  <text x="88" y="451" class="small">Evidence: licences, signatures, index</text>
+
+  <rect x="455" y="150" width="370" height="330" rx="20" fill="#15243a" stroke="#77e0d2" stroke-width="2"/>
+  <rect x="455" y="150" width="370" height="62" rx="20" fill="#173b36"/>
+  <text x="640" y="190" text-anchor="middle" class="head">Technical · 4 checks</text>
+  <text x="483" y="247" class="body">05  Export matches target settings</text>
+  <line x1="483" y1="267" x2="797" y2="267" stroke="#2b3c55"/>
+  <text x="483" y="302" class="body">06  Audio readings meet the target</text>
+  <line x1="483" y1="322" x2="797" y2="322" stroke="#2b3c55"/>
+  <text x="483" y="357" class="body">07  Full playback of final export</text>
+  <line x1="483" y1="377" x2="797" y2="377" stroke="#2b3c55"/>
+  <text x="483" y="412" class="body">08  Subtitle text, timing and safe area</text>
+  <text x="483" y="451" class="small">Evidence: properties, readings, playback</text>
+
+  <rect x="850" y="150" width="370" height="330" rx="20" fill="#15243a" stroke="#77e0d2" stroke-width="2"/>
+  <rect x="850" y="150" width="370" height="62" rx="20" fill="#173b36"/>
+  <text x="1035" y="190" text-anchor="middle" class="head">Publishing · 4 checks</text>
+  <text x="878" y="247" class="body">09  Title and description are honest</text>
+  <line x1="878" y1="267" x2="1192" y2="267" stroke="#2b3c55"/>
+  <text x="878" y="302" class="body">10  Thumbnail preserves the subject</text>
+  <line x1="878" y1="322" x2="1192" y2="322" stroke="#2b3c55"/>
+  <text x="878" y="357" class="body">11  Backup and version are locked</text>
+  <line x1="878" y1="377" x2="1192" y2="377" stroke="#2b3c55"/>
+  <text x="878" y="412" class="body">12  Time, zone and private preview</text>
+  <text x="878" y="451" class="small">Evidence: preview, archive, release log</text>
+
+  <path d="M245 480 V510 H420 M640 480 V510 H640 M1035 480 V510 H860 M420 510 H860" fill="none" stroke="#77e0d2" stroke-width="3"/>
+  <path d="M640 500 V530" class="flow"/>
+
+  <rect x="60" y="530" width="1160" height="112" rx="20" fill="#101b2c" stroke="#ffd27a" stroke-width="3"/>
+  <text x="92" y="568" class="warn">RELEASE GATE</text>
+  <rect x="270" y="550" width="360" height="72" rx="14" fill="#2a2028" stroke="#fb7185" stroke-width="2"/>
+  <text x="290" y="580" class="warn">Any blocker remains open</text>
+  <text x="290" y="608" class="body">Hold, fix and retest</text>
+  <rect x="670" y="550" width="520" height="72" rx="14" fill="#173b36" stroke="#77e0d2" stroke-width="2"/>
+  <text x="690" y="580" class="accent">All 12 have evidence</text>
+  <text x="690" y="608" class="body">Private upload → phone review → approve</text>
+
+  <text x="640" y="684" text-anchor="middle" class="sub">A rights gap, film fault or publishing error must not reach the public page.</text>
+</svg>

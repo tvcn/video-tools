@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Media backup release flow</title>
+  <desc id="desc">A card is copied to a work drive, offline drive and off-site copy. Format the card only after all three copies pass verification and restore tests; keep the card and rebuild copies after any failure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16243a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#77e0d2"/>
+    </marker>
+    <style>
+      .title{font:700 36px Arial,Helvetica,sans-serif;fill:#f5f7fb}
+      .sub{font:400 20px Arial,Helvetica,sans-serif;fill:#aebbd0}
+      .head{font:700 23px Arial,Helvetica,sans-serif;fill:#f5f7fb}
+      .body{font:400 18px Arial,Helvetica,sans-serif;fill:#dce5f2}
+      .small{font:400 17px Arial,Helvetica,sans-serif;fill:#aebbd0}
+      .accent{font:700 20px Arial,Helvetica,sans-serif;fill:#77e0d2}
+      .warn{font:700 21px Arial,Helvetica,sans-serif;fill:#ffd27a}
+      .flow{fill:none;stroke:#77e0d2;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <rect x="60" y="48" width="8" height="70" rx="4" fill="#77e0d2"/>
+  <text x="88" y="83" class="title">Prove the backup works before formatting</text>
+  <text x="88" y="116" class="sub">Three retained copies · two media types · one off-site</text>
+
+  <rect x="60" y="286" width="230" height="124" rx="18" fill="#21304a" stroke="#71829e" stroke-width="2"/>
+  <text x="175" y="328" text-anchor="middle" class="head">Source card</text>
+  <text x="175" y="363" text-anchor="middle" class="body">Keep during transfer</text>
+  <text x="175" y="391" text-anchor="middle" class="small">Do not erase early</text>
+  <path d="M290 348 H350" class="flow"/>
+
+  <path d="M350 348 H375 V200 H400 M375 348 H400 M375 348 V496 H400" fill="none" stroke="#77e0d2" stroke-width="3"/>
+  <path d="M390 200 H400 M390 348 H400 M390 496 H400" class="flow"/>
+
+  <rect x="400" y="150" width="300" height="100" rx="18" fill="#162b38" stroke="#77e0d2" stroke-width="2"/>
+  <text x="430" y="190" class="head">Work drive</text>
+  <text x="430" y="224" class="body">Edit here; never the only copy</text>
+  <rect x="400" y="298" width="300" height="100" rx="18" fill="#162b38" stroke="#77e0d2" stroke-width="2"/>
+  <text x="430" y="338" class="head">Offline drive</text>
+  <text x="430" y="372" class="body">Disconnect; independent failure path</text>
+  <rect x="400" y="446" width="300" height="100" rx="18" fill="#162b38" stroke="#77e0d2" stroke-width="2"/>
+  <text x="430" y="486" class="head">Off-site drive or cloud</text>
+  <text x="430" y="520" class="body">Not left connected at the shoot</text>
+
+  <path d="M700 200 H770 V348 H830 M700 348 H830 M700 496 H770 V348" fill="none" stroke="#77e0d2" stroke-width="3"/>
+  <path d="M812 348 H830" class="flow"/>
+
+  <rect x="830" y="190" width="390" height="316" rx="22" fill="#101b2c" stroke="#ffd27a" stroke-width="3"/>
+  <text x="1025" y="238" text-anchor="middle" class="warn">RELEASE GATE</text>
+  <line x1="860" y1="258" x2="1190" y2="258" stroke="#34445e" stroke-width="2"/>
+  <circle cx="872" cy="298" r="12" fill="#77e0d2"/>
+  <text x="872" y="304" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0b1220">1</text>
+  <text x="900" y="292" class="head">Verify</text>
+  <text x="900" y="323" class="body">Checksums, or counts and total size</text>
+  <circle cx="872" cy="374" r="12" fill="#77e0d2"/>
+  <text x="872" y="380" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0b1220">2</text>
+  <text x="900" y="368" class="head">Restore</text>
+  <text x="900" y="399" class="body">Retrieve from backup and play fully</text>
+  <rect x="860" y="432" width="330" height="48" rx="12" fill="#173b36"/>
+  <text x="1025" y="463" text-anchor="middle" class="accent">Both pass → sign off, then format</text>
+
+  <rect x="60" y="590" width="560" height="76" rx="16" fill="#2a2028" stroke="#fb7185" stroke-width="2"/>
+  <text x="88" y="624" class="warn">Any failure</text>
+  <text x="88" y="652" class="body">Keep the card, recopy and retest</text>
+  <rect x="650" y="590" width="570" height="76" rx="16" fill="#173b36" stroke="#77e0d2" stroke-width="2"/>
+  <text x="678" y="624" class="accent">All pass</text>
+  <text x="678" y="652" class="body">Log verification, restore, owner and release time</text>
+</svg>

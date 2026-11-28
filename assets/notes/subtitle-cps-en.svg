@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Relationship between subtitle character count, display seconds, CPS, project readability and regional or platform delivery checks">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / SUBTITLE CPS / TWO CHECKS</text>
+  <text x="54" y="110" fill="#171513" font-family="Arial,sans-serif" font-size="34" font-weight="700">Check project readability and delivery separately</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING ASSUMPTION</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">01 / Fix the counting rule</text>
+  <text x="82" y="266" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Count, punctuation included</text>
+  <text x="82" y="310" fill="#171513" font-family="Consolas,monospace" font-size="40" font-weight="700">24</text>
+  <text x="82" y="362" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Actual display duration</text>
+  <text x="82" y="406" fill="#171513" font-family="Consolas,monospace" font-size="40" font-weight="700">2.0 s</text>
+  <rect x="82" y="452" width="286" height="116" rx="10" fill="#e9f0f3"/>
+  <text x="102" y="486" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">In and out points set seconds</text>
+  <text x="102" y="518" fill="#171513" font-family="Arial,sans-serif" font-size="15">Define spaces, punctuation, breaks</text>
+  <text x="102" y="546" fill="#171513" font-family="Arial,sans-serif" font-size="15">Platform methods may differ</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">02 / Calculate average density</text>
+  <text x="446" y="270" fill="#6f675d" font-family="Arial,sans-serif" font-size="18">CPS = characters ÷ display seconds</text>
+  <text x="446" y="316" fill="#171513" font-family="Consolas,monospace" font-size="28" font-weight="700">24 ÷ 2.0 = 12 CPS</text>
+  <rect x="446" y="350" width="386" height="96" rx="10" fill="#e9f0f3"/>
+  <text x="466" y="384" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Generic calculator hint: 9–15</text>
+  <text x="466" y="418" fill="#171513" font-family="Arial,sans-serif" font-size="16">A hint, not platform certification</text>
+  <text x="446" y="494" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Recount and recalculate after edits</text>
+  <text x="446" y="532" fill="#171513" font-family="Arial,sans-serif" font-size="17">Cut / extend / split with separate time</text>
+  <text x="446" y="570" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Two 1-second cues still give 12 CPS</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">03 / Keep two decision lines</text>
+  <rect x="910" y="244" width="288" height="146" rx="10" fill="#e9f0f3"/>
+  <text x="930" y="278" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="16" font-weight="700">A / Project workline</text>
+  <text x="930" y="314" fill="#171513" font-family="Arial,sans-serif" font-size="17">Teaching assumption: ≤ 12 CPS</text>
+  <text x="930" y="348" fill="#171513" font-family="Arial,sans-serif" font-size="16">Question: can viewers read it?</text>
+  <text x="930" y="374" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Verify on the target device</text>
+  <rect x="910" y="410" width="288" height="162" rx="10" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="930" y="444" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="16" font-weight="700">B / Regional or platform spec</text>
+  <text x="930" y="480" fill="#171513" font-family="Arial,sans-serif" font-size="16">Check current written method</text>
+  <text x="930" y="514" fill="#171513" font-family="Arial,sans-serif" font-size="16">Question: can it be delivered?</text>
+  <text x="930" y="548" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">No written spec? Mark pending</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Look at: 24 / 2s → 12 CPS → two checks</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Do next: edit, then sign off separately</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Two-axis scope monitoring decision flow</title>
+  <desc id="desc">A waveform shows a clipped highlight and a vectorscope shows a color cast. Three decision cards point to signal range and LUT, white balance, or image and recording review.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3d6d8a"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / SIGNAL DECISION / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">Scope monitoring: levels first, then color</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="17">Each view answers a different question. Remove chain faults before changing exposure or white balance.</text>
+
+  <rect x="54" y="180" width="540" height="294" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="217" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">1 Waveform: level and position</text>
+  <text x="568" y="217" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="13">WAVEFORM</text>
+  <rect x="104" y="244" width="430" height="156" fill="#14242e" rx="6"/>
+  <g stroke="#ffffff" stroke-opacity=".17">
+    <line x1="104" y1="244" x2="534" y2="244"/>
+    <line x1="104" y1="283" x2="534" y2="283"/>
+    <line x1="104" y1="322" x2="534" y2="322"/>
+    <line x1="104" y1="361" x2="534" y2="361"/>
+    <line x1="104" y1="400" x2="534" y2="400"/>
+    <line x1="169" y1="244" x2="169" y2="400"/>
+    <line x1="234" y1="244" x2="234" y2="400"/>
+    <line x1="299" y1="244" x2="299" y2="400"/>
+    <line x1="364" y1="244" x2="364" y2="400"/>
+    <line x1="429" y1="244" x2="429" y2="400"/>
+  </g>
+  <line x1="104" y1="244" x2="534" y2="244" stroke="#f0a35e" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="104" y1="400" x2="534" y2="400" stroke="#f0a35e" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="112" y="237" fill="#ffd2a8" font-family="ui-monospace,Consolas,monospace" font-size="12">100 IRE</text>
+  <text x="112" y="394" fill="#ffd2a8" font-family="ui-monospace,Consolas,monospace" font-size="12">0 IRE</text>
+  <path d="M104 382 C150 376 176 361 214 358 C255 354 280 333 318 326 C348 321 366 302 392 276 C411 256 426 248 446 244 L534 244 L534 252 L458 256 C434 263 420 278 404 292 C378 319 357 337 329 347 C294 360 268 371 226 377 C178 385 142 395 104 398 Z" fill="#7ed6d0" fill-opacity=".62"/>
+  <path d="M104 382 C150 376 176 361 214 358 C255 354 280 333 318 326 C348 321 366 302 392 276 C411 256 426 248 446 244" fill="none" stroke="#b9fff7" stroke-width="3"/>
+  <text x="80" y="449" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="16">Flat top: possible clipping. Whole-trace shift: check range.</text>
+
+  <rect x="686" y="180" width="540" height="294" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="712" y="217" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">2 Vectorscope: direction and saturation</text>
+  <text x="1200" y="217" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="13">VECTORSCOPE</text>
+  <circle cx="948" cy="326" r="113" fill="#14242e" stroke="#ffffff" stroke-opacity=".5"/>
+  <circle cx="948" cy="326" r="76" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
+  <circle cx="948" cy="326" r="38" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
+  <line x1="835" y1="326" x2="1061" y2="326" stroke="#ffffff" stroke-opacity=".22"/>
+  <line x1="948" y1="213" x2="948" y2="439" stroke="#ffffff" stroke-opacity=".22"/>
+  <line x1="870" y1="248" x2="1026" y2="404" stroke="#ffffff" stroke-opacity=".12"/>
+  <line x1="1026" y1="248" x2="870" y2="404" stroke="#ffffff" stroke-opacity=".12"/>
+  <ellipse cx="961" cy="298" rx="42" ry="15" transform="rotate(28 961 298)" fill="none" stroke="#f0a35e" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M919 357 C933 343 948 336 965 335 C979 334 994 339 1007 347 C992 359 978 365 962 365 C944 365 930 362 919 357 Z" fill="#7ed6d0" fill-opacity=".7" stroke="#b9fff7" stroke-width="2"/>
+  <circle cx="944" cy="349" r="5" fill="#f0a35e"/>
+  <path d="M944 349 L955 312" stroke="#f0a35e" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="948" y="205" text-anchor="middle" fill="#d7e9e8" font-family="Arial,Helvetica,sans-serif" font-size="12">G</text>
+  <text x="948" y="459" text-anchor="middle" fill="#d7e9e8" font-family="Arial,Helvetica,sans-serif" font-size="12">M</text>
+  <text x="1090" y="288" fill="#f0a35e" font-family="Arial,Helvetica,sans-serif" font-size="15">Direction: hue</text>
+  <text x="1090" y="314" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Center distance: saturation</text>
+  <text x="1090" y="340" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Reference under same light</text>
+  <text x="712" y="449" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="16">Card also shifted: check chain. Subject only: check local causes.</text>
+
+  <line x1="324" y1="474" x2="214" y2="520" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="956" y1="474" x2="640" y2="520" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="1050" y1="474" x2="1066" y2="520" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="54" y="524" width="360" height="132" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="78" y="558" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Wrong levels</text>
+  <text x="78" y="590" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="17">Check range, LUT and converter</text>
+  <text x="78" y="619" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Then judge real clipping</text>
+
+  <rect x="460" y="524" width="360" height="132" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="484" y="558" fill="#9a572a" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Color drift</text>
+  <text x="484" y="590" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="17">Check white balance, tint and reflections</text>
+  <text x="484" y="619" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Do not drag skin to a target</text>
+
+  <rect x="866" y="524" width="360" height="132" rx="12" fill="#e6e9df" stroke="#66735c"/>
+  <text x="890" y="558" fill="#4f5d47" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Both stable</text>
+  <text x="890" y="590" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="17">Return to image and recording</text>
+  <text x="890" y="619" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Scopes do not grade the performance</text>
+
+  <line x1="54" y1="683" x2="1226" y2="683" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="706" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Original teaching diagram · Readings are not model measurements</text>
+  <text x="1226" y="706" text-anchor="end" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12">CHECK ONE VARIABLE AT A TIME</text>
+</svg>

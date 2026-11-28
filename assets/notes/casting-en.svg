@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Casting consent and safety flow</title>
+  <desc>Casting starts from concrete role actions, then checks informed consent, safe audition conditions, repeatable feedback and a backup plan before hire.</desc>
+  <style>
+    .bg{fill:#f4f1eb}.panel{fill:#fffdf8;stroke:#171513;stroke-opacity:.18;stroke-width:2}.title{font:700 32px ui-sans-serif,system-ui,sans-serif;fill:#171513}.sub{font:400 18px ui-sans-serif,system-ui,sans-serif;fill:#59605c}.n{font:700 18px ui-monospace,Consolas,monospace;fill:#fff}.h{font:700 23px ui-sans-serif,system-ui,sans-serif;fill:#171513}.b{font:400 17px ui-sans-serif,system-ui,sans-serif;fill:#303430}.line{stroke:#3d6d8a;stroke-width:3;fill:none}.circle{fill:#3d6d8a}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="64">Start with role actions, then consent and safety</text>
+  <text class="sub" x="64" y="102">An audition is not a privacy harvest. Every stage needs a stop route and a backup plan.</text>
+  <rect class="panel" x="64" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="98" cy="208" r="17"/><text class="n" x="98" y="214" text-anchor="middle">1</text>
+  <text class="h" x="130" y="216">Role task</text>
+  <text class="b" x="88" y="270">Concrete action and difficulty</text>
+  <text class="b" x="88" y="308">Wardrobe, props and risk</text>
+  <text class="b" x="88" y="346">No unrelated personal data</text>
+  <rect class="panel" x="309" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="343" cy="208" r="17"/><text class="n" x="343" y="214" text-anchor="middle">2</text>
+  <text class="h" x="375" y="216">Informed consent</text>
+  <text class="b" x="333" y="270">Use, term and platforms</text>
+  <text class="b" x="333" y="308">Refusal and withdrawal</text>
+  <text class="b" x="333" y="346">Guardian route for minors</text>
+  <rect class="panel" x="554" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="588" cy="208" r="17"/><text class="n" x="588" y="214" text-anchor="middle">3</text>
+  <text class="h" x="620" y="216">Safe session</text>
+  <text class="b" x="578" y="270">Space, route and support</text>
+  <text class="b" x="578" y="308">Stop word and breaks</text>
+  <text class="b" x="578" y="346">Qualified lead for hazards</text>
+  <rect class="panel" x="799" y="168" width="215" height="260" rx="14"/>
+  <circle class="circle" cx="833" cy="208" r="17"/><text class="n" x="833" y="214" text-anchor="middle">4</text>
+  <text class="h" x="865" y="216">Comparable</text>
+  <text class="b" x="823" y="270">Same scene and variables</text>
+  <text class="b" x="823" y="308">Record keep or reject reason</text>
+  <text class="b" x="823" y="346">No open-ended extra asks</text>
+  <rect class="panel" x="1044" y="168" width="172" height="260" rx="14"/>
+  <circle class="circle" cx="1078" cy="208" r="17"/><text class="n" x="1078" y="214" text-anchor="middle">5</text>
+  <text class="h" x="1100" y="216">Hire</text>
+  <text class="b" x="1068" y="270">Schedule</text>
+  <text class="b" x="1068" y="308">Terms</text>
+  <text class="b" x="1068" y="346">Backup</text>
+  <path class="line" d="M279 298 L309 298 M524 298 L554 298 M769 298 L799 298 M1014 298 L1044 298"/>
+  <rect class="panel" x="64" y="482" width="1152" height="140" rx="16"/>
+  <text class="h" x="94" y="532">The hiring record must close</text>
+  <text class="b" x="94" y="572">Role version · consent version · risk check · takes · decision · withdrawal window · backup · notified crew</text>
+  <text class="b" x="94" y="604">If any field is missing, repair the record before asking performers to improvise around it.</text>
+</svg>

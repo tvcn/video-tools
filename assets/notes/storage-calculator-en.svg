@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Relationship between decimal capacity, bitrate, reserve, record time and three independent backup destinations">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / STORAGE TIME / DECIMAL GB</text>
+  <text x="54" y="110" fill="#171513" font-family="Arial,sans-serif" font-size="34" font-weight="700">Align GB before scheduling the card window</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING ASSUMPTION</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">01 / Align capacity units</text>
+  <text x="82" y="266" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Calculator input: nominal</text>
+  <text x="82" y="306" fill="#171513" font-family="Consolas,monospace" font-size="34" font-weight="700">128 GB</text>
+  <text x="82" y="340" fill="#6f675d" font-family="Arial,sans-serif" font-size="15">1GB = 8000Mb (decimal)</text>
+  <line x1="82" y1="366" x2="368" y2="366" stroke="#d8d0c4"/>
+  <text x="82" y="402" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Binary conversion only</text>
+  <text x="82" y="440" fill="#171513" font-family="Consolas,monospace" font-size="28" font-weight="700">≈ 119.2 GiB</text>
+  <rect x="82" y="478" width="286" height="90" rx="10" fill="#f2e9df"/>
+  <text x="102" y="510" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Do not re-enter GiB as GB</text>
+  <text x="102" y="542" fill="#171513" font-family="Arial,sans-serif" font-size="15">Record formatted free space separately</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">02 / Apply bitrate and reserve</text>
+  <text x="446" y="256" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Recording bitrate</text>
+  <text x="832" y="256" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="26" font-weight="700">200 Mbps</text>
+  <text x="446" y="304" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Reserve</text>
+  <text x="832" y="304" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="24" font-weight="700">128 × 10% = 12.8GB</text>
+  <text x="446" y="352" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Planning capacity</text>
+  <text x="832" y="352" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="26" font-weight="700">115.2 GB</text>
+  <line x1="446" y1="382" x2="832" y2="382" stroke="#d8d0c4"/>
+  <text x="446" y="420" fill="#6f675d" font-family="Arial,sans-serif" font-size="15">min = GB × 8000 ÷ Mbps ÷ 60 × 0.90</text>
+  <rect x="446" y="454" width="386" height="116" rx="12" fill="#e9f0f3"/>
+  <text x="466" y="492" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="16" font-weight="700">Estimated card time</text>
+  <text x="466" y="540" fill="#171513" font-family="Consolas,monospace" font-size="42" font-weight="700">76.8 min</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">03 / Budget three destinations</text>
+  <rect x="910" y="244" width="288" height="72" rx="9" fill="#e9f0f3"/>
+  <text x="930" y="274" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Original</text>
+  <text x="930" y="301" fill="#171513" font-family="Arial,sans-serif" font-size="16">Recording: plan ≤ 115.2GB</text>
+  <rect x="910" y="334" width="288" height="72" rx="9" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="930" y="364" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Backup A</text>
+  <text x="930" y="391" fill="#171513" font-family="Arial,sans-serif" font-size="16">Independent media + verification</text>
+  <rect x="910" y="424" width="288" height="72" rx="9" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="930" y="454" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Backup B</text>
+  <text x="930" y="481" fill="#171513" font-family="Arial,sans-serif" font-size="16">Independent media + verification</text>
+  <rect x="910" y="520" width="288" height="52" rx="9" fill="#f2e9df"/>
+  <text x="1054" y="552" text-anchor="middle" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Backup closes only after all three</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Look at: GB → planning capacity → 76.8 min</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Do next: schedule cards, changes and two backups</text>
+</svg>

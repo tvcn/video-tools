@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>画幅比计算器：裁切与安全区 · TVCN</title>
-<meta name="description" content="画幅比计算器先算裁切后的有效像素，再定安全区；竖屏不是横屏两边裁掉。">
+<meta name="description" content="把 3840×2160 转成 9:16，最大裁切保留 1215×2160、约 31.64% 像素；先确认交付像素，再单独核对主体、动作和字幕安全区。">
 
 <meta name="author" content="TVCN 工具组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="画幅比计算器：裁切与安全区 · TVCN">
-<meta property="og:description" content="画幅比计算器先算裁切后的有效像素，再定安全区；竖屏不是横屏两边裁掉。">
+<meta property="og:description" content="把 3840×2160 转成 9:16，最大裁切保留 1215×2160、约 31.64% 像素；先确认交付像素，再单独核对主体、动作和字幕安全区。">
 <meta property="og:url" content="https://tools.tvcn.org/article/aspect-calculator/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="画幅比计算器：裁切与安全区">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="画幅比计算器：裁切与安全区 · TVCN">
-<meta name="twitter:description" content="画幅比计算器先算裁切后的有效像素，再定安全区；竖屏不是横屏两边裁掉。">
+<meta name="twitter:description" content="把 3840×2160 转成 9:16，最大裁切保留 1215×2160、约 31.64% 像素；先确认交付像素，再单独核对主体、动作和字幕安全区。">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="画幅比计算器：裁切与安全区">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"画幅比计算器：裁切与安全区","description":"画幅比计算器先算裁切后的有效像素，再定安全区；竖屏不是横屏两边裁掉。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/aspect-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"画幅比计算器：裁切与安全区","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/aspect-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"画幅比计算器：裁切与安全区","item":"https://tools.tvcn.org/article/aspect-calculator/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"画幅比计算器：裁切与安全区","description":"把 3840×2160 转成 9:16，最大裁切保留 1215×2160、约 31.64% 像素；先确认交付像素，再单独核对主体、动作和字幕安全区。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/aspect-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"画幅比计算器：裁切与安全区","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/aspect-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"画幅比计算器：裁切与安全区","item":"https://tools.tvcn.org/article/aspect-calculator/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,43 +51,282 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>画幅比计算器：裁切与安全区</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>画幅比计算器：裁切与安全区</h1><p class="article-deck">画幅比计算器先算裁切后的有效像素，再定安全区；竖屏不是横屏两边裁掉。</p><div class="article-meta"><span>3 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">公式与安全区</a></li><li><a href="#section-2">三种常见转换</a></li><li><a href="#section-3">边界</a></li><li><a href="#section-4">现场</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">别踩</a></li><li><a href="#section-7">比例裁切计算器</a></li><li><a href="#section-8">替代</a></li><li><a href="#section-9">60 秒自测</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>画幅比计算器：裁切与安全区</h1><p class="article-deck">把 3840×2160 转成 9:16，最大裁切保留 1215×2160、约 31.64% 像素；先确认交付像素，再单独核对主体、动作和字幕安全区。</p><div class="article-meta"><span>8 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">比例裁切计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>画幅比 = 宽 ÷ 高 。把 16:9 裁成 9:16 时，能保留的宽度 = 原高 × 9 ÷ 16；例如 3840×2160 裁成 9:16，保留 1215×2160，左右各丢约 1312 像素。</p>
+<article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="aspect-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/aspect-calculator.svg" width="1280" height="720" alt="3840×2160 的 16:9 原片按 9:16 最大裁切得到 1215×2160，左右各裁约 1312.5 像素；随后还要按目标交付重新检查主体与字幕安全区">
+  <figcaption>看左侧原片、中间 1215×2160 最大保留框和右侧交付检查：几何裁切只回答像素是否够，不回答主体是否安全；据此先定裁切位置，再用目标画幅预览核对动作与字幕。图中为 TVCN 原创示意，不是平台安全区规范。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-1">公式与安全区</h2><p>画幅比 = <strong>宽 ÷ 高</strong>。把 16:9 裁成 9:16 时，能保留的宽度 = 原高 × 9 ÷ 16；例如 3840×2160 裁成 9:16，保留 1215×2160，左右各丢约 1312 像素。</p><h2 id="section-2">三种常见转换</h2><ul><li>16:9 → 1:1：保留 2160×2160，左右各丢 840 像素。</li><li>16:9 → 4:5：保留 1728×2160，左右各丢 1056 像素。</li><li>9:16 竖屏拍时，把主体放在中间 1080 宽的安全区，不要贴边。</li></ul><h2 id="section-3">边界</h2><p>裁切不是重新构图；重要动作和字幕要放在安全区内。不同平台还会再裁一次，交付前用平台预览核对。</p></section>
-<section><h2 id="section-4">现场</h2><p>4K 16:9 裁 9:16 只剩约 1215×2160，先确认像素够；安全区按平台重画。</p></section>
-<section><h2 id="section-5">怎么做</h2><ol><li>4K 16:9 裁 9:16 只剩约 1215×2160。</li><li>先确认像素够不够。</li><li>安全区按平台重画。</li></ol></section>
-<section><h2 id="section-6">别踩</h2><p>别把横屏直接裁成竖屏；有效像素掉一半，特写会糊。</p></section>
+<h2 id="section-2">先看结论</h2>
+<p>任务是把宽高比换成明确的保留像素，再决定这个版本能不能交付。默认教学原片为 <strong>3840×2160（16:9）</strong>，目标为 <strong>9:16</strong>；因为原片偏宽，最大裁切保留 <strong>1215×2160</strong>，只保留约 <strong>31.64%</strong> 的像素，左右各裁约 1312.5 像素。</p>
+<p>1215×2160 是几何最大值，不是安全构图。主体可能正好站在被裁掉的一侧，动作可能超出画面，字幕也可能被平台界面遮挡。先检查交付像素是否够，再单独确定裁切位置、主体与动作余量、字幕安全区，并在目标画幅预览里验收。</p>
 <section class="calc-widget" data-calculator="aspect-calculator">
-<h2 id="section-7">比例裁切计算器</h2>
+<h2 id="section-3">比例裁切计算器</h2>
 <p class="calc-lede">按目标比例从原图内最大裁切，输出保留像素与裁切比例。</p>
 <div class="calc-grid"><label class="calc-field"><span>原片宽（px）</span><input type="number" inputmode="decimal" data-calc="width" data-default="3840" value="3840" step="1" min="1"></label><label class="calc-field"><span>原片高（px）</span><input type="number" inputmode="decimal" data-calc="height" data-default="2160" value="2160" step="1" min="1"></label><label class="calc-field"><span>目标比例</span><select data-calc="ratio" data-default="9:16"><option value="1:1">1:1 方图</option><option value="4:5">4:5 竖版</option><option value="9:16" selected>9:16 全屏</option><option value="16:9">16:9 横版</option><option value="2.35:1">2.35:1 宽银幕</option></select></label></div>
 <div class="calc-output" aria-live="polite"><strong data-out="result">裁切 —</strong><span data-out="detail">先保主体，再裁边；不要从中间硬切。</span></div>
 <div class="calc-actions"><button type="button" data-reset>恢复默认</button></div>
 <p class="calc-formula">比较原片与目标比例：偏宽则裁宽，偏窄则裁高；保留另一边的全部像素。</p>
 <noscript><p class="calc-noscript">JavaScript 关闭时按公式手算；3840×2160 转 9:16 保留 1215×2160。</p></noscript>
-</section>
-<script src="/assets/calculators.js" defer></script>
-<section><h2 id="section-8">替代</h2><p>如果“4K 16:9 裁 9:16 只剩约…”不是你的主问题，先用“先确认像素够不够”对应的基础做法；两项都成立再考虑升级。</p></section>
-<section><h2 id="section-9">60 秒自测</h2><p>用现有器材按“4K 16:9 裁 9:16 只剩约…”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p></section>
-<h2 id="section-10">验收</h2>
-<ul><li>裁切后的有效像素有数字，约 1215×2160。</li><li>像素满足交付要求，不靠放大补。</li><li>安全区按竖屏平台重新画过，不是沿用横屏。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/aspect-calculator.svg" alt="画幅比计算器：裁切与安全区 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/aspect-calculator-steps.svg" alt="画幅比计算器：裁切与安全区的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“4K 16:9 裁 9:16 只剩约…”和“先确认像素够不够”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
+</section><script src="../../assets/calculators.js" defer></script>
 
-
+<h2 id="section-4">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入或条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>原片 3840×2160</td>
+<td>源文件属性、相机录制规格或时间线信息</td>
+<td>把代理分辨率当母版尺寸</td>
+</tr>
+<tr>
+<td>目标比例 9:16</td>
+<td>交付清单或项目 brief</td>
+<td>用“竖屏”代替明确的宽高比</td>
+</tr>
+<tr>
+<td>目标像素与帧率</td>
+<td>接收方现行书面规格</td>
+<td>认为比例相同就代表所有交付参数相同</td>
+</tr>
+<tr>
+<td>像素比与显示比例</td>
+<td>源文件解释、剪辑/编码设置</td>
+<td>忽略非方形像素或错误解释</td>
+</tr>
+<tr>
+<td>主体与动作范围</td>
+<td>完整素材回放、排练标记和分镜</td>
+<td>只看海报帧或第一帧就锁定裁切</td>
+</tr>
+<tr>
+<td>字幕与界面遮挡</td>
+<td>目标平台预览、字幕安全区规范</td>
+<td>把画面边缘以内都当作可放字幕</td>
+</tr>
+<tr>
+<td>源片裁切、稳定与变形状态</td>
+<td>镜头信息、机内模式和剪辑效果栈</td>
+<td>对已裁切或已变形的画面再次盲算</td>
+</tr>
+</tbody>
+</table>
+<p>适合从横版母版比较方图、4:5、9:16 等内接裁切，以及提前发现像素不足。它不决定创意裁切位置，不模拟镜头畸变、光学变形、防抖损失、平台二次裁切或字幕可读性；这些必须在目标画面中单独核对。</p>
+<h2 id="section-5">怎么做</h2>
+<ol>
+<li>从源文件属性确认有效宽高，排除代理、显示缩放和边框；本例记录 3840×2160。</li>
+<li>从交付清单写明目标比例与目标像素；本例只把 9:16 当作几何目标，1080×1920 是另行声明的教学交付假设。</li>
+<li>比较源比例 3840÷2160 与目标比例 9÷16；源片更宽，所以保持高度、裁宽度。</li>
+<li>保持 2160 高，计算 2160×9÷16 = 1215 宽；按 widget 的整数取整记录 1215×2160。</li>
+<li>复算总裁切与保留像素比例，确认它不是“只剩一半高”或“横屏两边随便裁一点”。</li>
+<li>打开完整动作，确定裁切窗口的左右位置；主体、手、道具和关键视线都要在最大动作范围内保住。</li>
+<li>按目标像素检查是否需要缩小输出；本例 1215×2160 到 1080×1920 是等比缩小，但仍须检查实际编码质量。</li>
+<li>叠加目标交付的字幕与界面遮挡预览，检查字幕换行、安全区和平台二次裁切，最后导出样片签记。</li>
+</ol>
+<p>先算几何，再看内容，是因为像素够并不代表构图成立；先看内容再算交付，也是同理。两步分开记录，修改裁切位置时不需要重算比例，修改比例时则必须重新核对整段动作。</p>
+<h2 id="section-6">完整例子</h2>
+<p>条件：以下全部是教学假设。源片 3840×2160、16:9、方形像素，无额外机内裁切；目标比例 9:16，另以 1080×1920 作为教学交付尺寸。没有导入真实素材或测试平台界面。</p>
+<h3>完整代入表</h3>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算或操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>源比例 = 3840 ÷ 2160</td>
+<td>≈ 1.7778，即 16:9</td>
+</tr>
+<tr>
+<td>2</td>
+<td>目标比例 = 9 ÷ 16</td>
+<td>0.5625，即 9:16</td>
+</tr>
+<tr>
+<td>3</td>
+<td>源比例 &gt; 目标比例，保持高度并裁宽</td>
+<td>保留高度 2160px</td>
+</tr>
+<tr>
+<td>4</td>
+<td>保留宽度 = 2160 × 9 ÷ 16</td>
+<td>1215px，取整后 1215×2160</td>
+</tr>
+<tr>
+<td>5</td>
+<td>左右总裁切 = 3840 − 1215</td>
+<td>2625px；居中时每侧约 1312.5px</td>
+</tr>
+<tr>
+<td>6</td>
+<td>保留像素 = 1215 × 2160</td>
+<td>2,624,400px</td>
+</tr>
+<tr>
+<td>7</td>
+<td>保留比例 = 2,624,400 ÷ (3840 × 2160)</td>
+<td>≈ 31.64%；裁掉约 68.36%</td>
+</tr>
+<tr>
+<td>8</td>
+<td>与 1080×1920 比较</td>
+<td>等比缩小约 88.89%；不等于通过安全构图验收</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定：该几何裁切在像素数量上可缩至 1080×1920，但先不锁定居中裁切。逐镜头检查完整动作后再定左右位置；若关键主体无法保留，应改为原生竖屏重拍、重新安排拍摄或设计专门竖版，而不是放大被裁区域。</p>
+<h2 id="section-7">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>保留像素达到交付尺寸</td>
+<td>继续检查完整动作与字幕</td>
+<td>导出目标画幅样片复核</td>
+<td>目标分辨率与实际文件一致</td>
+</tr>
+<tr>
+<td>主体在最大裁切之外</td>
+<td>移动裁切窗口，必要时重新构图</td>
+<td>原生竖屏补拍或单独设计版本</td>
+<td>动作起止与关键道具都在画面内</td>
+</tr>
+<tr>
+<td>左右都能放主体但动作会出框</td>
+<td>缩小主体占比或延长镜头</td>
+<td>改用更宽交付比例</td>
+<td>最大动作范围通过预览</td>
+</tr>
+<tr>
+<td>需要把 1215×2160 放大到 2160×3840</td>
+<td>优先降低交付尺寸或重拍</td>
+<td>明确接受放大并检查成片</td>
+<td>目标尺寸实看细节，不只计算器通过</td>
+</tr>
+<tr>
+<td>平台可能二次裁切</td>
+<td>按当前预览重新画安全区</td>
+<td>提交保守安全区版本</td>
+<td>各界面状态下主体与字幕完整</td>
+</tr>
+<tr>
+<td>源片已有防抖或机内裁切</td>
+<td>按效果后的有效像素重算</td>
+<td>关闭效果导出无裁切母版</td>
+<td>有效宽高与效果栈一致</td>
+</tr>
+<tr>
+<td>字幕横排换成竖屏后过长</td>
+<td>重新断行并调整位置</td>
+<td>缩短译文或单独制作字幕版</td>
+<td>目标画幅下可读且不遮主体</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>计算结果被当成安全区</td>
+<td>最大内接裁切只描述几何边界</td>
+<td>另外记录主体、动作、字幕和界面遮挡范围</td>
+</tr>
+<tr>
+<td>横屏裁竖屏后人物只剩半边</td>
+<td>居中裁切没有按内容定位</td>
+<td>逐镜头移动裁切窗口或重新拍摄</td>
+</tr>
+<tr>
+<td>保留像素显示约 32%</td>
+<td>原片面积远大于 9:16 内接框</td>
+<td>复核 1215×2160 与 2,624,400px，不误当计算错误</td>
+</tr>
+<tr>
+<td>左右裁切每边写成 1312px</td>
+<td>忽略 0.5px 取整差异</td>
+<td>记录理论值 1312.5px 与实现中的像素对齐规则</td>
+</tr>
+<tr>
+<td>比例正确但画面被拉伸</td>
+<td>输出尺寸不是同一比例，或像素比解释错误</td>
+<td>等比缩放并检查源/序列/输出像素比</td>
+</tr>
+<tr>
+<td>预览没裁，平台发布后却裁了</td>
+<td>未使用目标地区与版本的界面预览</td>
+<td>按当前预览重画安全区并导出验证</td>
+</tr>
+<tr>
+<td>放大后细节仍不合格</td>
+<td>1215×2160 不足以覆盖更高输出尺寸</td>
+<td>改用原始高分辨率版本、原生竖拍或降低尺寸</td>
+</tr>
+</tbody>
+</table>
+<h3>别踩</h3>
+<p>不要把最大裁切框叫作安全构图；不要只看静帧决定整个镜头；不要忽略代理和机内裁切；不要用非等比拉伸补比例；不要在没有目标预览时声称字幕一定不会被遮挡。</p>
+<h2 id="section-9">验收清单</h2>
+<ul>
+<li>[ ] 源片有效尺寸确认为 3840×2160，代理、显示缩放和额外裁切已排除。</li>
+<li>[ ] 目标 9:16 与交付像素分别记录，1080×1920 被标为教学假设。</li>
+<li>[ ] 源比例与目标比例比较正确，保留 1215×2160 且整数取整可复现。</li>
+<li>[ ] 左右总裁切 2625px、居中每侧约 1312.5px 已记录。</li>
+<li>[ ] 保留像素 2,624,400、约 31.64%，裁掉约 68.36%，没有误写成只丢一半。</li>
+<li>[ ] 裁切位置按完整动作确定，主体、手、道具和关键视线均未被切掉。</li>
+<li>[ ] 目标画幅下的字幕、界面遮挡与可能的二次裁切已逐项检查。</li>
+<li>[ ] 导出样片的实际尺寸、比例和观感通过复核，示例未被写成平台规范。</li>
+</ul>
+<h2 id="section-10">可复用产出</h2>
+<p><a href="../../assets/templates/aspect-calculator-record.zh.md" download>下载画幅转换与安全构图核对记录模板（Markdown）</a></p>
+<p>模板包含源片有效尺寸、目标比例、保留像素、裁切位置、完整动作范围、字幕安全区和导出验收。每个镜头或版本新增一行，裁切位置改变时保留原方案以便回退。</p>
+<h2 id="section-11">边界</h2>
+<ul>
+<li>计算器只求目标比例下的最大内接整数裁切，不选择创意位置，也不证明主体、动作、字幕或平台界面安全。</li>
+<li>3840×2160、9:16 与 1080×1920 均为教学设定；本页没有真实素材、平台预览或清晰度实测。</li>
+<li>模型不处理像素比、变形镜头、防抖、额外裁切、二次裁切或非等比输出；这些必须按实际文件与效果栈核对。</li>
+<li>最终以目标交付文件、目标画幅播放和接收方预览验收；最大像素够用只是其中一个条件。</li>
+</ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
 <div><b>复核环境</b><p>Windows 11 + Chrome；按公开资料与现场手册复核；不声称逐帧实测。</p></div>
-<div><b>已知失败</b><p>公开案例信息不全；设备、平台与片长限制会变化；不同项目需重新验证。</p></div>
+<div><b>已知失败</b><p>已知失败：最大内接裁切不考虑主体位置、动作余量、字幕、平台二次裁切、像素比、变形或输出缩放；整数取整也会让保留比例产生小数差异。</p></div>
 <div><b>限制</b><p>经验型内容，不替代具体项目测试；设备与平台版本会变。</p></div>
 </div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-11">经验说明</h2>
-<p>经验说明：本页是「画幅比计算器：裁切与安全区」的参数边界说明，参考 3 个制作项目的核算与现场回放；条件为页面所列机型/固件与拍摄距离；只用于估算，不适用于未列机型、极端温度、法律/平台合规或影院母版。</p></aside>
+<h2 id="section-12">经验说明</h2>
+<p>经验说明：本页提供透明的比例比较、像素复算和构图核对方法，没有把任何真实素材、平台预览或清晰度测试当作证据。3840×2160、9:16 与 1080×1920 都是教学设定；1215×2160、31.64% 和左右裁切由所列几何关系复算，不是平台安全区规范。适用于横版母版的裁切比较与交付前检查，不用于确定统一安全区、替代创意构图、平台合规或证明放大后的画质。最终以目标文件、完整动作与接收方预览验收。</p></aside>
 <div class="related"><a href="/article/audio-interface/">音频接口：输入与增益 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/audio-noise-fix/">底噪排查：从房间开始 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </main>
@@ -95,7 +334,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

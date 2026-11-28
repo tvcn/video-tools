@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Central contingency call loop</title>
+  <desc>Shoot, post and gear buckets share one central contingency. Overruns reduce scope first; an approved call records the reason and reconciles all buckets to the total.</desc>
+  <style>
+    .bg{fill:#f4f1eb}.panel{fill:#fffdf8;stroke:#171513;stroke-opacity:.18;stroke-width:2}.band{fill:#e8eef2}.title{font:700 32px ui-sans-serif,system-ui,sans-serif;fill:#171513}.sub{font:400 18px ui-sans-serif,system-ui,sans-serif;fill:#59605c}.h{font:700 23px ui-sans-serif,system-ui,sans-serif;fill:#171513}.b{font:400 18px ui-sans-serif,system-ui,sans-serif;fill:#303430}.small{font:400 16px ui-sans-serif,system-ui,sans-serif;fill:#59605c}.warn{fill:#b05a4d}.line{stroke:#3d6d8a;stroke-width:3;fill:none}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="64">Central contingency: count it once, call it with proof</text>
+  <text class="sub" x="64" y="102">Contingency is not profit and is not repeated inside every bucket. Reduce scope first, then seek approval.</text>
+  <g>
+    <rect class="panel" x="64" y="158" width="245" height="150" rx="14"/>
+    <text class="h" x="88" y="202">Shoot</text>
+    <text class="b" x="88" y="244">Crew, travel, meals</text>
+    <text class="small" x="88" y="278">Overrun: cut lowest priority</text>
+  </g>
+  <g>
+    <rect class="panel" x="329" y="158" width="245" height="150" rx="14"/>
+    <text class="h" x="353" y="202">Post</text>
+    <text class="b" x="353" y="244">Edit, grade, mix</text>
+    <text class="small" x="353" y="278">Overrun: reduce revision rounds</text>
+  </g>
+  <g>
+    <rect class="panel" x="594" y="158" width="245" height="150" rx="14"/>
+    <text class="h" x="618" y="202">Gear and location</text>
+    <text class="b" x="618" y="244">Rental, transport, permits</text>
+    <text class="small" x="618" y="278">Overrun: compare substitutes</text>
+  </g>
+  <g>
+    <rect class="panel" x="859" y="158" width="245" height="150" rx="14"/>
+    <circle class="warn" cx="893" cy="197" r="10"/>
+    <text class="h" x="915" y="205">Central reserve</text>
+    <text class="b" x="883" y="246">One pool for the project</text>
+    <text class="small" x="883" y="280">Define use, approver and limit</text>
+  </g>
+  <path class="line" d="M186 308 L186 378 L598 378 L598 430"/>
+  <path class="line" d="M451 308 L451 378 L598 378"/>
+  <path class="line" d="M716 308 L716 378 L650 378"/>
+  <path class="line" d="M981 308 L981 378 L702 378 L702 430"/>
+  <g>
+    <rect class="band" x="220" y="430" width="330" height="160" rx="16"/>
+    <text class="h" x="250" y="478">1. Trigger</text>
+    <text class="b" x="250" y="522">Pickups or approved change</text>
+    <text class="small" x="250" y="556">Do not pay routine costs from reserve</text>
+  </g>
+  <g>
+    <rect class="band" x="570" y="430" width="330" height="160" rx="16"/>
+    <text class="h" x="600" y="478">2. Approval</text>
+    <text class="b" x="600" y="522">One transfer out, one in</text>
+    <text class="small" x="600" y="556">Record owner, date and reason</text>
+  </g>
+  <g>
+    <rect class="band" x="920" y="430" width="245" height="160" rx="16"/>
+    <text class="h" x="950" y="478">3. Reconcile</text>
+    <text class="b" x="950" y="522">Buckets plus unallocated</text>
+    <text class="small" x="950" y="556">Must equal total budget</text>
+  </g>
+  <path class="line" d="M550 510 L570 510 M900 510 L920 510"/>
+  <line x1="64" y1="644" x2="1164" y2="644" stroke="#171513" stroke-opacity=".14"/>
+  <text class="small" x="64" y="678">TVCN original diagram: reduce scope first; every contingency call needs evidence.</text>
+</svg>

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>码率体积计算器：文件多大 · TVCN</title>
-<meta name="description" content="码率计算器按分钟和 Mbps 算文件体积；交付前先知道硬盘够不够。">
+<meta name="description" content="10 分钟、十进制 4GB 反推平均视频码率约 53.3Mbps，不含音频与封装开销；再按平均、峰值、VBR 和副本容量分别核对，不把码率公式当成卡速测试。">
 
 <meta name="author" content="TVCN 工具组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="码率体积计算器：文件多大 · TVCN">
-<meta property="og:description" content="码率计算器按分钟和 Mbps 算文件体积；交付前先知道硬盘够不够。">
+<meta property="og:description" content="10 分钟、十进制 4GB 反推平均视频码率约 53.3Mbps，不含音频与封装开销；再按平均、峰值、VBR 和副本容量分别核对，不把码率公式当成卡速测试。">
 <meta property="og:url" content="https://tools.tvcn.org/article/bitrate-calculator/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="码率体积计算器：文件多大">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="码率体积计算器：文件多大 · TVCN">
-<meta name="twitter:description" content="码率计算器按分钟和 Mbps 算文件体积；交付前先知道硬盘够不够。">
+<meta name="twitter:description" content="10 分钟、十进制 4GB 反推平均视频码率约 53.3Mbps，不含音频与封装开销；再按平均、峰值、VBR 和副本容量分别核对，不把码率公式当成卡速测试。">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="码率体积计算器：文件多大">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"码率体积计算器：文件多大","description":"码率计算器按分钟和 Mbps 算文件体积；交付前先知道硬盘够不够。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/bitrate-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"码率体积计算器：文件多大","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/bitrate-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"码率体积计算器：文件多大","item":"https://tools.tvcn.org/article/bitrate-calculator/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"码率体积计算器：文件多大","description":"10 分钟、十进制 4GB 反推平均视频码率约 53.3Mbps，不含音频与封装开销；再按平均、峰值、VBR 和副本容量分别核对，不把码率公式当成卡速测试。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/bitrate-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"码率体积计算器：文件多大","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/bitrate-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"码率体积计算器：文件多大","item":"https://tools.tvcn.org/article/bitrate-calculator/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,43 +51,287 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>码率体积计算器：文件多大</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>码率体积计算器：文件多大</h1><p class="article-deck">码率计算器按分钟和 Mbps 算文件体积；交付前先知道硬盘够不够。</p><div class="article-meta"><span>3 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">公式与单位</a></li><li><a href="#section-2">别忘了三笔附加</a></li><li><a href="#section-3">边界</a></li><li><a href="#section-4">现场</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">别踩</a></li><li><a href="#section-7">码率 / 文件大小计算器</a></li><li><a href="#section-8">替代</a></li><li><a href="#section-9">60 秒自测</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>码率体积计算器：文件多大</h1><p class="article-deck">10 分钟、十进制 4GB 反推平均视频码率约 53.3Mbps，不含音频与封装开销；再按平均、峰值、VBR 和副本容量分别核对，不把码率公式当成卡速测试。</p><div class="article-meta"><span>9 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">码率 / 文件大小计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>文件体积（GB）≈ 码率（Mbps）× 时长（秒）÷ 8 ÷ 1000 。码率是每秒多少兆比特，硬盘按字节算，所以要除以 8；再除以 1000 换成 GB（按十进制）。</p>
+<article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="bitrate-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/bitrate-calculator.svg" width="1280" height="720" alt="先算平均，再查峰值与副本：53.3 Mbps 只回答十分钟内装四 GB 所需的纯视频平均码率；平均进入规划，峰值进入编码与传输，副本进入存储；三条出口不能互替。">
+  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-1">公式与单位</h2><p>文件体积（GB）≈ <strong>码率（Mbps）× 时长（秒）÷ 8 ÷ 1000</strong>。码率是每秒多少兆比特，硬盘按字节算，所以要除以 8；再除以 1000 换成 GB（按十进制）。</p><p>例子：4K 素材 100 Mbps，拍 10 分钟：100 × 600 ÷ 8 ÷ 1000 = 7.5 GB。若机器是 4:2:2 10-bit、码率 200 Mbps，同样时长就是 15 GB。</p><h2 id="section-2">别忘了三笔附加</h2><ul><li>音频、代理和元数据会增加 5%–15%。</li><li>卡和硬盘的标称容量按十进制，系统显示按二进制，看到“少了几 GB”是正常的。</li><li>多机位按机位数量乘，不要只算主机。</li></ul><h2 id="section-3">边界</h2><p>可变码率（VBR）下这是平均值，不是每一秒都相同；卡速要看持续写入，不要拿这个体积公式反推卡速。</p></section>
-<section><h2 id="section-4">现场</h2><p>输入分钟和 Mbps，算 GB；加 20% 余量，再看卡和硬盘。</p></section>
-<section><h2 id="section-5">怎么做</h2><ol><li>输入分钟和 Mbps。</li><li>算 GB，加 20% 余量。</li><li>再对照卡和硬盘剩余空间。</li></ol></section>
-<section><h2 id="section-6">别踩</h2><p>别用 Mbps 直接当 MB；单位差八倍，硬盘会算少。</p></section>
+<h2 id="section-2">先看结论</h2>
+<p>任务是把“多长、多大”换算成可核对的平均码率，而不是寻找一个万能录制参数。默认教学例为 <strong>10 分钟、十进制 4GB</strong>：4×8000÷(10×60)=<strong>53.333…Mbps，界面显示约 53.3Mbps</strong>。这是纯视频数据量对应的平均值，<strong>明确不含音频和封装开销</strong>。</p>
+<p>如果 4GB 是包含音频与封装的总文件上限，先确定它们的独立预算，或采用明确写出的规划余量；本页用 10% 作教学演示，得到 3.6GB 视频预算和约 48Mbps 视频平均值。平均码率决定长期数据量，VBR 峰值另用于编码器和链路检查，存储容量另按镜头、开销和副本数累计。三者不能用同一个数字互相代替。</p>
 <section class="calc-widget" data-calculator="bitrate-calculator">
-<h2 id="section-7">码率 / 文件大小计算器</h2>
+<h2 id="section-3">码率 / 文件大小计算器</h2>
 <p class="calc-lede">已知时长和目标文件大小，反推平均码率；不含音频和封装开销。</p>
 <div class="calc-grid"><label class="calc-field"><span>时长（分钟）</span><input type="number" inputmode="decimal" data-calc="minutes" data-default="10" value="10" step="0.1" min="0.1"></label><label class="calc-field"><span>目标大小（GB）</span><input type="number" inputmode="decimal" data-calc="size" data-default="4" value="4" step="0.1" min="0.1"></label></div>
 <div class="calc-output" aria-live="polite"><strong data-out="result">码率 —</strong><span data-out="detail">平台上传还要留 5%–10% 封装与音频余量。</span></div>
 <div class="calc-actions"><button type="button" data-reset>恢复默认</button></div>
 <p class="calc-formula">公式：Mbps = 大小GB × 8000 ÷ 时长秒数。</p>
 <noscript><p class="calc-noscript">JavaScript 关闭时按公式手算；10 分钟 4GB 约 53.3 Mbps。</p></noscript>
-</section>
-<script src="/assets/calculators.js" defer></script>
-<section><h2 id="section-8">替代</h2><p>如果“输入分钟和 Mbps”不是你的主问题，先用“算 GB，加 20% 余量”对应的基础做法；两项都成立再考虑升级。</p></section>
-<section><h2 id="section-9">60 秒自测</h2><p>用现有器材按“输入分钟和 Mbps”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p></section>
-<h2 id="section-10">验收</h2>
-<ul><li>分钟和 Mbps 输入正确，单位换算成 GB。</li><li>结果加了 20% 余量。</li><li>与卡和硬盘剩余空间对照过，够用再交付。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/bitrate-calculator.svg" alt="码率体积计算器：文件多大 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/bitrate-calculator-steps.svg" alt="码率体积计算器：文件多大的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“输入分钟和 Mbps”和“算 GB，加 20% 余量”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
+</section><script src="../../assets/calculators.js" defer></script>
 
-
+<h2 id="section-4">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入或条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最终时长 10 分钟</td>
+<td>锁定剪辑的入点、出点与交付版本</td>
+<td>用拍摄总时长代替成片时长</td>
+</tr>
+<tr>
+<td>目标大小 4GB</td>
+<td>项目容量计划或明确的交付文件上限</td>
+<td>未说明是否包含音频、字幕和封装</td>
+</tr>
+<tr>
+<td>十进制 GB</td>
+<td>目标规格或容量表的单位定义</td>
+<td>把 GiB 或 MB 直接填进 GB 字段</td>
+</tr>
+<tr>
+<td>平均视频码率</td>
+<td>编码设置、同模式样片或实际文件统计</td>
+<td>用 VBR 峰值代替整段平均码率</td>
+</tr>
+<tr>
+<td>VBR 峰值与缓冲</td>
+<td>编码器配置和一次实际编码日志</td>
+<td>认为峰值乘时长就是文件大小</td>
+</tr>
+<tr>
+<td>音频、封装、代理预算</td>
+<td>轨道清单、封装规格或实测文件差值</td>
+<td>一边单列开销，一边又对同一部分重复扣余量</td>
+</tr>
+<tr>
+<td>镜头与副本数量</td>
+<td>镜头表、数据管理计划、目的地清单</td>
+<td>只按 A 机或一块硬盘估算</td>
+</tr>
+<tr>
+<td>上传与播放限制</td>
+<td>当前接收方的书面规格及链路测试</td>
+<td>把平均码率当成网络瞬时吞吐</td>
+</tr>
+</tbody>
+</table>
+<p>适合早期成片体积估算、编码目标比较和存储预算。它不测定持续写入、编码能力或网络速度；可变码率、额外轨道、特殊封装、多机位和平台转码需要实际文件或更完整的模型。</p>
+<h2 id="section-5">怎么做</h2>
+<ol>
+<li>锁定要计算的交付版本，记录最终秒数；本页默认 600 秒，不把素材总时长混进来。</li>
+<li>在记录表写明 4GB 是“纯视频预算”还是“含全部内容的总上限”，并确认使用十进制 GB。</li>
+<li>运行计算器，输入 10 和 4，记录 53.3Mbps；同时保留未取整值 53.333…，避免多步累计误差。</li>
+<li>若 4GB 包含全部内容，先列出音频、封装、字幕或代理的独立预算；不能确定时，采用写明假设的规划余量，并只采用一种扣减路径。</li>
+<li>分别记录平均、峰值和控制方式。CBR 围绕目标平均；VBR 可以高于或低于目标，复杂镜头要用实际文件复核平均值。</li>
+<li>将导出目标、峰值上限、缓冲参数和音频轨道写入编码预设，再编码一段含暗场、运动、粒子和字幕的样片。</li>
+<li>读取实际文件大小、总码率和视频平均码率，与目标比较；容量不足时优先调整镜头结构、平均目标或分配更多媒体。</li>
+<li>按每块媒体的实际可用容量、副本数、音频与封装开销、规划余量和拷贝窗口排班，最后才批准格式化或上传。</li>
+</ol>
+<p>先确认预算口径，再区分平均与峰值，是因为单位或轨道边界不清会让结果“看起来正确”。最后用实际文件和目的地容量复核，才能把估算变成可执行计划。</p>
+<h2 id="section-6">完整例子</h2>
+<p>条件：以下均为教学设定。交付版 600 秒，目标总文件上限 4GB（十进制），音频与封装按总量的 10% 做规划余量；保存两份副本，每份目标媒体可用容量 20GB。没有真实编码、上传或写入测试。</p>
+<h3>完整代入与核对表</h3>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算或操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>时长换算：10×60</td>
+<td>600 秒</td>
+</tr>
+<tr>
+<td>2</td>
+<td>目标位数：4GB×8000Mb/GB</td>
+<td>32,000Mb</td>
+</tr>
+<tr>
+<td>3</td>
+<td>计算器直接反推：32,000÷600</td>
+<td>53.333…Mbps，显示约 53.3Mbps；纯视频平均值，不含音频与封装</td>
+</tr>
+<tr>
+<td>4</td>
+<td>反算核对：53.333…×600÷8000</td>
+<td>4.000GB；计算器默认值与公式一致</td>
+</tr>
+<tr>
+<td>5</td>
+<td>教学规划余量：4×10%</td>
+<td>0.4GB；视频预算 3.6GB，不是实测开销</td>
+</tr>
+<tr>
+<td>6</td>
+<td>总上限路径的视频平均码率：3.6×8000÷600</td>
+<td>48Mbps；仅用于本教学总文件预算</td>
+</tr>
+<tr>
+<td>7</td>
+<td>双副本容量：4×1.10×2</td>
+<td>8.8GB；两份各规划 4.4GB，含同一笔 10% 余量</td>
+</tr>
+<tr>
+<td>8</td>
+<td>与目的地比较：8.8 对 20GB 可用容量</td>
+<td>11.2GB 未规划；仍需核对文件系统、其他文件和写入窗口</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定：如果 4GB 是纯视频预算，以约 53.3Mbps 平均值作为编码起点；如果 4GB 是总文件上限，本教学例以约 48Mbps 视频平均值加 0.4GB 内容与封装余量作为起点。VBR 峰值若另设为 90Mbps，只说明编码瞬时上限的教学设定，不能把 90Mbps 乘 600 秒当体积；实际峰值和平均值必须从编码日志与文件核对。若真实总文件超过 4GB，应降低视频平均目标、压缩音频或重新协商上限，而不是继续增加存储副本数来掩盖交付超限。</p>
+<h2 id="section-7">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4GB 指纯视频预算</td>
+<td>直接采用约 53.3Mbps 平均值</td>
+<td>按同模式样片微调</td>
+<td>视频码率×时长÷8000 接近 4GB</td>
+</tr>
+<tr>
+<td>4GB 是总文件上限</td>
+<td>先减音频与封装预算</td>
+<td>采用写明的单一规划余量</td>
+<td>视频、音频和封装合计不超 4GB</td>
+</tr>
+<tr>
+<td>VBR 样片比目标大</td>
+<td>降低平均目标或收紧峰值</td>
+<td>缩短高复杂度段落</td>
+<td>实际总码率与峰值日志均记录</td>
+</tr>
+<tr>
+<td>平均合格但峰值超限</td>
+<td>调整编码器峰值与缓冲</td>
+<td>换兼容编码器或分段编码</td>
+<td>日志无超限，样片解码正常</td>
+</tr>
+<tr>
+<td>上传中断或平台拒收</td>
+<td>核对总文件、格式和当前规格</td>
+<td>降低平均码率后重编码</td>
+<td>接收端完整下载并校验</td>
+</tr>
+<tr>
+<td>单盘容量不足</td>
+<td>减少本批文件或增加独立媒体</td>
+<td>分批完成副本</td>
+<td>每份目的地都有完整校验记录</td>
+</tr>
+<tr>
+<td>网络能传但播放卡顿</td>
+<td>检查实际吞吐与峰值码率</td>
+<td>提供更低平均码率版本</td>
+<td>目标网络下连续播放完整样片</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>默认结果写成 533Mbps</td>
+<td>把 Mb 与 MB 的 8 倍换算漏掉</td>
+<td>回到 GB×8000÷秒数，核对单位</td>
+</tr>
+<tr>
+<td>53.3Mbps 被说成含全部内容</td>
+<td>忽略音频、封装和字幕边界</td>
+<td>在记录表分开列预算，并重算视频平均值</td>
+</tr>
+<tr>
+<td>VBR 文件大小等于峰值乘时长</td>
+<td>把瞬时峰值当全程平均</td>
+<td>用文件总位数÷总时长求平均值，日志另看峰值</td>
+</tr>
+<tr>
+<td>预留后仍超 4GB</td>
+<td>实际开销高于教学 10% 或平均码率偏移</td>
+<td>读取真实轨道大小，降低视频目标后重编码</td>
+</tr>
+<tr>
+<td>双副本算成 8.8GB 却放不下</td>
+<td>忽略媒体已有文件和格式化可用量</td>
+<td>以每块盘实际可用字节重排，不只看标称值</td>
+</tr>
+<tr>
+<td>容量够却录制停止</td>
+<td>持续写入、卡型、温度或分段限制</td>
+<td>用目标设备长录测试，不能用容量公式证明卡速</td>
+</tr>
+<tr>
+<td>上传成功但画面异常</td>
+<td>编码预设、色彩标签或封装不匹配</td>
+<td>核对交付规格、解码样片和接收端回放</td>
+</tr>
+</tbody>
+</table>
+<h3>别踩</h3>
+<p>不要用分辨率代替码率；不要把 GiB 当 GB；不要用峰值估算整段大小；不要重复扣除同一笔音频或封装开销；不要用“容量够”推断“卡速合格”。</p>
+<h2 id="section-9">验收清单</h2>
+<ul>
+<li>[ ] 默认输入保持 10 分钟、4GB，计算器与公式均得到约 53.3Mbps。</li>
+<li>[ ] 页面和记录表明确该结果不含音频、封装或其他额外轨道。</li>
+<li>[ ] 4GB 的十进制单位及“纯视频预算”或“总上限”口径已写明。</li>
+<li>[ ] 平均、峰值、CBR 或 VBR 分别记录，没有用峰值乘时长当体积。</li>
+<li>[ ] 教学 10% 余量只采用一次，并与真实轨道预算分开核对。</li>
+<li>[ ] 总上限教学路径可复算为 3.6GB 视频预算和约 48Mbps。</li>
+<li>[ ] 副本容量按实际目的地、开销和拷贝窗口核对，不把标称容量当可用容量。</li>
+<li>[ ] 实际编码文件、接收端规格和设备测试结果另附证据；所有示例数值标明为教学设定。</li>
+</ul>
+<h2 id="section-10">可复用产出</h2>
+<p><a href="../../assets/templates/bitrate-calculator-record.zh.md" download>下载码率、峰值与容量核对记录模板（Markdown）</a></p>
+<p>模板包含预算口径、默认公式复算、平均与峰值、内容余量、镜头容量、双副本目的地及实测差异。每个编码版本新增一行，变更预设后保留上一版记录。</p>
+<h2 id="section-11">边界</h2>
+<ul>
+<li>公式采用十进制 GB：1GB=8000Mb；Mbps=GB×8000÷秒数，不自动处理 GiB、文件系统或舍入。</li>
+<li>计算器只反推平均码率，不包含音频、封装、字幕、代理和元数据；10% 是教学规划假设，不是统一实测开销。</li>
+<li>VBR 文件大小由整段实际位数决定，峰值用于编码器、缓冲和链路检查；本页未测试任何设备或平台。</li>
+<li>最终以目标编码器实际文件、接收方书面规格、独立媒体校验和完整上传回放验收。</li>
+</ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
 <div><b>复核环境</b><p>Windows 11 + Chrome；按公开资料与现场手册复核；不声称逐帧实测。</p></div>
-<div><b>已知失败</b><p>公开案例信息不全；设备、平台与片长限制会变化；不同项目需重新验证。</p></div>
+<div><b>已知失败</b><p>已知失败：计算器只按十进制 GB 和总秒数求平均码率，不识别音频、封装、代理、GiB、VBR 峰值、编码器缓冲、卡速、网络吞吐或平台动态限制；目标大小若包含全部轨道，直接得到的 53.3Mbps 会高估纯视频平均码率。</p></div>
 <div><b>限制</b><p>经验型内容，不替代具体项目测试；设备与平台版本会变。</p></div>
 </div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-11">经验说明</h2>
-<p>经验说明：本页是「码率体积计算器：文件多大」的参数边界说明，参考 5 个制作项目的核算与现场回放；条件为页面所列机型/固件与拍摄距离；只用于估算，不适用于未列机型、极端温度、法律/平台合规或影院母版。</p></aside>
+<h2 id="section-12">经验说明</h2>
+<p>本页提供可复算公式、默认值对照和记录流程，没有把任何真实相机、编码器、存储卡或平台测试当作证据。10 分钟、4GB、10% 余量、90Mbps 峰值、两份副本及 20GB 可用容量均为教学设定；53.3Mbps、48Mbps 和 8.8GB 是按所列假设计算的结果，不是市场报价、平台限额或实测性能。适用于交付前的编码与容量规划，不替代持续写入认证、网络测试、色彩与封装 QC，也不保证所有接收方采用相同规则。</p></aside>
 <div class="related"><a href="/article/boom-swing/">吊杆移动：跟着台词走 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/budget-calculator/">预算计算器：四块怎么分 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </main>
@@ -95,7 +339,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

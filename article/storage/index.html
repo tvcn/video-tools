@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>素材管理：当天备份，命名可查 · TVCN</title>
-<meta name="description" content="拍摄结束前做完备份，文件名带日期、场次、机位。找不到的素材等于没拍。">
+<meta name="description" content="拍摄当天建立三份保留副本，先校验并从备份恢复，再格式化素材卡；用日期、片名、场次、机位和卡号命名，附容量算法、决策表与记录模板。">
 
 <meta name="author" content="TVCN 工具组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="素材管理：当天备份，命名可查 · TVCN">
-<meta property="og:description" content="拍摄结束前做完备份，文件名带日期、场次、机位。找不到的素材等于没拍。">
+<meta property="og:description" content="拍摄当天建立三份保留副本，先校验并从备份恢复，再格式化素材卡；用日期、片名、场次、机位和卡号命名，附容量算法、决策表与记录模板。">
 <meta property="og:url" content="https://tools.tvcn.org/article/storage/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/storage-desk.jpg">
 <meta property="og:image:alt" content="素材管理：当天备份，命名可查">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="素材管理：当天备份，命名可查 · TVCN">
-<meta name="twitter:description" content="拍摄结束前做完备份，文件名带日期、场次、机位。找不到的素材等于没拍。">
+<meta name="twitter:description" content="拍摄当天建立三份保留副本，先校验并从备份恢复，再格式化素材卡；用日期、片名、场次、机位和卡号命名，附容量算法、决策表与记录模板。">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/storage-desk.jpg">
 <meta name="twitter:image:alt" content="素材管理：当天备份，命名可查">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"素材管理：当天备份，命名可查","description":"拍摄结束前做完备份，文件名带日期、场次、机位。找不到的素材等于没拍。","image":["https://tools.tvcn.org/assets/storage-desk.jpg"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/storage/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"素材管理：当天备份，命名可查","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/storage/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"素材管理：当天备份，命名可查","item":"https://tools.tvcn.org/article/storage/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"素材管理：当天备份，命名可查","description":"拍摄当天建立三份保留副本，先校验并从备份恢复，再格式化素材卡；用日期、片名、场次、机位和卡号命名，附容量算法、决策表与记录模板。","image":["https://tools.tvcn.org/assets/storage-desk.jpg"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/storage/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"素材管理：当天备份，命名可查","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/storage/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"素材管理：当天备份，命名可查","item":"https://tools.tvcn.org/article/storage/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,82 +51,256 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>素材管理：当天备份，命名可查</span></div>
-    <header class="article-hero"><p class="eyebrow">工具 / 素材</p><h1>素材管理：当天备份，命名可查</h1><p class="article-deck">拍摄结束前做完备份，文件名带日期、场次、机位。找不到的素材等于没拍。</p><div class="article-meta"><span>2 分钟速读 + 6 分钟深读 · 入门</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>编辑 2026-11</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">3-2-1 备份</a></li><li><a href="#section-2">命名规则</a></li><li><a href="#section-3">项目归档</a></li><li><a href="#section-4">3 条验收</a></li><li><a href="#section-5">深读</a></li><li><a href="#section-6">边界</a></li><li><a href="#section-7">当天备份的可执行版本</a></li><li><a href="#section-8">继续往下：给已经在拍的人</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">工具 / 素材</p><h1>素材管理：当天备份，命名可查</h1><p class="article-deck">拍摄当天建立三份保留副本，先校验并从备份恢复，再格式化素材卡；用日期、片名、场次、机位和卡号命名，附容量算法、决策表与记录模板。</p><div class="article-meta"><span>2 分钟速读 + 9 分钟深读 · 入门</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>编辑 2026-11</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">继续往下：给已经在拍的人</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
     
     
-    <article class="article-body"><h2 id="section-1">3-2-1 备份</h2>
-<p>至少三份：现场卡、移动硬盘、另一块盘或云。两份放在不同地方，一份离线。当天做完，不要等剪完再备份。</p>
-<p>备份要校验，不是复制完就算。随机打开几个文件，确认能播、时长对、没有零字节。</p>
-<h2 id="section-2">命名规则</h2>
-<p>用“日期_片名_场次_机位_卡号”：20261120_coffee_S01_A_001。不要用 IMG_0001，也不要按“最终版”命名。</p>
-<p>同一天同一场，用 S01、S02；同一场不同机位，用 A、B。名字里不要空格，跨系统更安全。</p>
-<h2 id="section-3">项目归档</h2>
-<p>归档不是把素材堆进一个文件夹。分成 footage、audio、graphics、project、export 五个目录，再放一份 README 说明版本。</p>
-<p>AI 项目还要存提示词、种子、参考图和生成记录。否则三个月后无法复现，也无法证明素材来源。</p>
-<h2 id="section-4">3 条验收</h2>
-<ul>
-<li>当天有两份独立备份，并抽检可播放。</li>
-<li>任意一镜能在一分钟内找到。</li>
-<li>AI 项目存了提示词、种子和参考图。</li>
-</ul>
-<!-- DEEP_DIVE_START -->
-<h2 id="section-5">深读</h2>
-<p><strong>约 7 分钟。</strong> 存储不是买一块大硬盘，是让同一份素材在三个地方，且你知道哪一份是最新。</p>
-<h3>三份备份</h3>
-<p>现场卡一份、移动硬盘一份、另一块硬盘或云端一份；三份不要放在同一个包里。拍完当天备份，不要等剪辑开始。</p>
-<p>备份完做校验：随机打开三个文件播放，核对文件大小和数量；不要只看进度条到 100%。</p>
-<h3>项目文件夹要能看懂</h3>
-<p>按项目、日期、相机、场次分；文件名带日期和版本，不要用“最终版”“最终版2”。素材、代理、输出、音频、图形分开放。</p>
-<p>写一张 README：哪个文件夹是原始素材、哪个是代理、哪个是最终输出；三个月后你还能找到。</p>
-<h3>容量要算，不要猜</h3>
-<p>按码率算：每分钟大小等于码率乘六十除以八；再乘拍摄分钟数、相机数、备份份数。算完留百分之二十余量。</p>
-<p>卡的速度也要算：持续写入不够，会掉帧；不要只看标称峰值。买卡前查你相机的推荐卡型。</p>
-<h3>五分钟练习：一个项目存储表</h3>
-<p>写一个三天项目：每天几分钟、几台机、什么码率、几份备份；算出总容量和需要几块硬盘。</p>
-<p>把表给后期看，问他“够不够”；他说不够，就加一份，不要等素材满了再买。</p>
-<h3>什么时候算安全</h3>
-<p>三份备份都在、校验播放过、目录有人能看懂、容量余量超过百分之二十、旧项目已归档；五项都过，才算安全。</p>
-<p>只有两份，不叫备份，叫“还没丢”；把第三份补上，再开始剪。</p>
-<h3>再看一遍第三份</h3>
-<p>拔掉两块硬盘，只用第三份打开项目：能不能找到原始素材、能不能播放、能不能重建目录；第三份不是“以后会用”，是现在就能单独救活项目的那一份。</p>
-<h3>存储，十项检查</h3>
-<ul><li>现场卡一份</li><li>移动硬盘一份</li><li>第三份异地或云端</li><li>三份不放同一个包</li><li>拍完当天备份</li><li>随机播放三个文件校验</li><li>文件名带日期版本</li><li>素材代理输出分开</li><li>按码率算容量留两成</li><li>持续写入速度够</li></ul>
-<p>存储的安全感不来自硬盘多大，来自你能说出三份分别在哪。</p>
-<!-- DEEP_DIVE_END -->
+    <article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="storage-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/storage.svg" width="1280" height="720" alt="素材卡复制到工作盘、离线盘和异地副本后，先通过校验与恢复测试，才允许格式化素材卡">
+  <figcaption>看右侧放行条件：校验和恢复都通过才格式化素材卡；任一失败就保留原卡并重做副本。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-6">边界</h2><p>本页只解决「素材管理：当天备份，命名可查」这一个问题；不替代 存储时长计算器：卡能录多久、拍摄日程：把剧本拆成条、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p></section><section class="editorial-depth"><h2 id="section-7">当天备份的可执行版本</h2>
-<p>“记得备份”没有用，要写成三步动作：拷贝、校验、异地。拍摄当天收工前完成，不等到剪辑前。</p>
-<ol><li>卡→工作盘→第二块盘，三份；工作盘只用于剪辑，第二块盘断电存放。</li><li>拷贝后用校验工具比对哈希或文件数量与总大小；不要只看进度条。</li><li>命名统一：<code>YYYYMMDD_客户_项目_机位_卡号</code>；卡格式化前再核对一次目录。</li></ol>
-<p>团队共享时，NAS 不是唯一备份。NAS 做协作，第二块盘做离线，重要项目再加一份异地。验收：随机抽一个文件，从备份盘恢复并打开，确认不是 0 字节。</p></section>
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<h2 id="section-2">先看结论</h2>
+<p>素材管理的结果不是“复制完成”，而是拍摄当天有三份能独立打开的保留副本：工作盘、离线盘、异地盘或云副本。先用校验值或文件数量与总大小核对，再从备份盘恢复一个文件并播放，两个条件都通过后才格式化素材卡。</p>
+<p>命名至少包含日期、片名、场次、机位和卡号；原始素材、代理、工程和输出分目录。找不到或打不开的素材，不能进入“已备份”状态。</p>
+<h3>3-2-1 备份</h3>
+<p>3-2-1 是底线：三份副本、两种介质、一份异地。素材卡在转移期间可以作为临时来源，但不能在格式化后仍被算作保留副本。RAID 和双向同步也不是独立备份，因为误删或加密可能同步到所有副本。</p>
+<h2 id="section-3">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入或条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每天录制时长、机位数量、实际码率</td>
+<td>拍摄通告、摄影机录制设置、测试片段</td>
+<td>只按标称 4K 猜容量，忽略高帧率和机位数</td>
+</tr>
+<tr>
+<td>三份副本的目的地与介质</td>
+<td>存储计划；现场盘点工作盘、离线盘、异地目的地</td>
+<td>三块盘放在同一个包，或只有 NAS 一个入口</td>
+</tr>
+<tr>
+<td>项目命名与目录责任</td>
+<td>项目 brief、制片与后期约定</td>
+<td>沿用 IMG_0001、新建文件夹和最终版</td>
+</tr>
+<tr>
+<td>校验与恢复方式</td>
+<td>校验工具输出、备份盘实际播放、项目恢复记录</td>
+<td>只看复制进度到 100%</td>
+</tr>
+<tr>
+<td>原卡格式化权限</td>
+<td>摄影或数据管理员书面放行</td>
+<td>任何人看到进度条结束就格式化</td>
+</tr>
+</tbody>
+</table>
+<p>适合单机到中小型多机位拍摄，以及需要交接给后期的素材项目。本文不解决云端服务商合规、长期档案保存年限或剪辑软件性能问题；这些需要另行确认。</p>
+<!-- DEEP_DIVE_START -->
+<h2 id="section-4">继续往下：给已经在拍的人</h2>
+<h3>命名规则</h3>
+<p>采用日期_片名_场次_机位_卡号_条次的格式，例如 20261128_river_S02_B_C003_T02.mov。日期用拍摄日，不用拷贝日；片名使用项目约定的短码；场次、机位和卡号与场记表一致。目录可以分 footage、audio、graphics、project、proxy、export，文件名不再重复整条路径。</p>
+<p>同一文件改名后，场记表、剪辑工程和代理都要引用新名；不要只改资源管理器里的显示名。版本号只用于真正产生新文件的导出，不用“最终版”表达状态。</p>
+<h3>项目归档</h3>
+<p>项目根目录放一份 manifest，记录项目名、拍摄日期、机位、码率、文件数量、总大小、校验值和三份副本位置。AI 生成素材另存模型或服务版本、提示词、种子、参考图和生成记录；没有这些信息时，只能说明文件存在，不能声称可以完整复现。</p>
+<h2 id="section-5">怎么做</h2>
+<h3>当天备份的可执行版本</h3>
+<ol>
+<li>收工前冻结写入：停止录制，确认最后一条素材已完整写入，记录卡号、文件数和总大小。</li>
+<li>建立三份保留副本：卡到工作盘、工作盘到离线盘、离线盘到异地盘或云。异地副本不要在拍摄现场长期保持连接。</li>
+<li>自动核对：逐文件比较校验值；工具不支持时，至少比较文件数量与总大小，并列出差异。</li>
+<li>抽样恢复：从离线盘随机恢复开头、中间、结尾各一个文件到空目录，确认能打开、时长合理、声音画面正常。</li>
+<li>写命名与目录：按统一规则整理副本，更新 manifest；原始文件不要为了好看而转码。</li>
+<li>最后放行：数据管理员在记录表签字后，才格式化素材卡。失败时保留原卡，重新复制，不从原卡直接删除“已备份”文件。</li>
+</ol>
+<p>先复制、再校验、再恢复、最后格式化，是为了让原卡一直保留到备份被证明可用。先格式化再检查，会把一次复制错误变成不可恢复的素材损失。</p>
+<h3>容量算法</h3>
+<p>按十进制 GB 估算原始视频：</p>
+<p><strong>单条文件 GB ≈ 码率 Mbps × 时长秒 ÷ 8 ÷ 1000</strong></p>
+<p>多机位先逐机相加，再乘保留副本数，最后留规划余量：</p>
+<p><strong>总需求 GB = Σ（各机位码率 × 各机位时长）÷ 8 ÷ 1000 × 副本数 ×（1 + 余量比例）</strong></p>
+<p>音频、代理、图形、工程缓存和可变码率峰值另计。容量要分配到每个目的地，不能把三份总量误当成一块硬盘的容量。</p>
+<h2 id="section-6">完整例子</h2>
+<p>条件：假设两天拍摄，每天两机各录 480 分钟；A 机 200 Mbps，B 机 100 Mbps；三份保留副本；规划余量 20%。所有数值均为演示计算，不是某项目实测。</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算或操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>A 机一天：200 × 480 × 60 ÷ 8 ÷ 1000</td>
+<td>720 GB</td>
+</tr>
+<tr>
+<td>2</td>
+<td>B 机一天：100 × 480 × 60 ÷ 8 ÷ 1000</td>
+<td>360 GB</td>
+</tr>
+<tr>
+<td>3</td>
+<td>两天原始素材：(720 + 360) × 2</td>
+<td>2,160 GB</td>
+</tr>
+<tr>
+<td>4</td>
+<td>三份保留副本：2,160 × 3</td>
+<td>6,480 GB</td>
+</tr>
+<tr>
+<td>5</td>
+<td>加 20% 规划余量：6,480 × 1.20</td>
+<td>7,776 GB，约 7.78 TB</td>
+</tr>
+<tr>
+<td>6</td>
+<td>每个目的地预留：2,160 × 1.20</td>
+<td>2,592 GB</td>
+</tr>
+</tbody>
+</table>
+<p>决定：每个目的地使用标称 4 TB 的介质作为演示配置，工作、离线、异地各一份；实际购买前仍要核对可用容量、持续写入和文件系统。若增加一台 400 Mbps 机位并录制同样时长，原始量增加 1,440 GB/天，必须重新计算，不能沿用原表。</p>
+<h2 id="section-7">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>校验值全部一致，恢复播放通过</td>
+<td>签字后格式化原卡</td>
+<td>无</td>
+<td>记录表有校验和恢复证据</td>
+</tr>
+<tr>
+<td>文件数一致但有文件打不开</td>
+<td>保留原卡，重新复制并换端口或线材</td>
+<td>从另一份副本恢复比对</td>
+<td>失败文件能完整播放，时长与场记一致</td>
+</tr>
+<tr>
+<td>异地网络中断</td>
+<td>先完成工作盘和离线盘，原卡延期格式化</td>
+<td>次日补做异地副本</td>
+<td>网络恢复后重新校验并记录完成时间</td>
+</tr>
+<tr>
+<td>工作盘满，离线盘仍有空间</td>
+<td>暂停写入，先迁出已完成项目</td>
+<td>启用已确认的备用盘</td>
+<td>两个目录的文件数与总大小一致</td>
+</tr>
+<tr>
+<td>NAS 显示同步完成</td>
+<td>仍制作离线副本</td>
+<td>增加版本化或只读快照</td>
+<td>断开 NAS 后，离线文件仍能打开</td>
+</tr>
+<tr>
+<td>摄影师要求立即格式化</td>
+<td>由数据管理员按放行条件决定</td>
+<td>先交付一块已校验的备用卡</td>
+<td>原卡保留，或记录表已全部通过</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>复制完成，恢复后文件为零字节</td>
+<td>写入过程中断或目标盘故障，进度条不代表内容完整</td>
+<td>保留原卡，换目标盘重新复制并比较校验值</td>
+</tr>
+<tr>
+<td>文件都在，剪辑软件却大量离线</td>
+<td>改名或移动破坏了工程相对路径</td>
+<td>用原始目录结构重新链接，再更新 manifest</td>
+</tr>
+<tr>
+<td>三份副本同时消失</td>
+<td>副本处于同一账号、同一建筑或可被同步删除</td>
+<td>增加离线或异地独立副本，关闭共享删除链</td>
+</tr>
+<tr>
+<td>硬盘容量在拍摄中途耗尽</td>
+<td>漏算机位、码率变化、代理和余量</td>
+<td>按实际码率重算，迁移已完成项目后再开拍</td>
+</tr>
+<tr>
+<td>同一镜头出现多个“最终版”</td>
+<td>文件名记录版本，没有记录交付状态</td>
+<td>用递增版本号，交付状态写入 manifest</td>
+</tr>
+<tr>
+<td>随机文件能播，项目仍无法重建</td>
+<td>只备份了素材，没有工程、插件和字体清单</td>
+<td>收集工程与依赖，在空目录做一次项目恢复</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-9">验收清单</h2>
+<ul>
+<li>[ ] 工作盘、离线盘、异地目的地各有一份保留副本，介质或故障域不完全相同。</li>
+<li>[ ] 每个目的地都核对过文件数量、总大小和校验值，差异已归零。</li>
+<li>[ ] 从备份盘恢复至少三个文件，开头、中间、结尾均可完整播放。</li>
+<li>[ ] 原卡格式化前有负责人、日期和放行记录。</li>
+<li>[ ] 随机抽一条素材，能在一分钟内按命名规则找到。</li>
+<li>[ ] 容量计算包含所有机位、三份副本和 20% 规划余量。</li>
+<li>[ ] 原始素材、代理、工程、输出与 AI 生成记录分别归档。</li>
+</ul>
+<h2 id="section-10">可复用产出</h2>
+<p><a href="../../assets/templates/storage-record.zh.md" download>下载素材备份与恢复记录模板（Markdown）</a></p>
+<p>模板包含副本位置、容量计算、校验抽样、恢复测试、格式化放行和异常记录。每个拍摄日复制一份，不要把多天的失败覆盖成最后一次成功。</p>
+<h2 id="section-11">边界</h2>
+<ul>
+<li>容量公式按十进制 GB 和平均码率估算；可变码率、音频、代理、文件系统和格式化开销会改变实际占用。</li>
+<li>20% 是本页的规划建议，不是设备实测安全线；持续写入、温度、电源与磁盘健康仍要单独确认。</li>
+<li>校验值一致不等于内容具有艺术或法律价值；来源、授权和 AI 披露需要另外核查。</li>
+<li>云端副本可能受账号、区域、版本保留和网络条件限制；不能仅凭“已上传”判定完成。</li>
+<li>本文没有对任何硬盘、卡片或云服务做性能实测，示例金额与容量均为演示计算。</li>
+<li>最终以目标剪辑系统能重新链接、目标播放器能完整播放、交付标准要求的文件能归档为验收依据。</li>
+</ul>
+<!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../assets/storage-desk.jpg" alt="贴标签的存储卡和硬盘" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>备份是另一块盘上还能打开的文件。</span><span class="mono">AI 示意图</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS / STORAGE</div><h3 class="diagram-title">素材管理：3-2-1 备份，命名可查</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><svg class="diagram-svg" viewBox="0 0 1000 520" role="img" aria-label="3-2-1 备份">
-    <rect x="36" y="24" width="928" height="472" rx="20" fill="none" class="dg-line" stroke-width="1"></rect>
-    <rect x="52" y="128" width="289.3333333333333" height="232" rx="14" class="dg-soft" stroke="var(--line)"></rect><circle cx="196.66666666666666" cy="162" r="17" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)"></circle><text x="196.66666666666666" y="168" text-anchor="middle" class="dg-accent" font-size="12" font-family="ui-monospace, Menlo, monospace">01</text><text x="196.66666666666666" y="220" text-anchor="middle" font-size="18">当天备份</text><text x="196.66666666666666" y="250" text-anchor="middle" class="dg-muted" font-size="11">收工前，不等到明天</text><text x="348.3333333333333" y="246" text-anchor="middle" class="dg-accent" font-size="14">›</text><rect x="355.3333333333333" y="128" width="289.3333333333333" height="232" rx="14" class="dg-soft" stroke="var(--line)"></rect><circle cx="500" cy="162" r="17" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)"></circle><text x="500" y="168" text-anchor="middle" class="dg-accent" font-size="12" font-family="ui-monospace, Menlo, monospace">02</text><text x="500" y="220" text-anchor="middle" font-size="18">两种介质</text><text x="500" y="250" text-anchor="middle" class="dg-muted" font-size="11">卡 + 硬盘，不靠云盘</text><text x="651.6666666666666" y="246" text-anchor="middle" class="dg-accent" font-size="14">›</text><rect x="658.6666666666666" y="128" width="289.3333333333333" height="232" rx="14" class="dg-soft" stroke="var(--line)"></rect><circle cx="803.3333333333333" cy="162" r="17" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)"></circle><text x="803.3333333333333" y="168" text-anchor="middle" class="dg-accent" font-size="12" font-family="ui-monospace, Menlo, monospace">03</text><text x="803.3333333333333" y="220" text-anchor="middle" font-size="18">命名可查</text><text x="803.3333333333333" y="250" text-anchor="middle" class="dg-muted" font-size="11">日期_场次_机位_版本</text><line x1="70" y1="394" x2="930" y2="394" class="dg-line" stroke-width="1" stroke-dasharray="4 8"></line><text x="500" y="424" text-anchor="middle" class="dg-muted" font-size="12">3 份、2 种介质、1 份离开现场。</text>
-  </svg></div>
-    
-    <figcaption>拍摄结束前做完备份：至少 3 份、2 种介质、1 份离开现场。文件名带日期、场次、机位和版本，找不到的素材等于没拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure></article>
+  </figure>
     <section class="deep-dive">
       <header class="deep-dive-head">
         <p class="eyebrow">DEEP DIVE / 07 MIN</p>
-        <h2 id="section-8">继续往下：给已经在拍的人</h2>
-        <p>存储不是买一块大硬盘，是让同一份素材在三个地方，且你知道哪一份是最新。</p>
-        <span class="deep-dive-note">比现场手册多走一步</span>
-      </header>
-      
-    </section>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-9">参考与延伸阅读</h2>
+<h2 id="section-12">参考与延伸阅读</h2>
 <ul>
-<li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「3-2-1 备份」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「命名规则」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
-<li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs">Blackmagic：URSA Mini Pro 12K 规格</a> — 2026-11-26 访问。用于核对「项目归档」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
+<li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 来源库访问日期 2026-11-26。用于核对“容量算法”和“校验与恢复”中封装、编解码及帧校验术语；不构成备份规范，也不证明本页任何硬盘或复制速度。</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube：上传编码建议</a> — 来源库访问日期 2026-11-26。用于核对“项目归档”中输出文件的编码与播放术语；不负责命名规则、备份份数或现场放行决策。</li>
+<li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs">Blackmagic：URSA Mini Pro 12K 规格</a> — 来源库访问日期 2026-11-26。用于说明码率与录制模式必须从具体设备规格取得；本页示例不声称来自该机实测。</li>
 </ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/storage-calculator/">存储时长计算器：卡能录多久 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/stripboard/">拍摄日程：把剧本拆成条 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/audio-position"><span class="mono">上一篇</span>录音入门：话筒位置比设备贵更重要</a><a href="/article/first-shoot-day"><span class="mono">下一篇</span>第一次开机，先把这 6 件事写下来</a></nav>
@@ -136,7 +310,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

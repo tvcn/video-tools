@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Camera choice: six constraints pass three gates</title>
+  <desc id="desc">Delivery, duration, mobility, lenses, power, media and budget are confirmed first. Candidates then pass delivery, shooting-day and system-cost gates before comparison. Candidates and results are teaching assumptions.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3d6d8a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#66735c"/>
+  <text x="54" y="52" fill="#66735c" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / CAMERA CHOICE / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">Pass the gates before comparing specs</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="17">A failed hard condition changes the candidate or the method; brand preference cannot cancel it.</text>
+
+  <text x="54" y="184" fill="#66735c" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">A / Six constraints: every one needs a source</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="200" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="76" y="227" fill="#171513" font-size="18" font-weight="700">Delivery</text><text x="170" y="227" fill="#6f675d" font-size="15">Size · rate · codec · colour</text>
+    <text x="76" y="249" fill="#66735c" font-family="Consolas,monospace" font-size="12">PROJECT SPEC / POST LEAD</text>
+
+    <rect x="454" y="200" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="476" y="227" fill="#171513" font-size="18" font-weight="700">Duration</text><text x="580" y="227" fill="#6f675d" font-size="15">Take · day · heat · cooling</text>
+    <text x="476" y="249" fill="#66735c" font-family="Consolas,monospace" font-size="12">SHOT PLAN / TEST</text>
+
+    <rect x="854" y="200" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="876" y="227" fill="#171513" font-size="18" font-weight="700">Mobility</text><text x="982" y="227" fill="#6f675d" font-size="15">Carrier · hours · movement</text>
+    <text x="876" y="249" fill="#66735c" font-family="Consolas,monospace" font-size="12">OPERATOR / SHOOT PLAN</text>
+
+    <rect x="54" y="276" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="76" y="303" fill="#171513" font-size="18" font-weight="700">Lenses</text><text x="170" y="303" fill="#6f675d" font-size="15">Mount · coverage · view · crop</text>
+    <text x="76" y="325" fill="#66735c" font-family="Consolas,monospace" font-size="12">LENS SPEC / SENSOR MODE</text>
+
+    <rect x="454" y="276" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="476" y="303" fill="#171513" font-size="18" font-weight="700">Power / media</text><text x="626" y="303" fill="#6f675d" font-size="15">Battery · card · write · copy</text>
+    <text x="476" y="325" fill="#66735c" font-family="Consolas,monospace" font-size="12">CODEC BITRATE / MEDIA TEST</text>
+
+    <rect x="854" y="276" width="372" height="62" rx="10" fill="#fffdf8" stroke="#66735c"/>
+    <text x="876" y="303" fill="#171513" font-size="18" font-weight="700">Total budget</text><text x="1022" y="303" fill="#6f675d" font-size="15">Lens · kit · backup · service</text>
+    <text x="876" y="325" fill="#66735c" font-family="Consolas,monospace" font-size="12">QUOTE / RENTAL TERMS</text>
+  </g>
+
+  <line x1="640" y1="338" x2="640" y2="365" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="54" y="385" fill="#66735c" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">B / Three gates: all must pass before comparison</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="402" width="372" height="102" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+    <text x="76" y="432" fill="#3d6d8a" font-size="21" font-weight="700">GATE 1 / Delivery</text>
+    <text x="76" y="461" fill="#171513" font-size="15">Actual files meet format, bit depth and colour</text>
+    <text x="76" y="487" fill="#6f675d" font-size="13">The monitor alone is not proof</text>
+
+    <rect x="454" y="402" width="372" height="102" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+    <text x="476" y="432" fill="#9a572a" font-size="21" font-weight="700">GATE 2 / Shooting day</text>
+    <text x="476" y="461" fill="#171513" font-size="15">Long takes, power, media, sound and weight work</text>
+    <text x="476" y="487" fill="#6f675d" font-size="13">Test conditions must match the project</text>
+
+    <rect x="854" y="402" width="372" height="102" rx="12" fill="#e6e9df" stroke="#66735c"/>
+    <text x="876" y="432" fill="#4f5d47" font-size="21" font-weight="700">GATE 3 / System cost</text>
+    <text x="876" y="461" fill="#171513" font-size="15">Every required item fits the budget</text>
+    <text x="876" y="487" fill="#6f675d" font-size="13">This is not body price alone</text>
+
+    <line x1="426" y1="453" x2="446" y2="453" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="826" y1="453" x2="846" y2="453" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <line x1="640" y1="504" x2="640" y2="531" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="54" y="553" fill="#66735c" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">C / Compare only the candidates that passed</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="570" width="372" height="92" rx="12" fill="#e6e9df" stroke="#66735c"/>
+    <text x="76" y="600" fill="#4f5d47" font-size="21" font-weight="700">Candidate A / Pass</text>
+    <text x="76" y="628" fill="#171513" font-size="15">Compare image, autofocus and handling</text>
+    <text x="76" y="649" fill="#6f675d" font-size="13">Teaching setup · 92 cost units</text>
+
+    <rect x="454" y="570" width="372" height="92" rx="12" fill="#eee2df" stroke="#a15f54"/>
+    <text x="476" y="600" fill="#8d4c42" font-size="21" font-weight="700">Candidate B / Over budget</text>
+    <text x="476" y="628" fill="#171513" font-size="15">4K60 cannot cancel a failed hard condition</text>
+    <text x="476" y="649" fill="#6f675d" font-size="13">Teaching setup · 104 cost units</text>
+
+    <rect x="854" y="570" width="372" height="92" rx="12" fill="#eee2df" stroke="#a15f54"/>
+    <text x="876" y="600" fill="#8d4c42" font-size="21" font-weight="700">Candidate C / Format fail</text>
+    <text x="876" y="628" fill="#171513" font-size="15">Target mode is 8-bit, so reject it</text>
+    <text x="876" y="649" fill="#6f675d" font-size="13">Teaching setup · 88 cost units</text>
+  </g>
+
+  <line x1="54" y1="683" x2="1226" y2="683" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="706" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Original teaching diagram · candidates, costs and outcomes are fictional, not quotes or tests</text>
+</svg>

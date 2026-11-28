@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Microphone position: choose around movement, then verify</title>
+  <desc id="desc">The left side compares lavalier, boom and camera-top microphones by distance and purpose. The right side orders movement testing, room tone and a second recording. Distances are teaching starting points, not measurements.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3d6d8a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="52" fill="#3d6d8a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / AUDIO POSITION / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">Get close first, then treat the noise</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="17">Distance is a starting point; movement, wardrobe and the room decide the final position.</text>
+
+  <rect x="54" y="178" width="548" height="430" rx="18" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="216" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">1 Choose: position and purpose</text>
+  <text x="576" y="216" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">DISTANCE / PURPOSE</text>
+
+  <rect x="80" y="238" width="496" height="96" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <circle cx="128" cy="280" r="18" fill="none" stroke="#3d6d8a" stroke-width="3"/>
+  <path d="M128 298V330M110 334Q128 308 146 334" fill="none" stroke="#3d6d8a" stroke-width="3" stroke-linecap="round"/>
+  <rect x="135" y="310" width="10" height="15" rx="5" fill="#b56e36"/>
+  <line x1="145" y1="304" x2="164" y2="282" stroke="#b56e36" stroke-width="2"/>
+  <text x="186" y="270" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Lavalier: close, hidden, friction-free</text>
+  <text x="186" y="300" fill="#3d6d8a" font-family="Consolas,monospace" font-size="16">15–20 cm START</text>
+  <text x="186" y="321" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="14">Chest centreline; test turns, hands and sitting</text>
+
+  <rect x="80" y="348" width="496" height="96" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <circle cx="128" cy="390" r="18" fill="none" stroke="#9a572a" stroke-width="3"/>
+  <path d="M128 408V440M110 444Q128 418 146 444" fill="none" stroke="#9a572a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M158 366L184 376L171 389Z" fill="#9a572a"/>
+  <line x1="184" y1="376" x2="145" y2="384" stroke="#9a572a" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="206" y="380" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Boom: outside frame, above and in front</text>
+  <text x="206" y="410" fill="#9a572a" font-family="Consolas,monospace" font-size="16">30–60 cm START</text>
+  <text x="206" y="431" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="14">Aim at the mouth, not the chest or ceiling</text>
+
+  <rect x="80" y="458" width="496" height="112" rx="12" fill="#e9e7e1" stroke="#8a8175"/>
+  <rect x="105" y="483" width="54" height="42" rx="6" fill="none" stroke="#665f55" stroke-width="3"/>
+  <circle cx="151" cy="477" r="8" fill="#665f55"/>
+  <path d="M105 525L93 548M159 525L171 548" stroke="#665f55" stroke-width="3"/>
+  <text x="186" y="489" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Camera-top mic: reference and ambience</text>
+  <text x="186" y="520" fill="#665f55" font-family="Consolas,monospace" font-size="16">NOT PRIMARY DIALOGUE</text>
+  <text x="186" y="544" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="14">Usually farther away and roomier indoors</text>
+
+  <line x1="324" y1="608" x2="324" y2="634" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="54" y="661" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">In a free field, halving distance raises direct sound about 6 dB; total noise may not fall equally.</text>
+
+  <rect x="670" y="178" width="556" height="430" rx="18" fill="#14242e"/>
+  <text x="696" y="216" fill="#b9fff7" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">2 Verify: follow the order</text>
+  <text x="1200" y="216" text-anchor="end" fill="#9fb8bd" font-family="Consolas,monospace" font-size="12">TEST / RECORD / VERIFY</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="724" cy="270" r="20" fill="#7ed6d0"/><text x="724" y="276" text-anchor="middle" fill="#14242e" font-size="18" font-weight="700">1</text>
+    <text x="762" y="264" fill="#ffffff" font-size="20" font-weight="700">Movement test</text>
+    <text x="762" y="290" fill="#b9c9cc" font-size="15">Three lines, turns, raised hands, sitting, two steps</text>
+    <line x1="724" y1="296" x2="724" y2="336" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <circle cx="724" cy="366" r="20" fill="#7ed6d0"/><text x="724" y="372" text-anchor="middle" fill="#14242e" font-size="18" font-weight="700">2</text>
+    <text x="762" y="360" fill="#ffffff" font-size="20" font-weight="700">Play the actual files</text>
+    <text x="762" y="386" fill="#b9c9cc" font-size="15">Judge plosives, friction, level loss and dropouts separately</text>
+    <line x1="724" y1="392" x2="724" y2="432" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <circle cx="724" cy="462" r="20" fill="#f0a35e"/><text x="724" y="468" text-anchor="middle" fill="#14242e" font-size="18" font-weight="700">3</text>
+    <text x="762" y="456" fill="#ffffff" font-size="20" font-weight="700">Record 20–30 seconds of room tone</text>
+    <text x="762" y="482" fill="#b9c9cc" font-size="15">Log scene, equipment state and filename</text>
+    <line x1="724" y1="488" x2="724" y2="528" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <circle cx="724" cy="558" r="20" fill="#f0a35e"/><text x="724" y="564" text-anchor="middle" fill="#14242e" font-size="18" font-weight="700">4</text>
+    <text x="762" y="552" fill="#ffffff" font-size="20" font-weight="700">Second recording</text>
+    <text x="762" y="578" fill="#b9c9cc" font-size="15">Confirm the track is recording and a file exists</text>
+  </g>
+  <text x="1198" y="674" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING START POINTS · NOT MEASURED</text>
+  <line x1="54" y1="683" x2="1226" y2="683" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="706" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Original teaching diagram · distances are not measurements from a device or location</text>
+</svg>

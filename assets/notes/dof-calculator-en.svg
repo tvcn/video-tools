@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Relationship between depth-of-field inputs, focus plane, near and far limits, and blocking verification">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / DEPTH OF FIELD / DOF</text>
+  <text x="54" y="110" fill="#171513" font-family="Arial,sans-serif" font-size="34" font-weight="700">Model the distance interval, then test the move</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING MODEL</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">01 / Enter measured values</text>
+  <line x1="82" y1="230" x2="368" y2="230" stroke="#d8d0c4"/>
+  <text x="82" y="274" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Actual focal length</text>
+  <text x="368" y="274" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="24" font-weight="700">35 mm</text>
+  <text x="82" y="322" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Actual aperture</text>
+  <text x="368" y="322" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="24" font-weight="700">f/2.8</text>
+  <text x="82" y="370" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Focus distance</text>
+  <text x="368" y="370" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="24" font-weight="700">3.00 m</text>
+  <text x="82" y="418" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Circle of confusion</text>
+  <text x="368" y="418" text-anchor="end" fill="#171513" font-family="Consolas,monospace" font-size="24" font-weight="700">0.03 mm</text>
+  <rect x="82" y="456" width="286" height="112" rx="10" fill="#e9f0f3"/>
+  <text x="102" y="488" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Name the distance reference</text>
+  <text x="102" y="520" fill="#171513" font-family="Arial,sans-serif" font-size="15">Lens front or sensor plane</text>
+  <text x="102" y="548" fill="#171513" font-family="Arial,sans-serif" font-size="15">CoC here is a teaching value</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">02 / Read near and far limits</text>
+  <text x="446" y="250" fill="#6f675d" font-family="Arial,sans-serif" font-size="15">H = f² ÷ (N × c) + f</text>
+  <text x="446" y="278" fill="#171513" font-family="Consolas,monospace" font-size="18">H ≈ 14.62 m</text>
+  <line x1="474" y1="360" x2="806" y2="360" stroke="#3d6d8a" stroke-width="5" stroke-linecap="round"/>
+  <line x1="516" y1="342" x2="516" y2="378" stroke="#171513" stroke-width="3"/>
+  <line x1="640" y1="334" x2="640" y2="386" stroke="#b95c3d" stroke-width="4"/>
+  <line x1="764" y1="342" x2="764" y2="378" stroke="#171513" stroke-width="3"/>
+  <text x="516" y="320" text-anchor="middle" fill="#171513" font-family="Arial,sans-serif" font-size="16" font-weight="700">Near 2.49m</text>
+  <text x="640" y="314" text-anchor="middle" fill="#b95c3d" font-family="Arial,sans-serif" font-size="16" font-weight="700">Focus 3.00m</text>
+  <text x="764" y="320" text-anchor="middle" fill="#171513" font-family="Arial,sans-serif" font-size="16" font-weight="700">Far 3.76m</text>
+  <rect x="474" y="418" width="332" height="140" rx="10" fill="#f2e9df"/>
+  <text x="494" y="454" fill="#6f675d" font-family="Arial,sans-serif" font-size="15">Depth = far limit − near limit</text>
+  <text x="494" y="493" fill="#171513" font-family="Consolas,monospace" font-size="30" font-weight="700">≈ 1.27 m</text>
+  <text x="494" y="530" fill="#6f675d" font-family="Arial,sans-serif" font-size="15">Model output, not a sharpness guarantee</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">03 / Compare, then test</text>
+  <circle cx="928" cy="264" r="13" fill="#3d6d8a"/>
+  <text x="928" y="270" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">1</text>
+  <text x="954" y="270" fill="#171513" font-family="Arial,sans-serif" font-size="16">Plot both blocking endpoints</text>
+  <circle cx="928" cy="320" r="13" fill="#3d6d8a"/>
+  <text x="928" y="326" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">2</text>
+  <text x="954" y="326" fill="#171513" font-family="Arial,sans-serif" font-size="16">Compare with near and far</text>
+  <circle cx="928" cy="376" r="13" fill="#3d6d8a"/>
+  <text x="928" y="382" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">3</text>
+  <text x="954" y="382" fill="#171513" font-family="Arial,sans-serif" font-size="16">Change blocking or focus first</text>
+  <circle cx="928" cy="432" r="13" fill="#b95c3d"/>
+  <text x="928" y="438" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">4</text>
+  <text x="954" y="438" fill="#171513" font-family="Arial,sans-serif" font-size="16">Test and magnify the full move</text>
+  <rect x="910" y="480" width="288" height="88" rx="10" fill="#e9f0f3"/>
+  <text x="930" y="514" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Teaching move: 2.80–3.40m</text>
+  <text x="930" y="545" fill="#171513" font-family="Arial,sans-serif" font-size="15">Inside the model; still test it</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Look at: inputs → limits → full action</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Do next: constrain blocking, then verify</text>
+</svg>

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>存储时长计算器：卡能录多久 · TVCN</title>
-<meta name="description" content="存储计算器按码率、时长和备份份数算空间；卡能录多久，不要靠相机剩余时间。">
+<meta name="description" content="用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。">
 
 <meta name="author" content="TVCN 工具组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="存储时长计算器：卡能录多久 · TVCN">
-<meta property="og:description" content="存储计算器按码率、时长和备份份数算空间；卡能录多久，不要靠相机剩余时间。">
+<meta property="og:description" content="用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。">
 <meta property="og:url" content="https://tools.tvcn.org/article/storage-calculator/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="存储时长计算器：卡能录多久">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="存储时长计算器：卡能录多久 · TVCN">
-<meta name="twitter:description" content="存储计算器按码率、时长和备份份数算空间；卡能录多久，不要靠相机剩余时间。">
+<meta name="twitter:description" content="用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="存储时长计算器：卡能录多久">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"存储时长计算器：卡能录多久","description":"存储计算器按码率、时长和备份份数算空间；卡能录多久，不要靠相机剩余时间。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/storage-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"存储时长计算器：卡能录多久","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/storage-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"存储时长计算器：卡能录多久","item":"https://tools.tvcn.org/article/storage-calculator/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"存储时长计算器：卡能录多久","description":"用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/storage-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"存储时长计算器：卡能录多久","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/storage-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"存储时长计算器：卡能录多久","item":"https://tools.tvcn.org/article/storage-calculator/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,49 +51,287 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>存储时长计算器：卡能录多久</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>存储时长计算器：卡能录多久</h1><p class="article-deck">存储计算器按码率、时长和备份份数算空间；卡能录多久，不要靠相机剩余时间。</p><div class="article-meta"><span>3 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">公式</a></li><li><a href="#section-2">现场表</a></li><li><a href="#section-3">边界</a></li><li><a href="#section-4">现场</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">别踩</a></li><li><a href="#section-7">存储计算器</a></li><li><a href="#section-8">替代</a></li><li><a href="#section-9">60 秒自测</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>存储时长计算器：卡能录多久</h1><p class="article-deck">用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。</p><div class="article-meta"><span>9 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">存储计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>可录时长（分钟）≈ 容量（GB）× 8 × 1000 ÷ 码率（Mbps）÷ 60 。这是按十进制 GB 算的上限，实际要留 10%–15% 给格式化、音频和末尾文件。</p>
+<article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="storage-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/storage-calculator.svg" width="1280" height="720" alt="教学假设下，十进制 128GB 卡以 200Mbps 录制并预留 10% 得到约 76.8 分钟；原卡与两份备份分别核算，格式化可用容量另查">
+  <figcaption>看左侧十进制容量、中间码率与预留、右侧可录时间：128GB 先留 12.8GB 规划余量，再得约 76.8 分钟；三份拷贝要落在三块独立媒体，不能把 76.8 分钟直接当三份备份都完成。图中为 TVCN 原创示意，不是实测。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-1">公式</h2><p>可录时长（分钟）≈ <strong>容量（GB）× 8 × 1000 ÷ 码率（Mbps）÷ 60</strong>。这是按十进制 GB 算的上限，实际要留 10%–15% 给格式化、音频和末尾文件。</p><p>例子：128 GB 卡、200 Mbps：128 × 8 × 1000 ÷ 200 ÷ 60 ≈ 85 分钟。按 80% 安全线，只规划 68 分钟。</p><h2 id="section-2">现场表</h2><ul><li>100 Mbps：128 GB ≈ 170 分钟；256 GB ≈ 341 分钟。</li><li>200 Mbps：128 GB ≈ 85 分钟；256 GB ≈ 170 分钟。</li><li>400 Mbps：128 GB ≈ 42 分钟；256 GB ≈ 85 分钟。</li></ul><h2 id="section-3">边界</h2><p>卡的实际可用容量、文件系统和相机缓存都会影响结果；长时间录制还要看过热和卡速，不要用“能录多久”替代现场测试。</p></section>
-<section><h2 id="section-4">现场</h2><p>4K 100 Mbps 约 45 GB 一小时；再加两份备份，卡至少留 20% 余量。</p></section>
-<section><h2 id="section-5">怎么做</h2><ol><li>4K 100 Mbps 约 45 GB 一小时。</li><li>再加两份备份，总量乘三。</li><li>卡至少留 20% 余量。</li></ol></section>
-<section><h2 id="section-6">别踩</h2><p>别信相机剩余时间；它按当前码率估，换格式就全错。</p></section>
+<h2 id="section-2">先看结论</h2>
+<p>任务是把卡容量、码率和预留比例换成可执行的录制窗口。按默认教学假设——标称十进制 128GB、200Mbps、预留 10%——单卡估算可录 <strong>76.8 分钟</strong>；若只计划 70 分钟，模型上还剩约 6.8 分钟。</p>
+<p>128GB 是十进制容量，不等于操作系统可能显示的 128GiB；标称 128GB 仅按二进制换算就约 119.2GiB，格式化后的可用空间还会更少。计算器里保持填 128，不要先换成 GiB 再扣一次。原卡加两份备份是三个独立目的地，容量和拷贝时间都要分别安排。</p>
 <section class="calc-widget" data-calculator="storage-calculator">
-<h2 id="section-7">存储计算器</h2>
+<h2 id="section-3">存储计算器</h2>
 <p class="calc-lede">按十进制 GB（1GB=8000 Mb）估算；实际格式化容量和录制开销会更少。</p>
 <div class="calc-grid"><label class="calc-field"><span>卡容量（GB）</span><input type="number" inputmode="decimal" data-calc="capacity" data-default="128" value="128" step="1" min="1"></label><label class="calc-field"><span>录制码率（Mbps）</span><input type="number" inputmode="decimal" data-calc="bitrate" data-default="200" value="200" step="1" min="1"></label><label class="calc-field"><span>预留安全空间（%）</span><input type="number" inputmode="decimal" data-calc="safety" data-default="10" value="10" step="1" min="0"></label></div>
 <div class="calc-output" aria-live="polite"><strong data-out="result">可录 —</strong><span data-out="detail">长时间录制还要考虑电池、分段和卡速。</span></div>
 <div class="calc-actions"><button type="button" data-reset>恢复默认</button></div>
 <p class="calc-formula">公式：分钟 = 容量GB × 8000 ÷ 码率Mbps ÷ 60 × (1 − 安全比例)。</p>
 <noscript><p class="calc-noscript">JavaScript 关闭时按公式手算；128GB、200Mbps、留 10% 约 76 分钟。</p></noscript>
-</section>
-<script src="/assets/calculators.js" defer></script>
-<section><h2 id="section-8">替代</h2><p>如果“4K 100 Mbps 约 45 G…”不是你的主问题，先用“再加两份备份，总量乘三”对应的基础做法；两项都成立再考虑升级。</p></section>
-<section><h2 id="section-9">60 秒自测</h2><p>用现有器材按“4K 100 Mbps 约 45 G…”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p></section>
-<h2 id="section-10">验收</h2>
-<ul><li>码率、时长、备份份数三项都填了真实值。</li><li>算出的总量包含三份拷贝和 20% 余量。</li><li>结果写进现场检查单，不靠相机剩余时间。</li></ul>
+</section><script src="../../assets/calculators.js" defer></script>
 
+<h2 id="section-4">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入或条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标称容量 128GB</td>
+<td>卡身标签、包装或制造商规格</td>
+<td>把操作系统显示的 GiB 当十进制 GB 输入</td>
+</tr>
+<tr>
+<td>录制码率 200Mbps</td>
+<td>相机当前录制模式与项目测试文件</td>
+<td>用分辨率 4K 代替码率</td>
+</tr>
+<tr>
+<td>预留 10%</td>
+<td>项目存储计划；本页作为教学假设</td>
+<td>认为它已经包含全部格式化和文件开销</td>
+</tr>
+<tr>
+<td>目标连续录制时长</td>
+<td>镜头表、导演排练和最长 take 计划</td>
+<td>用全天拍摄时长除卡数，忽略换卡与备份</td>
+</tr>
+<tr>
+<td>卡型与持续写入能力</td>
+<td>相机兼容表、制造商规格和现场长录测试</td>
+<td>只看峰值速度或容量，忽略持续写入</td>
+</tr>
+<tr>
+<td>文件系统与格式化后可用量</td>
+<td>相机格式化后菜单、电脑磁盘信息</td>
+<td>把标称容量、GiB 与可用字节混为一谈</td>
+</tr>
+<tr>
+<td>备份目的地与拷贝时间</td>
+<td>每块盘的可用空间、读卡器速度与校验流程</td>
+<td>原卡加两个目录就称为三份独立备份</td>
+</tr>
+</tbody>
+</table>
+<p>适合恒定或近似恒定平均码率的录制时长估算，以及比较卡容量、码率和预留比例。可变码率、代理、音频多轨、特殊封装和超高帧率需要用实际文件或更完整的码率模型；本页不判断一张卡是否适合相机持续写入。</p>
+<h2 id="section-5">怎么做</h2>
+<ol>
+<li>从相机当前录制模式记录码率，不从“4K”标签猜；教学例填 200Mbps。</li>
+<li>从卡身记录标称容量，确认单位是十进制 GB；教学例填 128，不填 GiB。</li>
+<li>单独记录格式化后可用字节和文件系统，用于现场核对，不把它再塞进十进制容量字段。</li>
+<li>把 10% 写成项目预留假设，并列出它要覆盖换卡、文件尾部、音频或封装中的哪些项目。</li>
+<li>输入 128、200、10，读取约 76.8 分钟，并把未取整结果与取整显示分开记录。</li>
+<li>用最长 take 加换卡余量排卡；70 分钟计划对应约 15.47GB 的规划空间，并预留模型余量。</li>
+<li>为原卡、备份 A、备份 B 分别列可用容量和预计拷贝窗口；三份都完成才算备份闭环。</li>
+<li>用目标相机与卡型录一条达到计划时长的测试，核对文件、分段、温度和实际占用，再签记可执行窗口。</li>
+</ol>
+<p>先统一单位，再排时间，是因为 GB/GiB 混用会造成看似精确的错误；把备份容量单列，则是为了避免原卡还在拍摄时就被误认为数据已经安全。</p>
+<h2 id="section-6">完整例子</h2>
+<p>条件：以下全部是教学假设。一张标称 128GB 的十进制容量卡，平均视频码率 200Mbps，预留比例 10%，计划连续录制 70 分钟，另有两块独立备份媒体。没有真实写入或备份速度测试。</p>
+<h3>完整代入表</h3>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算或操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1GB = 8,000Mb；标称容量换算为 Mb</td>
+<td>128 × 8000 = 1,024,000Mb</td>
+</tr>
+<tr>
+<td>2</td>
+<td>每秒占用 = 200Mbps ÷ 8</td>
+<td>25MB/s</td>
+</tr>
+<tr>
+<td>3</td>
+<td>每分钟占用 = 25 × 60</td>
+<td>1500MB = 1.5GB/min</td>
+</tr>
+<tr>
+<td>4</td>
+<td>不预留的理论时长 = 1,024,000 ÷ 200 ÷ 60</td>
+<td>≈ 85.333 分钟</td>
+</tr>
+<tr>
+<td>5</td>
+<td>预留空间 = 128 × 10%</td>
+<td>12.8GB；规划容量 115.2GB</td>
+</tr>
+<tr>
+<td>6</td>
+<td>计算器结果 = 128 × 8000 ÷ 200 ÷ 60 × 0.90</td>
+<td>76.8 分钟</td>
+</tr>
+<tr>
+<td>7</td>
+<td>70 分钟规划占用 = 70 × 1.5</td>
+<td>105GB；相对 115.2GB 尚余 10.2GB</td>
+</tr>
+<tr>
+<td>8</td>
+<td>三份目的地的规划容量分别核算</td>
+<td>每份最多规划 115.2GB，共 345.6GB；不是挤在一张卡上</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定：本教学例可先排 70 分钟连续录制，模型余量约 6.8 分钟，但必须通过目标设备长录测试。若 200Mbps 是可变码率峰值而非平均值，或格式化与额外轨道占用超过假设，就应缩短单卡计划、换卡或重新实测，不能继续引用 76.8 分钟。</p>
+<h2 id="section-7">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最长 take 超过单卡估算</td>
+<td>拆 take、换卡或降低平均码率</td>
+<td>增加卡容量并重算</td>
+<td>新计划小于测试通过的可录窗口</td>
+</tr>
+<tr>
+<td>相机只显示约 119GiB</td>
+<td>核对标称 128GB 与二进制换算</td>
+<td>以十进制规格为准记录</td>
+<td>128GB ÷ 2³⁰ 的换算约 119.2GiB</td>
+</tr>
+<tr>
+<td>格式化后可用量更低</td>
+<td>单独记录格式化与文件系统占用</td>
+<td>增加项目预留并重新排卡</td>
+<td>菜单可用字节与记录一致</td>
+</tr>
+<tr>
+<td>可变码率镜头变化大</td>
+<td>用实际文件测平均码率与峰值</td>
+<td>按更高平均码率保守重算</td>
+<td>同类镜头样片大小可复算</td>
+</tr>
+<tr>
+<td>原卡空间够但备份盘不够</td>
+<td>先补足独立目的地或缩小批次</td>
+<td>分批完成两份备份后再格式化</td>
+<td>备份 A、B 均有完整文件与校验记录</td>
+</tr>
+<tr>
+<td>长录中途停止或分段</td>
+<td>检查持续写入、格式、温度和兼容性</td>
+<td>换经验证卡型或缩短单段</td>
+<td>目标格式长录测试完整通过</td>
+</tr>
+<tr>
+<td>相机剩余时间与计算器不同</td>
+<td>以当前格式实际文件核对</td>
+<td>重填平均码率并保守取整</td>
+<td>同一时段实际占用与模型偏差有记录</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>128GB 卡算出约 64 分钟</td>
+<td>先把容量换成约 119GiB，又按十进制公式计算</td>
+<td>计算器恢复填 128，另行记录 GiB 与可用量</td>
+</tr>
+<tr>
+<td>预留填 10 却得到约 76.8 分钟</td>
+<td>10 表示 10%，不是 10 分钟或 0.1%</td>
+<td>明确单位并复算 1 − 10/100 = 0.9</td>
+</tr>
+<tr>
+<td>理论 85 分钟却录不到</td>
+<td>格式化、额外轨道、分段或持续写入限制</td>
+<td>用实际文件与目标卡长录测试修正计划</td>
+</tr>
+<tr>
+<td>三份备份只占一张盘</td>
+<td>把多个目录误当成独立副本</td>
+<td>分散到独立媒体并逐份校验</td>
+</tr>
+<tr>
+<td>换镜头后剩余时间突然变化</td>
+<td>可变码率随画面复杂度改变</td>
+<td>用新镜头实际占用更新平均码率</td>
+</tr>
+<tr>
+<td>拷贝完成但文件打不开</td>
+<td>拷贝中断、校验缺失或源文件已损坏</td>
+<td>停止格式化原卡，重新复制并做完整性校验</td>
+</tr>
+<tr>
+<td>多卡合计够却总停机</td>
+<td>没安排换卡、拷贝和电池窗口</td>
+<td>在镜头表插入换卡与备份时间块</td>
+</tr>
+</tbody>
+</table>
+<h3>别踩</h3>
+<p>不要把“标称容量”当“格式化后可用容量”；不要为了对齐电脑显示重复换算单位；不要用相机剩余时间替代项目记录；不要在备份校验完成前格式化原卡；不要用容量计算证明卡速合格。</p>
+<h2 id="section-9">验收清单</h2>
+<ul>
+<li>[ ] 容量单位明确为十进制 GB，128 没有被替换成约 119GiB 后再输入。</li>
+<li>[ ] 200Mbps 来自当前录制模式或实际文件，不是从 4K 标签推断。</li>
+<li>[ ] 10% 是写明的规划预留，格式化与额外开销另有核对记录。</li>
+<li>[ ] 128×8000÷200÷60×0.9 复算为 76.8 分钟，取整规则一致。</li>
+<li>[ ] 70 分钟计划占用约 105GB，模型余量约 6.8 分钟。</li>
+<li>[ ] 原卡、备份 A、备份 B 的目的地、可用容量和拷贝窗口分别列出。</li>
+<li>[ ] 卡型、文件系统、长录分段与实际文件占用已由现场测试确认。</li>
+<li>[ ] 示例被标为教学假设，不是市场报价、平台规则或实测结果。</li>
+</ul>
+<h2 id="section-10">可复用产出</h2>
+<p><a href="../../assets/templates/storage-calculator-record.zh.md" download>下载存储时长与备份核对记录模板（Markdown）</a></p>
+<p>模板包含单位口径、格式化可用量、码率来源、预留假设、单卡窗口、三份目的地和实测偏差。每块卡或每个录制模式新增一行，变更后保留旧记录。</p>
+<h2 id="section-11">边界</h2>
+<ul>
+<li>公式采用十进制 GB：1GB = 8000Mb；128GB 按二进制单位换算约 119.2GiB，格式化后的可用容量还需单独记录。</li>
+<li>10% 是教学预留假设，不是文件系统、音频、封装、可变码率或设备损耗的统一实测值。</li>
+<li>128GB、200Mbps、70 分钟和三份拷贝均为演示；本页没有真实设备写入、市场数据或平台规则。</li>
+<li>最终以目标相机、卡型、录制格式下的长录文件、温度记录和备份校验结果验收。</li>
+</ul>
 <blockquote>
-<p>意图分工：本页负责「存储时长计算器：卡能录多久」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。</p>
+<p>意图分工：本页负责「存储时长计算器：先分清 GB，再排卡」的单位换算、代入与现场核对；owner 为 <code>tools.guide.buy-storage</code>。先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立项目存储总判断，再回到本页计算单卡窗口；本页不替代存储采购决策。</p>
 </blockquote>
-<!-- INTENT_SCOPE --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/storage-calculator.svg" alt="存储时长计算器：卡能录多久 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/storage-calculator-steps.svg" alt="存储时长计算器：卡能录多久的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“4K 100 Mbps 约 45 G…”和“再加两份备份，总量乘三”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
-
-
+<!-- INTENT_SCOPE --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
 <div><b>复核环境</b><p>Windows 11 + Chrome；按公开资料与现场手册复核；不声称逐帧实测。</p></div>
-<div><b>已知失败</b><p>公开案例信息不全；设备、平台与片长限制会变化；不同项目需重新验证。</p></div>
+<div><b>已知失败</b><p>已知失败：计算器按十进制 GB 估算，不模拟文件系统、额外音频、封装、可变码率、分段写入、卡速与过热；把 GiB 当 GB 再输入会重复扣容量，预留比例也不等于实测可用空间。</p></div>
 <div><b>限制</b><p>经验型内容，不替代具体项目测试；设备与平台版本会变。</p></div>
 </div></aside>
 <p class="intent-scope">意图分工：本页负责「存储时长计算器：卡能录多久」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-11">经验说明</h2>
-<p>经验说明：本页是「存储时长计算器：卡能录多久」的参数边界说明，参考 5 个制作项目的核算与现场回放；条件为页面所列机型/固件与拍摄距离；只用于估算，不适用于未列机型、极端温度、法律/平台合规或影院母版。</p></aside>
+<h2 id="section-12">经验说明</h2>
+<p>经验说明：本页提供透明公式、单位对照、可复算演示和记录方法，没有把任何真实存储卡、相机或备份系统的运行结果当作证据。128GB、200Mbps、10% 预留、70 分钟和三份目的地均为教学设定；76.8 分钟与 345.6GB 是按所列假设复算，不是实测容量或市场数据。适用于恒定或近似恒定平均码率的早期录制排卡，不用于持续写入认证、文件系统设计、平台上传规则或替代备份校验。最终以目标设备长录、实际文件与备份记录验收。</p></aside>
 <div class="related"><a href="/article/stripboard/">拍摄日程：把剧本拆成条 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/subtitle-cps/">字幕 CPS 计算器：读得完吗 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </main>
@@ -101,7 +339,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

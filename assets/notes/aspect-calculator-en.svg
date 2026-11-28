@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Pixel relationship between a 16 by 9 source and a maximal 9 by 16 crop, with geometry separated from safe composition">
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="54" fill="#3d6d8a" font-family="Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / ASPECT CROP / GEOMETRY FIRST</text>
+  <text x="54" y="110" fill="#171513" font-family="Arial,sans-serif" font-size="34" font-weight="700">Maximum crop gives pixels, not safe composition</text>
+  <text x="1226" y="110" text-anchor="end" fill="#6f675d" font-family="Consolas,monospace" font-size="12">TEACHING ASSUMPTION</text>
+
+  <rect x="54" y="170" width="342" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="82" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">01 / Effective source size</text>
+  <rect x="82" y="258" width="286" height="161" rx="8" fill="#dfe9ed" stroke="#3d6d8a" stroke-width="3"/>
+  <text x="225" y="326" text-anchor="middle" fill="#3d6d8a" font-family="Consolas,monospace" font-size="28" font-weight="700">3840 × 2160</text>
+  <text x="225" y="366" text-anchor="middle" fill="#171513" font-family="Arial,sans-serif" font-size="18">16:9 / square pixels</text>
+  <text x="82" y="466" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Source ratio ≈ 1.7778</text>
+  <text x="82" y="500" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Exclude proxies and extra crop</text>
+  <rect x="82" y="534" width="286" height="42" rx="8" fill="#e9f0f3"/>
+  <text x="225" y="561" text-anchor="middle" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Wider than 9:16 → crop width</text>
+
+  <rect x="418" y="170" width="442" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="446" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">02 / Maximum inscribed crop</text>
+  <rect x="446" y="250" width="386" height="217" rx="8" fill="#efe2d5"/>
+  <rect x="600" y="250" width="104" height="217" fill="#dfe9ed" stroke="#3d6d8a" stroke-width="3"/>
+  <text x="520" y="342" text-anchor="middle" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Left removed</text>
+  <text x="520" y="374" text-anchor="middle" fill="#171513" font-family="Consolas,monospace" font-size="20">≈ 1312.5px</text>
+  <text x="756" y="342" text-anchor="middle" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Right removed</text>
+  <text x="756" y="374" text-anchor="middle" fill="#171513" font-family="Consolas,monospace" font-size="20">≈ 1312.5px</text>
+  <text x="652" y="342" text-anchor="middle" fill="#3d6d8a" font-family="Consolas,monospace" font-size="18" font-weight="700">1215</text>
+  <text x="652" y="374" text-anchor="middle" fill="#3d6d8a" font-family="Consolas,monospace" font-size="18" font-weight="700">×2160</text>
+  <text x="446" y="504" fill="#6f675d" font-family="Arial,sans-serif" font-size="16">Retained width = 2160 × 9 ÷ 16</text>
+  <text x="446" y="548" fill="#171513" font-family="Consolas,monospace" font-size="28" font-weight="700">Pixels retained ≈ 31.64%</text>
+  <text x="446" y="580" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Geometry only: subject safety is separate</text>
+
+  <rect x="882" y="170" width="344" height="440" rx="14" fill="#fffdf8" stroke="#d8d0c4"/>
+  <text x="910" y="210" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="18" font-weight="700">03 / Check three more things</text>
+  <circle cx="928" cy="270" r="13" fill="#3d6d8a"/>
+  <text x="928" y="276" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">1</text>
+  <text x="954" y="276" fill="#171513" font-family="Arial,sans-serif" font-size="16">Are target pixels sufficient?</text>
+  <circle cx="928" cy="326" r="13" fill="#3d6d8a"/>
+  <text x="928" y="332" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">2</text>
+  <text x="954" y="332" fill="#171513" font-family="Arial,sans-serif" font-size="16">Does full action survive?</text>
+  <circle cx="928" cy="382" r="13" fill="#3d6d8a"/>
+  <text x="928" y="388" text-anchor="middle" fill="#ffffff" font-family="Consolas,monospace" font-size="15" font-weight="700">3</text>
+  <text x="954" y="388" fill="#171513" font-family="Arial,sans-serif" font-size="16">Do subtitles or UI cover it?</text>
+  <rect x="910" y="434" width="288" height="136" rx="10" fill="#e9f0f3"/>
+  <text x="930" y="468" fill="#3d6d8a" font-family="Arial,sans-serif" font-size="15" font-weight="700">Teaching delivery: 1080×1920</text>
+  <text x="930" y="502" fill="#171513" font-family="Arial,sans-serif" font-size="16">1215×2160 can scale down</text>
+  <text x="930" y="536" fill="#b95c3d" font-family="Arial,sans-serif" font-size="15" font-weight="700">Still verify in target preview</text>
+
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#d8d0c4"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Look at: source → 1215×2160 → three checks</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="13">Do next: place crop, then verify safety</text>
+</svg>

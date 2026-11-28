@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>拍摄条顺序与日排期</title>
+  <desc>拍摄条按场次、镜号、机位和版本建立可排序单元；先检查演员、场地、光线与依赖，再排列每日拍摄顺序并保留缺口记录。</desc>
+  <style>
+    .bg{fill:#f4f1eb}.panel{fill:#fffdf8;stroke:#171513;stroke-opacity:.18;stroke-width:2}.strip{fill:#e8eef2;stroke:#3d6d8a;stroke-width:2}.title{font:700 34px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.sub{font:400 18px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#59605c}.h{font:700 23px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.b{font:400 18px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#303430}.small{font:400 16px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#59605c}.line{stroke:#3d6d8a;stroke-width:3;fill:none}.warn{fill:#b05a4d}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="64">拍摄条：先有唯一身份，再排拍摄日</text>
+  <text class="sub" x="64" y="102">一张条对应一个可执行 setup；版本、依赖和状态必须跟到素材交接，不按“差不多”命名。</text>
+  <rect class="panel" x="64" y="158" width="330" height="330" rx="16"/>
+  <text class="h" x="94" y="204">单条身份</text>
+  <text class="b" x="94" y="252">场次 S02 / 镜号 M03</text>
+  <text class="b" x="94" y="294">机位与版本 B / v02</text>
+  <text class="b" x="94" y="336">演员、道具、特技和许可</text>
+  <text class="b" x="94" y="378">预估时长、备用与完成信号</text>
+  <text class="small" x="94" y="430">唯一字段缺失，条不进入日排期</text>
+  <path class="line" d="M394 323 L454 323"/>
+  <rect class="panel" x="454" y="158" width="330" height="330" rx="16"/>
+  <text class="h" x="484" y="204">依赖检查</text>
+  <text class="b" x="484" y="252">同场戏集中，减少转场</text>
+  <text class="b" x="484" y="294">演员档期与未成年人工时</text>
+  <text class="b" x="484" y="336">自然光窗口与场地限制</text>
+  <text class="b" x="484" y="378">设备、车辆和审批前置</text>
+  <circle class="warn" cx="502" cy="432" r="9"/>
+  <text class="small" x="522" y="438">任一硬冲突，先改顺序或拆条</text>
+  <path class="line" d="M784 323 L844 323"/>
+  <rect class="panel" x="844" y="158" width="330" height="330" rx="16"/>
+  <text class="h" x="874" y="204">日拍摄条</text>
+  <rect class="strip" x="874" y="240" width="270" height="48" rx="8"/><text class="b" x="894" y="272">D1 · S02/M03/B · 90 分钟</text>
+  <rect class="strip" x="874" y="300" width="270" height="48" rx="8"/><text class="b" x="894" y="332">D1 · S02/M04/A · 60 分钟</text>
+  <rect class="strip" x="874" y="360" width="270" height="48" rx="8"/><text class="b" x="894" y="392">D2 · S05/M01/B · 120 分钟</text>
+  <text class="small" x="874" y="444">换场、备份与撤场各占独立时间</text>
+  <rect class="panel" x="64" y="522" width="1110" height="120" rx="16"/>
+  <text class="h" x="94" y="568">收工回写</text>
+  <text class="b" x="94" y="610">计划条次 · 实际条次 · 状态（完成 / 重拍 / 删） · 素材卡 · 缺口 · 次日影响 · 通知人</text>
+</svg>

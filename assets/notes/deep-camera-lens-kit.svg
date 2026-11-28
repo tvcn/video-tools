@@ -2,11 +2,13 @@
 <rect width="1280" height="720" fill="#f2eee6"/>
 <rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
 <text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">机身与镜头：一机三镜的现实组合</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  mirrorless-video</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  prime-lens</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  zoom-lens</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<text x="96" y="140" font-family="Georgia, serif" font-size="40" fill="#1e2a24">机身与镜头：一机三镜的现实组合</text>
+<text x="860" y="140" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">条件 → 门槛 → 验收</text>
+<rect x="96" y="260" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">01  微单拍视频：过热、果冻、裁切</text><path d="M636 303 L676 303" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="288" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">连续 30 分钟 4K 25p 有温度记录或警告记录</text>
+<rect x="96" y="380" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">02  定焦镜头：先走动，再变焦</text><path d="M636 423 L676 423" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="408" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">横摇栏杆时果冻程度可见并被描述</text>
+<rect x="96" y="500" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">03  变焦镜头：方便与画质</text><path d="M636 543 L676 543" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="528" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">4K 60p 的视角裁切有前后对比</text>
+<text x="96" y="620" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">每轮只改一个变量</text>
+<text x="96" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">失败版本一起存档</text>
+<text x="700" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">下一个人按记录复做</text>
+<text x="96" y="672" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · 复合演练 · 2026</text>
 </svg>

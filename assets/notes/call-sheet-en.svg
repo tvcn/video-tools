@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Call sheet: arrival, time blocks and version control</title>
+  <desc id="desc">Arrival details sit on the left, owned time blocks in the middle, and the live version with change receipts on the right. Together they keep the crew on one executable plan.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#3d6d8a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#b56e36"/>
+  <text x="54" y="52" fill="#b56e36" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / CALL SHEET / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">One page, three working blocks</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="17">Arrive, execute and stay aligned; call is not roll, and a verbal note is not a controlled change.</text>
+
+  <rect x="54" y="180" width="360" height="424" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <rect x="54" y="180" width="360" height="62" rx="16" fill="#3d6d8a"/>
+  <text x="80" y="218" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">01 / Arrival</text>
+  <text x="80" y="274" fill="#3d6d8a" font-family="Consolas,monospace" font-size="15">CALL 06:30 · ROLL 08:00</text>
+  <line x1="80" y1="290" x2="388" y2="290" stroke="#171513" stroke-opacity=".14"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="80" y="326" fill="#171513" font-size="18" font-weight="700">A navigable address</text>
+    <text x="80" y="351" fill="#6f675d" font-size="15">Street number · entrance · floor · freight</text>
+    <text x="80" y="392" fill="#171513" font-size="18" font-weight="700">Parking and loading</text>
+    <text x="80" y="417" fill="#6f675d" font-size="15">Vehicles · deliveries · meeting point</text>
+    <text x="80" y="458" fill="#171513" font-size="18" font-weight="700">A reachable on-site contact</text>
+    <text x="80" y="483" fill="#6f675d" font-size="15">Name · role · mobile · backup contact</text>
+    <text x="80" y="524" fill="#171513" font-size="18" font-weight="700">Weather and fallback</text>
+    <text x="80" y="549" fill="#6f675d" font-size="15">Trigger · decision maker · notification path</text>
+  </g>
+  <rect x="80" y="566" width="308" height="24" rx="12" fill="#e2eff2"/>
+  <text x="234" y="583" text-anchor="middle" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="13">A first-timer arrives without calling</text>
+
+  <line x1="414" y1="392" x2="448" y2="392" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="460" y="180" width="360" height="424" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <rect x="460" y="180" width="360" height="62" rx="16" fill="#171513"/>
+  <text x="486" y="218" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">02 / Time blocks</text>
+  <text x="486" y="274" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">One event per row, not half a day per department</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="486" y="294" width="308" height="58" rx="8" fill="#e2eff2"/>
+    <text x="502" y="318" fill="#3d6d8a" font-family="Consolas,monospace" font-size="16" font-weight="700">07:40</text>
+    <text x="580" y="318" fill="#171513" font-size="16" font-weight="700">Access and safety brief</text>
+    <text x="502" y="340" fill="#6f675d" font-size="13">Owner: locations · Needs: venue open</text>
+
+    <rect x="486" y="364" width="308" height="58" rx="8" fill="#f6e8d8"/>
+    <text x="502" y="388" fill="#9a572a" font-family="Consolas,monospace" font-size="16" font-weight="700">08:00</text>
+    <text x="580" y="388" fill="#171513" font-size="16" font-weight="700">First interview take</text>
+    <text x="502" y="410" fill="#6f675d" font-size="13">Owner: camera · Needs: sound test passed</text>
+
+    <rect x="486" y="434" width="308" height="58" rx="8" fill="#e9e7e1"/>
+    <text x="502" y="458" fill="#665f55" font-family="Consolas,monospace" font-size="16" font-weight="700">09:30</text>
+    <text x="580" y="458" fill="#171513" font-size="16" font-weight="700">Backup and move</text>
+    <text x="502" y="480" fill="#6f675d" font-size="13">Owner: producer · Needs: files verified</text>
+
+    <rect x="486" y="504" width="308" height="58" rx="8" fill="#e9e7e1"/>
+    <text x="502" y="528" fill="#665f55" font-family="Consolas,monospace" font-size="16" font-weight="700">12:30</text>
+    <text x="580" y="528" fill="#171513" font-size="16" font-weight="700">Lunch</text>
+    <text x="502" y="550" fill="#6f675d" font-size="13">Owner: producer · Needs: food delivered</text>
+  </g>
+  <text x="486" y="589" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="13">Owner · requirements · finish signal</text>
+
+  <line x1="820" y1="392" x2="854" y2="392" stroke="#3d6d8a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="866" y="180" width="360" height="424" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <rect x="866" y="180" width="360" height="62" rx="16" fill="#b56e36"/>
+  <text x="892" y="218" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">03 / Version control</text>
+  <rect x="892" y="270" width="308" height="94" rx="10" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="912" y="302" fill="#9a572a" font-family="Consolas,monospace" font-size="22" font-weight="700">V2 REPLACES V1</text>
+  <text x="912" y="332" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="16">Live version · date · release time</text>
+  <text x="912" y="352" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">Fixed link or attachment; no guessing “latest”</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="892" y="400" fill="#171513" font-size="18" font-weight="700">Record four facts per change</text>
+    <text x="912" y="432" fill="#3d6d8a" font-size="16">01 What changed</text>
+    <text x="912" y="460" fill="#3d6d8a" font-size="16">02 Why it changed</text>
+    <text x="912" y="488" fill="#3d6d8a" font-size="16">03 Who is affected</text>
+    <text x="912" y="516" fill="#3d6d8a" font-size="16">04 When it takes effect</text>
+    <line x1="892" y1="536" x2="1200" y2="536" stroke="#171513" stroke-opacity=".14"/>
+    <text x="892" y="567" fill="#171513" font-size="16" font-weight="700">Sent ≠ read</text>
+    <text x="1018" y="567" fill="#b56e36" font-size="16" font-weight="700">Collect critical-role receipts</text>
+  </g>
+
+  <rect x="54" y="630" width="1172" height="42" rx="10" fill="#14242e"/>
+  <text x="234" y="657" text-anchor="middle" fill="#b9fff7" font-family="Arial,Helvetica,sans-serif" font-size="17">Arrive: entrance and contact</text>
+  <text x="640" y="657" text-anchor="middle" fill="#b9fff7" font-family="Arial,Helvetica,sans-serif" font-size="17">Execute: time blocks and needs</text>
+  <text x="1046" y="657" text-anchor="middle" fill="#ffd2a8" font-family="Arial,Helvetica,sans-serif" font-size="17">Align: live version and receipts</text>
+  <line x1="54" y1="692" x2="1226" y2="692" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="713" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Original teaching diagram · all times and people are fictional</text>
+</svg>

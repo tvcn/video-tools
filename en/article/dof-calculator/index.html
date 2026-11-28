@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>Depth of Field Calculator: Distance and Aperture · TVCN</title>
-<meta name="description" content="Depth of field starts with subject distance, then aperture and focal length; move and everything changes.">
+<meta name="description" content="Estimate near and far limits from 35mm, f/2.8, 3m and CoC 0.03mm, then decide whether to change blocking, focus or aperture after a real camera test.">
 
 <meta name="author" content="TVCN Tools Desk">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Depth of Field Calculator: Distance and Aperture · TVCN">
-<meta property="og:description" content="Depth of field starts with subject distance, then aperture and focal length; move and everything changes.">
+<meta property="og:description" content="Estimate near and far limits from 35mm, f/2.8, 3m and CoC 0.03mm, then decide whether to change blocking, focus or aperture after a real camera test.">
 <meta property="og:url" content="https://tools.tvcn.org/en/article/dof-calculator/">
 <meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta property="og:image:alt" content="Depth of Field Calculator: Distance and Aperture">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Depth of Field Calculator: Distance and Aperture · TVCN">
-<meta name="twitter:description" content="Depth of field starts with subject distance, then aperture and focal length; move and everything changes.">
+<meta name="twitter:description" content="Estimate near and far limits from 35mm, f/2.8, 3m and CoC 0.03mm, then decide whether to change blocking, focus or aperture after a real camera test.">
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.png">
 <meta name="twitter:image:alt" content="Depth of Field Calculator: Distance and Aperture">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Depth of Field Calculator: Distance and Aperture","description":"Depth of field starts with subject distance, then aperture and focal length; move and everything changes.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/dof-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Depth of Field Calculator: Distance and Aperture","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/dof-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Depth of Field Calculator: Distance and Aperture","item":"https://tools.tvcn.org/en/article/dof-calculator/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Depth of Field Calculator: Distance and Aperture","description":"Estimate near and far limits from 35mm, f/2.8, 3m and CoC 0.03mm, then decide whether to change blocking, focus or aperture after a real camera test.","image":["https://tools.tvcn.org/assets/og-cover.png"],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/dof-calculator/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Depth of Field Calculator: Distance and Aperture","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/dof-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Depth of Field Calculator: Distance and Aperture","item":"https://tools.tvcn.org/en/article/dof-calculator/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,44 +51,282 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Depth of Field Calculator: Distance and Aperture</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Calculator</p><h1>Depth of Field Calculator: Distance and Aperture</h1><p class="article-deck">Depth of field starts with subject distance, then aperture and focal length; move and everything changes.</p><div class="article-meta"><span>4 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Formula</a></li><li><a href="#section-2">On set</a></li><li><a href="#section-3">Limits</a></li><li><a href="#section-4">Enter the numbers</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-7">Depth of field calculator</a></li><li><a href="#section-8">Alternative</a></li><li><a href="#section-9">60-second test</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Calculator</p><h1>Depth of Field Calculator: Distance and Aperture</h1><p class="article-deck">Estimate near and far limits from 35mm, f/2.8, 3m and CoC 0.03mm, then decide whether to change blocking, focus or aperture after a real camera test.</p><div class="article-meta"><span>10 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Depth of field calculator</a></li><li><a href="#section-4">When to use it</a></li><li><a href="#section-5">How to do it</a></li><li><a href="#section-6">Worked example</a></li><li><a href="#section-7">Decision table</a></li><li><a href="#section-8">Failures and fixes</a></li><li><a href="#section-9">Acceptance checklist</a></li><li><a href="#section-10">Reusable output</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>Hyperfocal H = f × f ÷ (N × c) + f , where f is focal length in mm, N is f-number and c is the circle of confusion (0.03mm for full frame). At focus distance s, near = H × s ÷ (H + s), far = H × s ÷ (H - s) when s is below H.</p>
+<article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="dof-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/dof-calculator-en.svg" width="1280" height="720" alt="Teaching assumptions of 35mm, f/2.8, focus at 3m and CoC 0.03mm produce a near limit of 2.49m and far limit of 3.76m; compare blocking with the interval and verify on camera">
+  <figcaption>Compare the inputs on the left with the focus plane and limits: 3m is the measured distance and 2.49–3.76m is the model interval. Use it to constrain blocking, then verify the recorded image rather than treating the formula as a sharpness guarantee. Original TVCN explanatory diagram, not a photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-1">Formula</h2><p>Hyperfocal <strong>H = f × f ÷ (N × c) + f</strong>, where f is focal length in mm, N is f-number and c is the circle of confusion (0.03mm for full frame). At focus distance s, near = H × s ÷ (H + s), far = H × s ÷ (H - s) when s is below H.</p><p>Example: full-frame 50mm at f/2, focused at 3m: H = 50×50 ÷ (2×0.03) + 50 ≈ 41,717mm (41.7m); near ≈ 2.8m, far ≈ 3.2m, about 0.4m of depth.</p><h2 id="section-2">On set</h2><ul><li>To keep subject and background sharp, stop down or move back; do not only switch to wide.</li><li>To separate the subject, get closer, open up and move the background away.</li><li>The result is theoretical; lens aberrations and viewing size still matter.</li></ul><h2 id="section-3">Limits</h2><p>Do not replace a monitor with a phone calculator; c changes with format, and crop modes change the result.</p></section>
-<section><h2 id="section-4">Enter the numbers</h2><p>Enter focal length, aperture, and subject distance. Read the depth of field before deciding whether the actor moves.</p></section>
-<section><h2 id="section-5">Do this</h2><p>A depth-of-field calculator starts with subject distance, then aperture and focal length; move the subject and everything changes.</p><ol><li>Enter focal length, aperture, and subject distance.</li><li>Read the depth range.</li><li>Then decide whether the actor can walk.</li></ol></section>
-<section><h2 id="section-6">Avoid</h2><p>Do not adjust aperture alone for depth; one meter of subject movement changes it.</p></section>
+<h2 id="section-2">Start with the answer</h2>
+<p>The task is to turn “can the performer move through this shot?” into a distance interval you can check. With the calculator defaults as teaching assumptions—35mm, f/2.8, focus at 3m and CoC 0.03mm—the near limit is about 2.49m, the far limit about 3.76m and depth of field about 1.27m, shown by the page as roughly 1.3m.</p>
+<p>Do not spend the entire 1.27m as blocking room. First confirm whether 3m was measured from the lens front, sensor plane or another reference. Reserve practical margin at both ends; if the performer leaves the interval, change blocking or focus before automatically stopping down.</p>
 <section class="calc-widget" data-calculator="dof-calculator">
-<h2 id="section-7">Depth of field calculator</h2>
+<h2 id="section-3">Depth of field calculator</h2>
 <p class="calc-lede">Estimated with a full-frame circle of confusion of 0.03mm; change it for other sensors.</p>
 <div class="calc-grid"><label class="calc-field"><span>Focal length (mm)</span><input type="number" inputmode="decimal" data-calc="focal" data-default="35" value="35" step="1" min="1"></label><label class="calc-field"><span>Aperture (f/)</span><input type="number" inputmode="decimal" data-calc="fnumber" data-default="2.8" value="2.8" step="0.1" min="0.1"></label><label class="calc-field"><span>Focus distance (m)</span><input type="number" inputmode="decimal" data-calc="distance" data-default="3" value="3" step="0.1" min="0.1"></label><label class="calc-field"><span>Circle of confusion (mm)</span><input type="number" inputmode="decimal" data-calc="coc" data-default="0.03" value="0.03" step="0.001" min="0.001"></label></div>
 <div class="calc-output" aria-live="polite"><strong data-out="result">DOF —</strong><span data-out="detail">Hyperfocal distance and near/far limits move with focal, aperture and distance.</span></div>
 <div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
 <p class="calc-formula">Formula: H = f² ÷ (N × c) + f; near = H×s ÷ (H+s−f); far = H×s ÷ (H−s+f).</p>
 <noscript><p class="calc-noscript">With JavaScript off, use the formula; 35mm, f/2.8, 3m, c=0.03mm gives about 1.3m DOF.</p></noscript>
-</section>
-<script src="/assets/calculators.js" defer></script>
-<section><p><strong>Boundary</strong></p><p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p></section>
-<section><h2 id="section-8">Alternative</h2><p>If “Enter focal length, aperture, and subject distance.” is not the main problem, start with the basic move behind “Read the depth range.”. Upgrade only after both hold.</p></section>
-<section><h2 id="section-9">60-second test</h2><p>Run a 60-second test with the gear you own, focused on “Enter focal length, aperture, and subject distance.”, and record one number. If the number does not change, do not add budget.</p></section>
-<h2 id="section-10">Check</h2>
-<ul><li>Focal length, aperture, and distance are measured values.</li><li>Near and far depth limits are numeric and show blocking room.</li><li>Blocking stays inside depth without desperate focus pulls.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/dof-calculator.svg" alt="Editorial cover for Depth of Field Calculator: Distance and Aperture" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/dof-calculator-steps.svg" alt="Structure diagram for Depth of Field Calculator: Distance and Aperture." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Enter focal length, aperture, and subject distance.” and “Read the depth range.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
+</section><script src="../../../assets/calculators.js" defer></script>
 
-
+<h2 id="section-4">When to use it</h2>
+<table>
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm it</th>
+<th>Common mistake or limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actual focal length of 35mm</td>
+<td>Lens scale, camera metadata or menu; note zoom position</td>
+<td>Substituting equivalent focal length for actual focal length</td>
+</tr>
+<tr>
+<td>Actual aperture of f/2.8</td>
+<td>Camera menu, lens ring and exposure record</td>
+<td>Entering a T-stop, shutter speed or ISO as aperture</td>
+</tr>
+<tr>
+<td>Focus distance of 3m</td>
+<td>Tape, laser distance meter or a calibrated blocking plan</td>
+<td>Measuring from the lens front but calculating from the sensor plane</td>
+</tr>
+<tr>
+<td>Format and CoC of 0.03mm</td>
+<td>Project sharpness criterion; full-frame teaching default here</td>
+<td>Treating 0.03mm as universal for every format and output</td>
+</tr>
+<tr>
+<td>Forward and backward blocking range</td>
+<td>Floor marks from rehearsal and the camera plan</td>
+<td>Modelling one static subject while ignoring travel</td>
+</tr>
+<tr>
+<td>Viewing and delivery size</td>
+<td>Master resolution, monitor and review environment</td>
+<td>Promising cinema or large-screen sharpness from a phone-size check</td>
+</tr>
+<tr>
+<td>Lens and recording state</td>
+<td>Lens model, extender/crop mode, stabilizer and recording format</td>
+<td>Reusing results after zoom, extender or camera changes</td>
+</tr>
+</tbody>
+</table>
+<p>Use it before a shoot to estimate depth for static or slowly moving subjects and to compare changes in aperture, distance and focal length. It does not replace autofocus, follow focus or manufacturer-specific optical data. Macro work, very high magnification, anamorphic lenses and strict optical design need a different model.</p>
+<h2 id="section-5">How to do it</h2>
+<ol>
+<li>Draw the camera position, performer focus mark and forward/backward travel marks; define the reference point for every distance.</li>
+<li>Confirm actual focal length and aperture in the camera menu. Enter 35 and 2.8 for this example, not an equivalent focal length.</li>
+<li>Measure 3m from the lens front to the performer's eye plane, or document the original reference if it comes from a calibrated plan.</li>
+<li>Choose CoC from the recording format and intended viewing size. Keep 0.03mm to reproduce this page and label it as an assumption.</li>
+<li>Open the calculator, match all four fields to the record and read the near limit, far limit, hyperfocal distance and depth.</li>
+<li>Compare each blocking endpoint with the near and far limits. Move floor marks or redesign the action when an endpoint falls outside.</li>
+<li>If the action must remain, compare stopping down, moving back or changing focal length. Change one variable at a time and recalculate.</li>
+<li>Shoot the complete move with the real lens, magnify critical details on the target monitor and sign off the interval that actually passes.</li>
+</ol>
+<p>This order fixes real space before making camera parameters serve the action. Stopping down first can create underexposure or diffraction while still leaving an unusable shot.</p>
+<h2 id="section-6">Worked example</h2>
+<p>Conditions: all values below are teaching assumptions. Full-frame capture, actual focal length 35mm, aperture f/2.8, focus distance 3m and CoC 0.03mm. No real camera or lens was tested. The performer is planned to move slowly between 2.8m and 3.4m.</p>
+<h3>Substitution and checks</h3>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Calculation or action</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Use one unit: s = 3m × 1000</td>
+<td>s = 3000mm</td>
+</tr>
+<tr>
+<td>2</td>
+<td>H = f² ÷ (N × c) + f = 35² ÷ (2.8 × 0.03) + 35</td>
+<td>H ≈ 14,618.33mm = 14.62m</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Near = H × s ÷ (H + s − f)</td>
+<td>≈ 2494.12mm = 2.49m</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Since s &lt; H, far = H × s ÷ (H − s + f)</td>
+<td>≈ 3763.30mm = 3.76m</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Depth = far − near</td>
+<td>1.269m, displayed as about 1.27m (roughly 1.3m)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Compare the 2.8m forward mark with the near limit</td>
+<td>2.80 &gt; 2.49, so the forward mark is inside</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Compare the 3.4m rear mark with the far limit</td>
+<td>3.40 &lt; 3.76, so the rear mark is inside</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Leave test margin: 0.31m forward and 0.36m rear</td>
+<td>Viable in the model; lock only after a camera test</td>
+</tr>
+</tbody>
+</table>
+<p>Final decision: provisionally keep the 2.8–3.4m move without stopping down. If a critical prop loses focus in the test, or the 3m reference does not match the model, return to steps 1–3. Model margin is not a guarantee against blur.</p>
+<h2 id="section-7">Decision table</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>First action</th>
+<th>Alternative</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forward mark is closer than the near limit</td>
+<td>Move the mark forward or redesign the action</td>
+<td>Stop down and recalculate</td>
+<td>Forward mark exceeds the near limit and eyes test sharp</td>
+</tr>
+<tr>
+<td>Rear mark exceeds the far limit</td>
+<td>Move it back or shorten rear travel</td>
+<td>Move the camera back and remeasure</td>
+<td>Rear mark is below the far limit through the action</td>
+</tr>
+<tr>
+<td>Stopping down causes underexposure</td>
+<td>Add light or adjust shutter and ISO</td>
+<td>Restore aperture and change blocking</td>
+<td>Exposure is correct and the key subject tests sharp</td>
+</tr>
+<tr>
+<td>The 3m reference cannot be established</td>
+<td>Remeasure from the lens front</td>
+<td>Use the camera readout and document its limit</td>
+<td>Record names the reference point and tool</td>
+</tr>
+<tr>
+<td>Lens changes or an extender is enabled</td>
+<td>Re-enter actual focal length and format data</td>
+<td>Shoot a separate fixed-blocking version</td>
+<td>New and old results are shown side by side</td>
+</tr>
+<tr>
+<td>Subject turns or travels quickly</td>
+<td>Prioritize follow focus</td>
+<td>Increase depth and reduce action speed</td>
+<td>Full-speed playback has no critical focus loss</td>
+</tr>
+<tr>
+<td>Large-screen delivery demands edge sharpness</td>
+<td>Reduce planned model margin and magnify the test</td>
+<td>Stop down, shorten action or split coverage</td>
+<td>Critical details pass at the target viewing size</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">Failures and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Actual cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Page shows about 1.3m but hand calculation is nearer 1.7m</td>
+<td>An old H+s or H−s formula omitted the −f correction</td>
+<td>Recalculate with the page's H+s−f and H−s+f terms</td>
+</tr>
+<tr>
+<td>Depth suddenly becomes “infinity”</td>
+<td>Focus distance reaches or exceeds the hyperfocal branch used here</td>
+<td>Compare s with H and confirm whether that branch fits the shot</td>
+</tr>
+<tr>
+<td>Subject softens while approaching</td>
+<td>Blocking crossed the near limit or focus stayed at 3m</td>
+<td>Redraw the near limit; shift focus or restrict travel</td>
+</tr>
+<tr>
+<td>Stopping down does not fix soft edges</td>
+<td>Aberration, diffraction, format or viewing size became limiting</td>
+<td>Compare tests at the original aperture and inspect lens/output conditions</td>
+</tr>
+<tr>
+<td>Phone and camera results differ greatly</td>
+<td>Equivalent focal length, crop mode or CoC was mixed</td>
+<td>Record actual focal length, crop factor and selected CoC</td>
+</tr>
+<tr>
+<td>One take is sharp and the next is soft</td>
+<td>Focus, blocking speed or aperture changed between takes</td>
+<td>Lock parameters, mark endpoints and review each take</td>
+</tr>
+<tr>
+<td>Precise output cannot be reproduced</td>
+<td>Distance reference, tape error or units differ</td>
+<td>Remeasure and retain the tool, reference and rounding method</td>
+</tr>
+</tbody>
+</table>
+<h3>Avoid</h3>
+<p>Do not enter a lens-front distance as though it were a sensor-plane distance. Do not assume “full frame” proves that 0.03mm suits this output. Do not reuse a reading after changing focal length, aperture, distance or lens. Do not use a calculator instead of follow-focus rehearsal.</p>
+<h2 id="section-9">Acceptance checklist</h2>
+<ul>
+<li>[ ] Actual focal length, aperture, format and crop state are recorded.</li>
+<li>[ ] The focus distance has a defined reference; 3m is not an ambiguous measurement.</li>
+<li>[ ] CoC 0.03mm is labelled as the teaching assumption used here and reconsidered for a new output size.</li>
+<li>[ ] All four defaults match the calculator and H, near, far and depth can be recalculated.</li>
+<li>[ ] Near is about 2.49m, far about 3.76m and depth about 1.27m; rounding differences are explained.</li>
+<li>[ ] Every blocking endpoint is inside the interval with practical test margin.</li>
+<li>[ ] Results were recalculated after any focal-length, aperture, distance or lens change.</li>
+<li>[ ] A complete move with the real lens passes on the target monitor; the example is not presented as a measurement.</li>
+</ul>
+<h2 id="section-10">Reusable output</h2>
+<p><a href="../../../assets/templates/dof-calculator-record.en.md" download>Download the depth-of-field and blocking record template (Markdown)</a></p>
+<p>The template covers parameter sources, distance reference, near/far limits, blocking margin, parameter changes and camera-test sign-off. Copy it for each setup and add a row for each new take or lens instead of overwriting earlier readings.</p>
+<h2 id="section-11">Limits</h2>
+<ul>
+<li>The page uses a simplified hyperfocal model with the f correction; it does not simulate aberrations, diffraction, lens-group design, bokeh shape or strict optical engineering.</li>
+<li>CoC 0.03mm is a teaching value for reproducing this page, not an industry rule for every sensor, lens, resolution and viewing distance.</li>
+<li>35mm, f/2.8, 3m and the 2.8–3.4m move are teaching assumptions. This page contains no equipment tests, market data or platform specifications.</li>
+<li>Final acceptance is recorded-image sharpness with the real lens, recording format and target viewing size; formula values only support blocking and option comparison.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-25</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-28</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
-<div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
+<div><b>Known failure</b><p>Known limits: the simplified geometric model omits lens aberrations, diffraction, recording format, viewing size and subject motion. A wrong circle of confusion, mixed units or measuring from the lens front while modelling the sensor plane will distort the result.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-11">Experience note</h2>
-<p>Experience note:This page documents the parameter limits of “Depth of Field Calculator: Distance and Aperture”, drawing on 6 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.</p></aside>
+<h2 id="section-12">Experience note</h2>
+<p>Experience note: This page provides transparent formulas, unit conversion, a worked substitution and a fillable record method. It does not use a real production or equipment measurement as evidence. CoC 0.03mm, 35mm, f/2.8, 3m and the blocking range are teaching assumptions; the limits were recalculated from the stated formula and are not lens-performance tests. Use it for pre-shoot depth estimates and option comparison, not macro optical design, lens rankings, platform compliance or a substitute for on-set follow focus. Final acceptance uses the recorded image and the project's sharpness requirement.</p></aside>
 <div class="related"><a href="/article/dual-system-sync/">Dual-System Sync: Clap and Timecode <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/export-fail-fix/">Export Failure Fix: Codec, Disk, Permission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </main>
@@ -96,7 +334,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>勘景测量与放行条件</title>
+  <desc>勘景从许可和人员路线开始，检查电力、噪声、净空、视线、天气与替代场地，最终由负责人依据放行条件决定是否使用。</desc>
+  <style>
+    .bg{fill:#f4f1eb}.room{fill:#fffdf8;stroke:#171513;stroke-width:3}.panel{fill:#e8eef2;stroke:#171513;stroke-opacity:.15;stroke-width:2}.title{font:700 34px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.sub{font:400 18px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#59605c}.h{font:700 22px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#171513}.b{font:400 17px 'Noto Sans SC','Microsoft YaHei',sans-serif;fill:#303430}.gate{fill:#b05a4d}.route{stroke:#3d6d8a;stroke-width:5;fill:none;stroke-linecap:round}.line{stroke:#3d6d8a;stroke-width:3;fill:none}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">一张图同时核对人员、设备、电与声音</text>
+  <text class="sub" x="64" y="100">门宽不是净通道；照片也不是许可。所有放行项都要有测量值、责任人和确认日期。</text>
+  <rect class="room" x="64" y="150" width="520" height="370" rx="18"/>
+  <rect class="panel" x="280" y="500" width="90" height="20" rx="4"/>
+  <text class="h" x="100" y="190">场地平面</text>
+  <circle class="gate" cx="130" cy="250" r="12"/><text class="b" x="154" y="256">入口与门扇扫掠区</text>
+  <rect class="panel" x="420" y="200" width="130" height="70" rx="8"/><text class="b" x="442" y="240">器材区</text>
+  <circle class="gate" cx="350" cy="370" r="12"/><text class="b" x="374" y="376">电源与负载申报</text>
+  <rect class="panel" x="90" y="350" width="110" height="70" rx="8"/><text class="b" x="112" y="390">表演区</text>
+  <path class="route" d="M325 510 L325 430 L200 430 L200 300 L430 300 L430 270"/>
+  <text class="b" x="105" y="480">演员路线</text>
+  <text class="b" x="280" y="320">设备路线</text>
+  <g>
+    <rect class="panel" x="614" y="150" width="285" height="112" rx="12"/>
+    <text class="h" x="644" y="192">许可与身份</text>
+    <text class="b" x="644" y="228">场地范围、期限、第三方隐私</text>
+  </g>
+  <g>
+    <rect class="panel" x="919" y="150" width="285" height="112" rx="12"/>
+    <text class="h" x="949" y="192">电力与支撑</text>
+    <text class="b" x="949" y="228">插座、回路、吊点、线缆防护</text>
+  </g>
+  <g>
+    <rect class="panel" x="614" y="282" width="285" height="112" rx="12"/>
+    <text class="h" x="644" y="324">噪声与光线</text>
+    <text class="b" x="644" y="360">现场分贝、空调、窗向与时间</text>
+  </g>
+  <g>
+    <rect class="panel" x="919" y="282" width="285" height="112" rx="12"/>
+    <text class="h" x="949" y="324">净空与紧急</text>
+    <text class="b" x="949" y="360">通道、出口、集合点、医疗资源</text>
+  </g>
+  <path class="line" d="M899 206 L919 206 M614 338 L899 338 M756 262 L756 282 M1061 262 L1061 282"/>
+  <rect class="panel" x="64" y="548" width="1140" height="112" rx="16"/>
+  <text class="h" x="94" y="592">放行条件</text>
+  <text class="b" x="94" y="630">许可有效 · 路线互不侵占 · 电源与吊点确认 · 噪声可接受 · 净通道可走 · 天气有已核替代 · 责任人签字</text>
+  <path class="line" d="M584 410 L614 390 M889 338 L584 338"/>
+</svg>

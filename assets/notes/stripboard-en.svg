@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Strip board and shooting-day sequence</title>
+  <desc>Each strip has a unique scene, shot, setup and version. Dependencies are checked before daily placement, and end-of-day status is returned to the board and handoff.</desc>
+  <style>
+    .bg{fill:#f4f1eb}.panel{fill:#fffdf8;stroke:#171513;stroke-opacity:.18;stroke-width:2}.strip{fill:#e8eef2;stroke:#3d6d8a;stroke-width:2}.title{font:700 32px ui-sans-serif,system-ui,sans-serif;fill:#171513}.sub{font:400 18px ui-sans-serif,system-ui,sans-serif;fill:#59605c}.h{font:700 23px ui-sans-serif,system-ui,sans-serif;fill:#171513}.b{font:400 18px ui-sans-serif,system-ui,sans-serif;fill:#303430}.small{font:400 16px ui-sans-serif,system-ui,sans-serif;fill:#59605c}.line{stroke:#3d6d8a;stroke-width:3;fill:none}.warn{fill:#b05a4d}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="64">Give every strip one identity before sequencing days</text>
+  <text class="sub" x="64" y="102">One strip is one executable setup. Version, dependencies and status must follow the media handoff.</text>
+  <rect class="panel" x="64" y="158" width="330" height="330" rx="16"/>
+  <text class="h" x="94" y="204">Strip identity</text>
+  <text class="b" x="94" y="252">Scene S02 / shot M03</text>
+  <text class="b" x="94" y="294">Setup and version B / v02</text>
+  <text class="b" x="94" y="336">Cast, props, stunt and permit</text>
+  <text class="b" x="94" y="378">Duration, backup and done signal</text>
+  <text class="small" x="94" y="430">Missing identifiers keep the strip off the board</text>
+  <path class="line" d="M394 323 L454 323"/>
+  <rect class="panel" x="454" y="158" width="330" height="330" rx="16"/>
+  <text class="h" x="484" y="204">Dependencies</text>
+  <text class="b" x="484" y="252">Group scenes to reduce moves</text>
+  <text class="b" x="484" y="294">Cast availability and minor limits</text>
+  <text class="b" x="484" y="336">Natural-light and venue windows</text>
+  <text class="b" x="484" y="378">Gear, vehicles and approvals first</text>
+  <circle class="warn" cx="502" cy="432" r="9"/>
+  <text class="small" x="522" y="438">A hard conflict changes order or splits the strip</text>
+  <path class="line" d="M784 323 L844 323"/>
+  <rect class="panel" x="844" y="158" width="330" height="330" rx="16"/>
+  <text class="h" x="874" y="204">Day board</text>
+  <rect class="strip" x="874" y="240" width="270" height="48" rx="8"/><text class="b" x="894" y="272">D1 · S02/M03/B · 90 min</text>
+  <rect class="strip" x="874" y="300" width="270" height="48" rx="8"/><text class="b" x="894" y="332">D1 · S02/M04/A · 60 min</text>
+  <rect class="strip" x="874" y="360" width="270" height="48" rx="8"/><text class="b" x="894" y="392">D2 · S05/M01/B · 120 min</text>
+  <text class="small" x="874" y="444">Transitions, backups and strike keep separate slots</text>
+  <rect class="panel" x="64" y="522" width="1110" height="120" rx="16"/>
+  <text class="h" x="94" y="568">Close the day</text>
+  <text class="b" x="94" y="610">Planned · shot · status (done / reshoot / cut) · card · gaps · next-day impact · notified owner</text>
+</svg>
