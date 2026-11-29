@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" role="img" aria-label="第一次开机，先把这 6 件事写下来">
+<rect width="1280" height="700" fill="#f2eee6"/>
+<rect x="48" y="40" width="1184" height="620" fill="none" stroke="#d9d1c3" stroke-width="2"/>
+<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">FIELD NOTE / TVCN</text>
+<text x="96" y="140" font-family="Georgia, serif" font-size="40" fill="#1e2a24">第一次开机，先把这 6 件事写下来</text>
+<text x="860" y="140" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">结论 → 步骤 → 验收</text>
+<rect x="96" y="260" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">01  第一次开机，先把这 6 件事写下来</text><path d="M636 303 L676 303" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="290" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">CHECK</text>
+<rect x="96" y="378" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="430" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">02  第一次开机，先把这 6 件事写下来</text><path d="M636 421 L676 421" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="408" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">CHECK</text>
+<rect x="96" y="496" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="548" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">03  第一次开机，先把这 6 件事写下来</text><path d="M636 539 L676 539" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="526" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">CHECK</text>
+<text x="96" y="620" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">结论只覆盖所列条件</text>
+<text x="96" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">每步留下可复核记录</text>
+<text x="700" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">失败点停在原地</text>
+<text x="96" y="672" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+</svg>
