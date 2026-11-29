@@ -75,7 +75,7 @@
 </section><script src="../../assets/calculators.js" defer></script>
 
 <h2 id="section-4">适用条件</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>输入或条件</th>
@@ -125,7 +125,7 @@
 <td>把平均码率当成网络瞬时吞吐</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>适合早期成片体积估算、编码目标比较和存储预算。它不测定持续写入、编码能力或网络速度；可变码率、额外轨道、特殊封装、多机位和平台转码需要实际文件或更完整的模型。</p>
 <h2 id="section-5">怎么做</h2>
 <ol>
@@ -142,7 +142,7 @@
 <h2 id="section-6">完整例子</h2>
 <p>条件：以下均为教学设定。交付版 600 秒，目标总文件上限 4GB（十进制），音频与封装按总量的 10% 做规划余量；保存两份副本，每份目标媒体可用容量 20GB。没有真实编码、上传或写入测试。</p>
 <h3>完整代入与核对表</h3>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>步骤</th>
@@ -192,10 +192,10 @@
 <td>11.2GB 未规划；仍需核对文件系统、其他文件和写入窗口</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>最终决定：如果 4GB 是纯视频预算，以约 53.3Mbps 平均值作为编码起点；如果 4GB 是总文件上限，本教学例以约 48Mbps 视频平均值加 0.4GB 内容与封装余量作为起点。VBR 峰值若另设为 90Mbps，只说明编码瞬时上限的教学设定，不能把 90Mbps 乘 600 秒当体积；实际峰值和平均值必须从编码日志与文件核对。若真实总文件超过 4GB，应降低视频平均目标、压缩音频或重新协商上限，而不是继续增加存储副本数来掩盖交付超限。</p>
 <h2 id="section-7">决策表</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>现场情况</th>
@@ -248,9 +248,9 @@
 <td>目标网络下连续播放完整样片</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-8">失败与修复</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>现象</th>
@@ -295,7 +295,7 @@
 <td>核对交付规格、解码样片和接收端回放</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3>别踩</h3>
 <p>不要用分辨率代替码率；不要把 GiB 当 GB；不要用峰值估算整段大小；不要重复扣除同一笔音频或封装开销；不要用“容量够”推断“卡速合格”。</p>
 <h2 id="section-9">验收清单</h2>

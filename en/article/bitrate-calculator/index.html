@@ -75,7 +75,7 @@
 </section><script src="../../../assets/calculators.js" defer></script>
 
 <h2 id="section-4">When to use it</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Input or condition</th>
@@ -125,7 +125,7 @@
 <td>Treating average bitrate as instantaneous throughput</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Use it for early file-size estimates, encoding-target comparisons and storage budgets. It does not measure sustained writing, encoder capacity or network speed. VBR, extra tracks, unusual containers, multicam and platform transcoding need actual files or a fuller model.</p>
 <h2 id="section-5">How to do it</h2>
 <ol>
@@ -142,7 +142,7 @@
 <h2 id="section-6">Worked example</h2>
 <p>Conditions: all values are teaching assumptions. A 600-second delivery has a decimal 4GB total-file ceiling; audio and container receive a 10% planning allowance of the total. Two copies will be kept, each on media with 20GB free. No real encoding, upload or write test was performed.</p>
 <h3>Full substitution and check table</h3>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Step</th>
@@ -192,10 +192,10 @@
 <td>11.2GB unplanned; still check existing files, formatting and copy windows</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Final decision: if 4GB is a pure-video budget, start near 53.3Mbps average. If it is a total-file ceiling, this teaching case starts near 48Mbps video average plus a 0.4GB content/container allowance. A separately chosen 90Mbps VBR peak is only a teaching instantaneous limit; do not multiply it by 600 seconds to predict size. Verify both actual average and peak from the file and encode log. If the real total exceeds 4GB, lower the video average, compress audio or renegotiate the ceiling instead of adding copies to hide the delivery overrun.</p>
 <h2 id="section-7">Decision table</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Situation</th>
@@ -248,9 +248,9 @@
 <td>Full sample plays continuously on target network</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-8">Failures and fixes</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Symptom</th>
@@ -295,7 +295,7 @@
 <td>Check delivery spec, decoded sample and recipient playback</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3>Avoid</h3>
 <p>Do not substitute resolution for bitrate; do not treat GiB as GB; do not use peak to predict whole-file size; do not deduct the same audio/container allowance twice; do not infer card speed from capacity.</p>
 <h2 id="section-9">Acceptance checklist</h2>

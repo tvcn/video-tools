@@ -65,7 +65,7 @@
 <p>任务是在拍摄现场回答两个不同的问题：信号有没有失去暗部或高光细节，颜色有没有整体偏移。结论是先用已知测试图确认链路和范围，再看波形与矢量，最后才用人物画面决定曝光和白平衡。灰卡应记录为中间调，不能要求它同时给出 0 和 100 的读数；肤色线也不是所有灯光、人物和调色方案通用的合格靶心。</p>
 <p>本页没有对任何具体示波器型号做实物实测。型号能力来自厂商公开规格，例子中的读数是用于解释判断过程的教学设定，不是测试报告。</p>
 <h2 id="section-3">适用条件</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>输入或条件</th>
@@ -110,10 +110,10 @@
 <td>用普通白纸或记忆中的肤色代替可重复参考</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>适合摄影、灯光、DIT、录像和需要快速排查监看链路的人。前置知识是能分辨曝光、白平衡、LUT 和信号范围四个概念。若问题只在某台显示器上出现，应先显示设备校准；若录制文件与监看不同，应查录机输出路径。</p>
 <h2 id="section-4">选型先看什么</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>能力</th>
@@ -153,10 +153,10 @@
 <td>没有记录时，调完很难复现</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3>常用信号条件的判断刻度</h3>
 <p>以下只用于说明常见的 SDR 标称视频范围，不是所有摄影机、Log 或 HDR 模式的通用目标。设备若显示 10 位码值或百分比，应按其菜单换算。</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>信号条件</th>
@@ -196,7 +196,7 @@
 <td>先确认监看 LUT、显示 EOTF 与项目目标</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-5">它不能替你做的事</h2>
 <p>示波器只能描述当前输入信号，不能判断构图、表演、叙事重点、肤色是否好看，也不能自动证明录制文件正确。一条平坦的灰卡波形可以说明电平，却不能说明人物光位；矢量迹线靠近某个目标区，也不能替代成片审看。最终验收必须回到目标设备上的实际录制画面。</p>
 <h2 id="section-6">怎么做</h2>
@@ -212,7 +212,7 @@
 <p>这个顺序先排除链路错误，再处理拍摄参数，避免把 range 或 LUT 问题误修成一场灯光重做。</p>
 <h2 id="section-7">完整例子：先排链路，再决定是否降曝光</h2>
 <p>条件：教学设定为 1080p25、Rec.709 SDR、video range、摄像机不加 Log、监视器不加调色 LUT；信号经 3G-SDI 进入一台 SmartScope Duo 4K。人物面部有高光，白衬衫靠近过曝。以下是假定的判读过程，不是该型号实测。</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>步骤</th>
@@ -252,10 +252,10 @@
 <td>录制文件高光细节保留，监看与录制一致，决定采用新曝光</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>最终决定是降低曝光，而不是加饱和度或移动肤色线。若灰阶参考本身整体偏高，应先修 range；若人物肤色偏绿而波形正常，应转向白平衡和 tint；若只有录制文件不对，应查录制路径。</p>
 <h2 id="section-8">波形与矢量判断表</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>观察到的信号</th>
@@ -308,9 +308,9 @@
 <td>同时改两台设备</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-9">决策表</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>现场情况</th>
@@ -357,9 +357,9 @@
 <td>核对双方状态页与线材规格</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-10">失败与修复</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>现象</th>
@@ -394,7 +394,7 @@
 <td>使用支持对应速率的设备，或把输出降到共同格式</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-11">验收清单</h2>
 <ul>
 <li>[ ] 型号、固件、接口、分辨率、帧率、色彩空间、range 和 LUT 已记录。</li>
@@ -406,7 +406,7 @@
 </ul>
 <h2 id="section-12">可复用产出</h2>
 <p>下载并复制 <a href="../../assets/templates/scope-monitor-record.zh.md">示波器现场记录模板</a>，每个镜头或每次明显参数变化保留一行。</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>镜头或时间码</th>
@@ -438,7 +438,7 @@
 <td></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-13">边界</h2>
 <ul>
 <li>本页的 16–235、64–940 等数值是常见 SDR 标称视频范围示例，不适用于未确认的 Log、HLG、PQ 或 full range 链路。</li>
