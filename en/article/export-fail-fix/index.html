@@ -51,23 +51,116 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Export Failure Fix: Codec, Disk, Permission</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Buying &amp; fixes</p><h1>Export Failure Fix: Codec, Disk, Permission</h1><p class="article-deck">Check codec, disk space, and permissions; only then rebuild the project.</p><div class="article-meta"><span>2 min quick read + 7 min deep read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Find the failing step before reinstalling</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">On set</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Avoid</a></li><li><a href="#section-6">Judge</a></li><li><a href="#section-7">Failures</a></li><li><a href="#section-8">Extend</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Deep dive</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Buying &amp; fixes</p><h1>Export Failure Fix: Codec, Disk, Permission</h1><p class="article-deck">Check codec, disk space, and permissions; only then rebuild the project.</p><div class="article-meta"><span>2 min quick read + 10 min deep read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Decision table</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">Find the failing step before reinstalling</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">On set</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Avoid</a></li><li><a href="#section-11">Judge</a></li><li><a href="#section-12">Failures</a></li><li><a href="#section-13">Extend</a></li><li><a href="#section-14">Check</a></li><li><a href="#section-15">Deep dive</a></li><li><a href="#section-16">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Check in order: bad frames or offline media, disk space, codec support, special characters in the filename, hardware acceleration. Change one variable and log the result.</p>
 
+
+<h2 id="section-1">Start with the answer</h2>
+<p>Task: turn Export Failure Fix: Codec, Disk, Permission into one executable work judgement instead of staying at the level of specs or labels.</p>
+<p>Conclusion: Check codec, disk space, and permissions; only then rebuild the project. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
+<h2 id="section-2">Conditions</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm</th>
+<th>Not applicable / common error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core use</td>
+<td>Summary and field note: Check the codec, disk space, pe…</td>
+<td>A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough</td>
+</tr>
+<tr>
+<td>Field conditions</td>
+<td>Field practice: Read the exact error and no…</td>
+<td>Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries</td>
+</tr>
+<tr>
+<td>Source boundary</td>
+<td>Source block and original links</td>
+<td>The note covers listed conditions only, not a lab test</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Worked example</h2>
+<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Step</th>
+<th>Operation</th>
+<th>Observable result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Read the exact error and note the time and percentage where it fails</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Use a short English path, keep twice the space, and export in sections</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Decision table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Situation</th>
+<th>Preferred action</th>
+<th>Alternative</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scope of the claim is unclear</td>
+<td>Check the boundary against the source block</td>
+<td>Quote only what can be confirmed</td>
+<td>The scope of the claim is explicit</td>
+</tr>
+<tr>
+<td>Field conditions change</td>
+<td>Confirm gear and scene before analogy</td>
+<td>Move to a smaller observation point</td>
+<td>Another person can restate the phenomenon</td>
+</tr>
+<tr>
+<td>Key check cannot be reproduced</td>
+<td>Recheck gear and scene, then retest</td>
+<td>Retest one setting lower</td>
+<td>The checklist passes item by item</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-5">Reusable output</h2>
+<p><a href="../../../assets/templates/export-fail-fix-record.en.md" download>Download the Export Failure Fix: Codec, Disk, Permission work record (Markdown)</a></p>
+<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
 <section><h2 id="section-1">Find the failing step before reinstalling</h2><p>Copy the project, export to a local disk with a short filename. If it passes, the issue is path or permission, not the project.</p><h2 id="section-2">Limits</h2><p>A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough.</p></section>
 <section><h2 id="section-3">On set</h2><p>Check the codec, disk space, permissions, and fonts. Change the output path, rebuild the project, and eliminate one item at a time.</p></section>
 <section><h2 id="section-4">Do this</h2><p>Export failure: classify it as codec, disk, permission, media, or resources. Change one variable at a time.</p><ol><li>Read the exact error and note the time and percentage where it fails.</li><li>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</li><li>Use a short English path, keep twice the space, and export in sections.</li></ol></section>
 <section><h2 id="section-5">Avoid</h2><p>Do not reinstall the software on the first failure; locate the variable first.</p></section>
 <aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
-<section><h2 id="section-6">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The exact error and failure point are recorded.</li><li><strong>2.</strong> Codec, path, permissions, media, and fonts were checked as categories.</li><li><strong>3.</strong> A short English path, twice the space, and sectioned export were tested.</li></ul></section>
-<section><h2 id="section-7">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts wer…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul></section>
-<section><h2 id="section-8">Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Read the exact error and note the time”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2 id="section-9">Check</h2>
+<section><h2 id="section-11">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The exact error and failure point are recorded.</li><li><strong>2.</strong> Codec, path, permissions, media, and fonts were checked as categories.</li><li><strong>3.</strong> A short English path, twice the space, and sectioned export were tested.</li></ul></section>
+<section><h2 id="section-12">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts wer…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul></section>
+<section><h2 id="section-13">Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Read the exact error and note the time”. Record two numbers: what you need and what the gear actually gives.</p></section>
+<h2 id="section-14">Check</h2>
 <ul><li>The exact error and failure point are recorded.</li><li>Codec, path, permissions, media, and fonts were checked as categories.</li><li>A short English path, twice the space, and sectioned export were tested.</li></ul>
 
 <!-- DEEP_DIVE_START -->
-<h2 id="section-10">Deep dive</h2>
+<h2 id="section-15">Deep dive</h2>
 <p><strong>About 7 minutes.</strong> A failed export is not broken software. One variable does not match. Classify first, eliminate one by one; reinstalling is always the last step.</p>
 <h3>Classify: codec, disk, permission, media, resources</h3>
 <p>Read the error, not just “export failed.” Unsupported codec, no disk space, no write permission, corrupted media, exhausted memory or GPU: five categories, five fixes. First decide whether it fails at the start or at a specific point.</p>
@@ -94,7 +187,7 @@
 
 
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-26</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
@@ -104,7 +197,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-11">References and further reading</h2>
+<h2 id="section-16">References and further reading</h2>
 <ul>
 <li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Find the failing step before reinstalling” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>

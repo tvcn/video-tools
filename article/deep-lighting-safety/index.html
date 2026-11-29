@@ -51,10 +51,107 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
   <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>灯光安全：电、热、坠与承重</span></div>
-  <header class="article-hero"><p class="eyebrow">工具 / 安全</p><h1>灯光安全：电、热、坠与承重</h1><p class="article-deck">灯光安全不是一句小心，是算电、算热、算坠、算承重；四件事任何一件超限，灯就不该开。</p><div class="article-meta"><span>5 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">现场</a></li><li><a href="#section-2">判断</a></li><li><a href="#section-3">怎么做</a></li><li><a href="#section-4">失败</a></li><li><a href="#section-5">边界</a></li><li><a href="#section-6">验收</a></li><li><a href="#section-7">深读</a></li><li><a href="#section-8">参考与延伸阅读</a></li><li><a href="#section-9">相关内容</a></li></ol></nav>
+  <header class="article-hero"><p class="eyebrow">工具 / 安全</p><h1>灯光安全：电、热、坠与承重</h1><p class="article-deck">灯光安全不是一句小心，是算电、算热、算坠、算承重；四件事任何一件超限，灯就不该开。</p><div class="article-meta"><span>7 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先看结论</a></li><li><a href="#section-2">适用条件</a></li><li><a href="#section-3">完整例子</a></li><li><a href="#section-4">决策表</a></li><li><a href="#section-5">可复用产出</a></li><li><a href="#section-1">现场</a></li><li><a href="#section-2">判断</a></li><li><a href="#section-3">怎么做</a></li><li><a href="#section-4">失败</a></li><li><a href="#section-5">边界</a></li><li><a href="#section-6">验收</a></li><li><a href="#section-12">深读</a></li><li><a href="#section-13">参考与延伸阅读</a></li><li><a href="#section-14">相关内容</a></li></ol></nav>
   <article class="article-body"><p>小成本现场最容易省掉安全：一个插排串三盏灯、灯架不挂沙袋、线缆横在过道。片子拍完没事，不代表做法对；只是这一次没有倒。安全不是运气，是把概率降下来。</p>
 
 
+<h2 id="section-1">先看结论</h2>
+<p>任务：把「灯光安全：电、热、坠与承重」转成一次可执行的工作判断，而不是停留在参数或名词。</p>
+<p>结论：灯光安全不是一句小心，是算电、算热、算坠、算承重；四件事任何一件超限，灯就不该开。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。</p>
+<h2 id="section-2">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心用途</td>
+<td>摘要与现场说明：一个小房间，三盏 300W LED，一个插排串在一起，灯架靠门…</td>
+<td>这套检查适合小型室内外拍摄，不替代持证电工、棚内安全员和大型吊装方案。超过 5kW、需要天幕/高空作业、使用发电机或潮湿环境，必须找专业人员。灯架倒地、线缆破损、插头烧黑，直接停用，不要修一修继续</td>
+</tr>
+<tr>
+<td>现场条件</td>
+<td>现场做法：先算总功率：每盏灯的额定功率相加，留 20% 余量；超…</td>
+<td>现场条件变化时结论可能失效</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末来源块与原始链接</td>
+<td>经验说明只覆盖所列条件，不替代实测</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">完整例子</h2>
+<p>条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>步骤</th>
+<th>操作</th>
+<th>可观察结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>先算总功率：每盏灯的额定功率相加，留 20% 余量；超过一路，分到不同回路，不串插排</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+<tr>
+<td>2</td>
+<td>摸温度：开机 10 分钟摸灯罩、柔光箱、线缆接头；烫手就降功率、加距离或换位置</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+<tr>
+<td>3</td>
+<td>配重：每个灯架至少两个沙袋，横臂越长配重越重；沙袋挂在脚架中心，不挂在横臂末端</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+<tr>
+<td>4</td>
+<td>理线：线缆贴墙或压线槽，过道不留线；所有接头朝下，不朝上接水</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结论适用范围不清</td>
+<td>回到来源块核对适用边界</td>
+<td>只引用可确认的部分</td>
+<td>能说出结论的适用范围</td>
+</tr>
+<tr>
+<td>现场条件变化时</td>
+<td>停止类比，先确认设备与场景</td>
+<td>换一个更小的观察点</td>
+<td>现象可以被第二个人复述</td>
+</tr>
+<tr>
+<td>关键判据无法复现</td>
+<td>核对设备与场景再重测</td>
+<td>降低一档配置重测</td>
+<td>验收清单逐条通过</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-5">可复用产出</h2>
+<p><a href="../../assets/templates/deep-lighting-safety-record.zh.md" download>下载灯光安全：电、热、坠与承重工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
 <section><h2 id="section-1">现场</h2><p>一个小房间，三盏 300W LED，一个插排串在一起，灯架靠门，地上铺着地毯。灯架没有沙袋，横臂伸到 1.2 米，线缆从门口横到窗边。拍摄中途有人绊到线，灯架晃了一下，没有倒；团队笑了一下，继续拍。</p></section>
 <section><h2 id="section-2">判断</h2><ul><li><strong>总功率与分路：</strong>三盏 300W 加其他设备超过一路 10A/220V 的安全余量；插排发烫就是信号。</li><li><strong>热度：</strong>灯罩、柔光箱、线缆接头摸上去烫手；LED 也会热，不要以为不烫。</li><li><strong>坠：</strong>灯架横臂越长，配重越要够；没有沙袋、地面不平、有人经过，都是坠落条件。</li><li><strong>承重：</strong>横臂标称承重、挂点、灯架脚架是否锁紧；人不要站在横臂下。</li></ul></section>
 <section><h2 id="section-3">怎么做</h2><ol><li>先算总功率：每盏灯的额定功率相加，留 20% 余量；超过一路，分到不同回路，不串插排。</li><li>摸温度：开机 10 分钟摸灯罩、柔光箱、线缆接头；烫手就降功率、加距离或换位置。</li><li>配重：每个灯架至少两个沙袋，横臂越长配重越重；沙袋挂在脚架中心，不挂在横臂末端。</li><li>理线：线缆贴墙或压线槽，过道不留线；所有接头朝下，不朝上接水。</li><li>收工断电：先关灯，再拔插排，最后收线；灯还热的时候不要装包。</li></ol></section>
@@ -62,7 +159,7 @@
 <section><h2 id="section-5">边界</h2><p>这套检查适合小型室内外拍摄，不替代持证电工、棚内安全员和大型吊装方案。超过 5kW、需要天幕/高空作业、使用发电机或潮湿环境，必须找专业人员。灯架倒地、线缆破损、插头烧黑，直接停用，不要修一修继续。</p></section>
 <section><h2 id="section-6">验收</h2><ul><li>总功率算过，且分路，不串插排。</li><li>每个灯架至少两个沙袋，横臂下没有人站。</li><li>线缆不横过道，接头朝下。</li><li>收工断电顺序执行，灯冷却后才装包。</li></ul></section>
 <!-- DEEP_DIVE_START -->
-<h2 id="section-7">深读</h2>
+<h2 id="section-12">深读</h2>
 <p><strong>约 8 分钟。</strong> 下面把同一套判断放进两个不同条件，再看一个反例和一个可复用模型；不是重复前文，而是决定什么时候该换做法。</p>
 <h3>条件 A：室内小功率</h3>
 <p>室内小功率最常见的危险不是电击，是过热和绊倒。LED 功率低，但电源适配器和线缆接头会热；把适配器放在通风处，不要压在地毯下。灯架靠墙放，脚架完全打开，沙袋挂在中心；不要为了省空间把脚架收窄。</p>
@@ -84,12 +181,12 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-8">参考与延伸阅读</h2>
+<h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S31] <a href="https://www.arri.com/en/cine-systems">ARRI Cine Systems：ARRI Cine Systems</a> — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
 <li>[S52] <a href="https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35">ARRI：ALEXA 35</a> — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
 </ul></aside>
-<div class="related"><h2 id="section-9">相关内容</h2><ul><li><a href="../../article/light-stand/">灯架与沙袋：安全第一</a></li><li><a href="../../article/buy-light-led/">购买 LED 灯：亮度、频闪与供电</a></li><li><a href="https://shoot.tvcn.org/article/deep-set-safety/">现场安全：风险评估、许可、收工</a></li></ul></div>
+<div class="related"><h2 id="section-14">相关内容</h2><ul><li><a href="../../article/light-stand/">灯架与沙袋：安全第一</a></li><li><a href="../../article/buy-light-led/">购买 LED 灯：亮度、频闪与供电</a></li><li><a href="https://shoot.tvcn.org/article/deep-set-safety/">现场安全：风险评估、许可、收工</a></li></ul></div>
 </div>
 </main>
 <footer class="static-footer">

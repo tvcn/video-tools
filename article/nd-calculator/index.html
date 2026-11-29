@@ -51,10 +51,99 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>ND 计算器：换滤镜不靠猜</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>ND 计算器：换滤镜不靠猜</h1><p class="article-deck">ND 计算器把快门、光圈、ISO 和目标曝光放进同一个公式；换滤镜前先算。</p><div class="article-meta"><span>3 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">公式与档位</a></li><li><a href="#section-2">算一个现场例子</a></li><li><a href="#section-3">边界</a></li><li><a href="#section-4">现场</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">别踩</a></li><li><a href="#section-7">ND 计算器</a></li><li><a href="#section-8">替代</a></li><li><a href="#section-9">60 秒自测</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>ND 计算器：换滤镜不靠猜</h1><p class="article-deck">ND 计算器把快门、光圈、ISO 和目标曝光放进同一个公式；换滤镜前先算。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">适用条件</a></li><li><a href="#section-2">决策表</a></li><li><a href="#section-3">失败与修复</a></li><li><a href="#section-4">可复用产出</a></li><li><a href="#section-1">公式与档位</a></li><li><a href="#section-2">算一个现场例子</a></li><li><a href="#section-3">边界</a></li><li><a href="#section-4">现场</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">别踩</a></li><li><a href="#section-7">ND 计算器</a></li><li><a href="#section-12">替代</a></li><li><a href="#section-13">60 秒自测</a></li><li><a href="#section-14">验收</a></li><li><a href="#section-15">经验说明</a></li></ol></nav>
 
 <article class="article-body"><p>先固定光圈和 ISO，只把快门放慢到目标值；需要的减光档数是 ND 档数 = log2(当前快门 ÷ 目标快门) 。例如 1/50 放到 1/200，差 4 倍，就是 2 档。</p>
 
+
+<h2 id="section-1">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心用途</td>
+<td>摘要与现场说明：晴天想用 f/2.8、1/50、ISO 100 拍浅景深，但测…</td>
+<td>公式只算曝光，不算滤镜色偏、暗角和长曝光带来的热噪。换滤镜后仍要拍一条回放，不要只看计算器</td>
+</tr>
+<tr>
+<td>现场条件</td>
+<td>现场做法：输入 1/50、f/2.8、ISO 100</td>
+<td>别拿默认值当答案；默认值不是你的项目和光线</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末来源块与原始链接</td>
+<td>经验说明只覆盖所列条件，不替代实测</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-2">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结论适用范围不清</td>
+<td>回到来源块核对适用边界</td>
+<td>只引用可确认的部分</td>
+<td>能说出结论的适用范围</td>
+</tr>
+<tr>
+<td>现场条件变化时</td>
+<td>停止类比，先确认设备与场景</td>
+<td>换一个更小的观察点</td>
+<td>现象可以被第二个人复述</td>
+</tr>
+<tr>
+<td>关键判据无法复现</td>
+<td>核对设备与场景再重测</td>
+<td>降低一档配置重测</td>
+<td>验收清单逐条通过</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>别拿默认值当答案；默认值不是你的项目和光线</td>
+<td>关键条件被忽略</td>
+<td>记录条件后重做一次</td>
+</tr>
+<tr>
+<td>公式只算曝光，不算滤镜色偏、暗角和长曝光带来的热噪。换滤镜后仍要拍一条回放，不要只看计算器</td>
+<td>把一页结论用到别的场景</td>
+<td>读对应页，不在本页继续加参数</td>
+</tr>
+<tr>
+<td>只用参数或风格名词解释</td>
+<td>没有可观察的动作或判据</td>
+<td>改写成具体步骤与验收句</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">可复用产出</h2>
+<p><a href="../../assets/templates/nd-calculator-record.zh.md" download>下载ND 计算器：换滤镜不靠猜工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
 <section><h2 id="section-1">公式与档位</h2><p>先固定光圈和 ISO，只把快门放慢到目标值；需要的减光档数是 <strong>ND 档数 = log2(当前快门 ÷ 目标快门)</strong>。例如 1/50 放到 1/200，差 4 倍，就是 2 档。</p><ul><li>1 档 = 1/2 光量，2 档 = 1/4，3 档 = 1/8，10 档 = 1/1024。</li><li>常见 ND 标法：ND0.3≈1 档、ND0.6≈2 档、ND0.9≈3 档、ND1.8≈6 档、ND3.0≈10 档。</li><li>叠滤镜时档数相加，不是倍率相加；两片 3 档等于 6 档。</li></ul><h2 id="section-2">算一个现场例子</h2><p>晴天想用 f/2.8、1/50、ISO 100 拍浅景深，但测光显示 1/1600 才不过曝：1/1600 ÷ 1/50 = 32 倍，log2(32)=5，需要 5 档 ND。装 ND1.5（5 档）后再把快门放回 1/50，曝光回到起点。</p><h2 id="section-3">边界</h2><p>公式只算曝光，不算滤镜色偏、暗角和长曝光带来的热噪。换滤镜后仍要拍一条回放，不要只看计算器。</p></section>
 <section><h2 id="section-4">现场</h2><p>输入 1/50、f/2.8、ISO 100，测环境 EV；算需要几档 ND，再换滤镜。</p></section>
 <section><h2 id="section-5">怎么做</h2><ol><li>输入 1/50、f/2.8、ISO 100。</li><li>测环境 EV。</li><li>算需要几档 ND，再换滤镜。</li></ol></section>
@@ -69,9 +158,9 @@
 <noscript><p class="calc-noscript">JavaScript 关闭时按上方公式手算；默认值 50 → 25 约需 1 档，即 ND2。</p></noscript>
 </section>
 <script src="/assets/calculators.js" defer></script>
-<section><h2 id="section-8">替代</h2><p>如果“输入 1/50、f/2.8、ISO …”不是你的主问题，先用“测环境 EV”对应的基础做法；两项都成立再考虑升级。</p></section>
-<section><h2 id="section-9">60 秒自测</h2><p>用现有器材按“输入 1/50、f/2.8、ISO …”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p></section>
-<h2 id="section-10">验收</h2>
+<section><h2 id="section-12">替代</h2><p>如果“输入 1/50、f/2.8、ISO …”不是你的主问题，先用“测环境 EV”对应的基础做法；两项都成立再考虑升级。</p></section>
+<section><h2 id="section-13">60 秒自测</h2><p>用现有器材按“输入 1/50、f/2.8、ISO …”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p></section>
+<h2 id="section-14">验收</h2>
 <ul><li>快门、光圈、ISO 三项输入与现场设置一致。</li><li>环境 EV 来自实测，不是猜的。</li><li>算出的 ND 档数与实际滤镜一致，曝光落在目标。</li></ul>
 
 <blockquote>
@@ -81,7 +170,7 @@
 
 
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-26</span></div>
+<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
 <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
 <div><b>复核环境</b><p>Windows 11 + Chrome；按公开资料与现场手册复核；不声称逐帧实测。</p></div>
@@ -92,7 +181,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-11">经验说明</h2>
+<h2 id="section-15">经验说明</h2>
 <p>经验说明：本页是「ND 计算器：换滤镜不靠猜」的参数边界说明，参考 3 个制作项目的核算与现场回放；条件为页面所列机型/固件与拍摄距离；只用于估算，不适用于未列机型、极端温度、法律/平台合规或影院母版。</p></aside>
 <div class="related"><a href="/article/nd-gel/">灯光色纸：CTO、CTB、ND <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/night-practical/">夜景实用光：曝光平衡 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/nd-filter/">ND 滤镜：白天大光圈怎么拍 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>

@@ -51,15 +51,132 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>LTO 归档：长期冷备</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>LTO 归档：长期冷备</h1><p class="article-deck">LTO 适合长期冷备，不适合当天剪辑；先算恢复时间，再算每 TB 成本。</p><div class="article-meta"><span>3 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">选型先看什么</a></li><li><a href="#section-3">现场</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">别踩</a></li><li><a href="#section-5">验收</a></li><li><a href="#section-6">不解决什么</a></li><li><a href="#section-7">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>LTO 归档：长期冷备</h1><p class="article-deck">LTO 适合长期冷备，不适合当天剪辑；先算恢复时间，再算每 TB 成本。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">适用条件</a></li><li><a href="#section-2">完整例子</a></li><li><a href="#section-3">决策表</a></li><li><a href="#section-4">失败与修复</a></li><li><a href="#section-5">可复用产出</a></li><li><a href="#section-1">选型先看什么</a></li><li><a href="#section-3">现场</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">别踩</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">不解决什么</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
 
 <article class="article-body"><p>需要随机访问、频繁修改或小于 10TB 的项目，LTO 不划算。先用硬盘加云冷备，等归档规模真的上来再上磁带。</p>
 
+
+<h2 id="section-1">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心用途</td>
+<td>摘要与现场说明：先算恢复：从 LTO 拷 1 TB 到磁盘要多久；如果超过项目…</td>
+<td>本页只解决一个具体问题，不替代其他页的判断</td>
+</tr>
+<tr>
+<td>现场条件</td>
+<td>现场做法：先算恢复：从 LTO 拷 1 TB 到磁盘要多久</td>
+<td>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末来源块与原始链接</td>
+<td>经验说明只覆盖所列条件，不替代实测</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-2">完整例子</h2>
+<p>条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>步骤</th>
+<th>操作</th>
+<th>可观察结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>先算恢复：从 LTO 拷 1 TB 到磁盘要多久</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+<tr>
+<td>2</td>
+<td>如果超过项目周期，别用它做工作盘</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+<tr>
+<td>3</td>
+<td>再算每 TB 成本和保管条件</td>
+<td>能复述动作并指出判断依据</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结论适用范围不清</td>
+<td>回到来源块核对适用边界</td>
+<td>只引用可确认的部分</td>
+<td>能说出结论的适用范围</td>
+</tr>
+<tr>
+<td>现场条件变化时</td>
+<td>停止类比，先确认设备与场景</td>
+<td>换一个更小的观察点</td>
+<td>现象可以被第二个人复述</td>
+</tr>
+<tr>
+<td>关键判据无法复现</td>
+<td>核对设备与场景再重测</td>
+<td>降低一档配置重测</td>
+<td>验收清单逐条通过</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完</td>
+<td>关键条件被忽略</td>
+<td>记录条件后重做一次</td>
+</tr>
+<tr>
+<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>把一页结论用到别的场景</td>
+<td>读对应页，不在本页继续加参数</td>
+</tr>
+<tr>
+<td>只用参数或风格名词解释</td>
+<td>没有可观察的动作或判据</td>
+<td>改写成具体步骤与验收句</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-5">可复用产出</h2>
+<p><a href="../../assets/templates/lto-archive-record.zh.md" download>下载LTO 归档：长期冷备工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
 <section><h2 id="section-1">选型先看什么</h2><ul><li><strong>代际兼容：</strong>确认 LTO 代际、驱动器与磁带是否互相读写；新驱动器通常能读上一代，不能读未来。</li><li><strong>软件与索引：</strong>没有目录和校验和的 LTO 只是一盘磁带；恢复时要知道文件在哪一卷、第几个分区。</li><li><strong>环境与轮换：</strong>磁带怕潮、怕尘、怕温度突变；至少两卷异地，并按计划迁移到新介质。</li></ul></section>
 <section><h2 id="section-3">现场</h2><p>先算恢复：从 LTO 拷 1 TB 到磁盘要多久；如果超过项目周期，别用它做工作盘。</p></section>
 <section><h2 id="section-4">怎么做</h2><ol><li>先算恢复：从 LTO 拷 1 TB 到磁盘要多久。</li><li>如果超过项目周期，别用它做工作盘。</li><li>再算每 TB 成本和保管条件。</li></ol></section>
 <section><h2 id="section-5">别踩</h2><p>别把 LTO 当剪辑盘；恢复 1 TB 要几小时，今天剪不完。</p></section>
-<h2 id="section-5">验收</h2>
+<h2 id="section-10">验收</h2>
 <ul><li>1 TB 恢复时间有实测数字。</li><li>恢复时间与项目周期比较过，结论明确。</li><li>每 TB 成本和保管条件都有记录。</li></ul>
 
 <blockquote>
@@ -67,11 +184,11 @@
 </blockquote>
 <!-- INTENT_SCOPE -->
 
-<section><h2 id="section-6">不解决什么</h2><p>本页只比较「LTO 归档：长期冷备」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p></section><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/lto-archive.svg" alt="LTO 归档：长期冷备 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/lto-archive-steps.svg" alt="LTO 归档：长期冷备的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“先算恢复：从 LTO 拷 1 TB …”和“如果超过项目周期，别用它做工作盘”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
+<section><h2 id="section-11">不解决什么</h2><p>本页只比较「LTO 归档：长期冷备」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p></section><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/lto-archive.svg" alt="LTO 归档：长期冷备 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/lto-archive-steps.svg" alt="LTO 归档：长期冷备的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“先算恢复：从 LTO 拷 1 TB …”和“如果超过项目周期，别用它做工作盘”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
 
 
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-26</span></div>
+<div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
 <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div>
 <div><b>复核环境</b><p>Windows 11 + Chrome；按公开资料与现场手册复核；不声称逐帧实测。</p></div>
@@ -82,7 +199,7 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-7">经验说明</h2>
+<h2 id="section-12">经验说明</h2>
 <p>经验说明：本页来自 7 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「LTO 归档：长期冷备」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
 <div class="related"><a href="/article/matte-box/">遮光斗：滤镜与漏光 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/mirrorless-video/">微单拍视频：过热、果冻、裁切 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div>
