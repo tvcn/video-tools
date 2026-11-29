@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Wireless Video: Latency and Interference</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Wireless Video: Latency and Interference</h1><p class="article-deck">Test latency and interference before sending to director or focus puller; a dropped signal stops the set.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Steps to run</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-1">What to compare first</a></li><li><a href="#section-3">On set</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Avoid</a></li><li><a href="#section-14">Check</a></li><li><a href="#section-15">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Wireless Video: Latency and Interference</h1><p class="article-deck">Test latency and interference before sending to director or focus puller; a dropped signal stops the set.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
 
 <article class="article-body"><p>For critical live, long range or heavy RF, prefer wired or local recording; wireless video is convenience, not a reliability guarantee.</p>
 <!-- DIAGRAM_START -->
@@ -63,15 +63,25 @@
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: turn Wireless Video: Latency and Interference into one executable work judgement instead of staying at the level of specs or labels.</p>
-<p>Conclusion: Test latency and interference before sending to director or focus puller; a dropped signal stops the set. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
+<p>Task：Follow the order and keep a checkable record at each…</p>
+<p>Conclusion：Test latency and interference before sending to director or focus puller; a dropped signal stops the set.</p>
+<p><strong>Steps to run</strong></p>
+<ol>
+<li>Latency: confirm end-to-end delay, not the “low latency” ad; follow focus and live broadcast have different limits</li>
+<li>Band and interference: check available bands, frequency hopping and antennas; on-site Wi-Fi and crowds compete</li>
+<li>Power and backup: both transmitter and receiver must hot-swap batteries; without a wired backup, do not use it for a critical live show</li>
+</ol>
+<p>Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.</p>
+<p><strong>What to compare first</strong></p>
+<ul><li><strong>Latency:</strong> confirm end-to-end delay, not the “low latency” ad; follow focus and live broadcast have different limits.</li><li><strong>Band and interference:</strong> check available bands, frequency hopping and antennas; on-site Wi-Fi and crowds compete.</li><li><strong>Power and backup:</strong> both transmitter and receiver must hot-swap batteries; without a wired backup, do not use it for a critical live show.</li></ul>
+
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -92,38 +102,37 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Steps to run</h2>
-<ol>
-<li>Latency: confirm end-to-end delay, not the “low latency” ad; follow focus and live broadcast have different limits</li>
-<li>Band and interference: check available bands, frequency hopping and antennas; on-site Wi-Fi and crowds compete</li>
-<li>Power and backup: both transmitter and receiver must hot-swap batteries; without a wired backup, do not use it for a critical live show</li>
-</ol>
-<p>Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.</p>
+<h2 id="section-4">Do this</h2>
+<p>Walk the set and test latency and dropouts. Give the director and the focus puller separate signals; do not share one.</p>
+
+<p>Wireless video needs latency and interference tests before deciding director or focus use; a dropout stops the set.</p>
+<ol><li>Walk the set and measure latency and dropouts.</li><li>Keep director and focus signals separate.</li><li>Log dropout spots and add antennas or change channels.</li></ol>
+
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<p>Conditions: Test latency and interference before sending to director or focus…</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Step</th>
-<th>Operation</th>
-<th>Observable result</th>
+<th scope="col">Step</th>
+<th scope="col">Operation</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>Latency: confirm end-to-end delay, not the “low latency” ad; follow focus and live broadcast have different limits</td>
-<td>The action can be restated and its basis identified</td>
+<td>[ ] Latency and dropouts are logged across the set</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Band and interference: check available bands, frequency hopping and antennas; on-site Wi-Fi and crowds compete</td>
-<td>The action can be restated and its basis identified</td>
+<td>[ ] Director and focus monitoring use two separate links</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Power and backup: both transmitter and receiver must hot-swap batteries; without a wired backup, do not use it for a critical live show</td>
-<td>The action can be restated and its basis identified</td>
+<td>[ ] Dropout spots have a response, such as antennas…</td>
 </tr>
 </tbody>
 </table></div>
@@ -131,40 +140,42 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Situation</th>
-<th>Preferred action</th>
-<th>Alternative</th>
-<th>Verification</th>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>Check the boundary against the source block</td>
-<td>Quote only what can be confirmed</td>
-<td>The scope of the claim is explicit</td>
+<td>This page solves one concrete problem and does not replace…</td>
+<td>Walk the set and measure latency and dropouts.</td>
+<td>Keep director and focus signals separate.</td>
+<td>[ ] Latency and dropouts are logged across the set</td>
 </tr>
 <tr>
-<td>Do not share one wireless link between director and focus; one dropout stops both</td>
-<td>Stop the analogy and confirm gear and scene</td>
-<td>Move to a smaller observation point</td>
-<td>Another person can restate the phenomenon</td>
+<td>Do not share one wireless link between director and focus…</td>
+<td>Log dropout spots and add antennas or change channels.</td>
+<td>Do not share one wireless link between director and focus…</td>
+<td>[ ] Director and focus monitoring use two separate links</td>
 </tr>
 <tr>
-<td>Latency: confirm end-to-end delay, not the “low latency” ad; follow focus and live broadcast have different limits does not hold</td>
-<td>Do Band and interference: check available bands, frequency hopping and antennas; on-site Wi-Fi and crowds compete first</td>
-<td>Retest one setting lower</td>
-<td>The checklist passes item by item</td>
+<td>Test latency and interference before sending to director or focus…</td>
+<td>Follow the order and keep a checkable record at each…</td>
+<td>Do not share one wireless link between director and focus…</td>
+<td>[ ] Dropout spots have a response, such as antennas…</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
+<p>Do not share one wireless link between director and focus; one dropout stops both.</p>
+
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Symptom</th>
-<th>Real cause</th>
-<th>Fix</th>
+<th scope="col">Symptom</th>
+<th scope="col">Real cause</th>
+<th scope="col">Fix</th>
 </tr>
 </thead>
 <tbody>
@@ -185,21 +196,16 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Acceptance checklist</h2>
+<h2 id="section-8">Reusable output</h2>
+<p><a href="../../../assets/templates/wireless-video-record.en.md" download>Download the Wireless Video: Latency and Interference work record (Markdown)</a></p>
+<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
+<h2 id="section-9">Check</h2>
 <ul>
 <li>[ ] Latency and dropouts are logged across the set</li>
 <li>[ ] Director and focus monitoring use two separate links</li>
 <li>[ ] Dropout spots have a response, such as antennas or channel change</li>
 <li>[ ] Source boundary and conditions are written down</li>
 </ul>
-<h2 id="section-9">Reusable output</h2>
-<p><a href="../../../assets/templates/wireless-video-record.en.md" download>Download the Wireless Video: Latency and Interference work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<section><h2 id="section-1">What to compare first</h2><ul><li><strong>Latency:</strong> confirm end-to-end delay, not the “low latency” ad; follow focus and live broadcast have different limits.</li><li><strong>Band and interference:</strong> check available bands, frequency hopping and antennas; on-site Wi-Fi and crowds compete.</li><li><strong>Power and backup:</strong> both transmitter and receiver must hot-swap batteries; without a wired backup, do not use it for a critical live show.</li></ul></section>
-<section><h2 id="section-3">On set</h2><p>Walk the set and test latency and dropouts. Give the director and the focus puller separate signals; do not share one.</p></section>
-<section><h2 id="section-4">Do this</h2><p>Wireless video needs latency and interference tests before deciding director or focus use; a dropout stops the set.</p><ol><li>Walk the set and measure latency and dropouts.</li><li>Keep director and focus signals separate.</li><li>Log dropout spots and add antennas or change channels.</li></ol></section>
-<section><h2 id="section-5">Avoid</h2><p>Do not share one wireless link between director and focus; one dropout stops both.</p></section>
-<h2 id="section-14">Check</h2>
 <ul><li>Latency and dropouts are logged across the set.</li><li>Director and focus monitoring use two separate links.</li><li>Dropout spots have a response, such as antennas or channel change.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
@@ -212,10 +218,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-15">Experience note</h2>
+<h2 id="section-10">Experience note</h2>
 <p>Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Wireless Video: Latency and Interference”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
-<div class="related"><a href="/article/zoom-lens/">Zoom Lens: Convenience Has a Cost <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/ai-audio-tool/">AI Audio Tool: Rights and Quality <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/wireless-lav/">Wireless Lav: Hide It, Back It Up <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/zoom-lens/">Zoom Lens: Convenience Has a Cost <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/ai-audio-tool/">AI Audio Tool: Rights and Quality <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/wireless-lav/">Wireless Lav: Hide It, Back It Up <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/field-monitor/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/video-assist/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -227,5 +237,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

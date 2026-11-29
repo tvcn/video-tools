@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>存储时长计算器：卡能录多久</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>存储时长计算器：卡能录多久</h1><p class="article-deck">用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。</p><div class="article-meta"><span>9 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">存储计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 计算器</p><h1>存储时长计算器：卡能录多久</h1><p class="article-deck">用十进制 GB 的 128GB、200Mbps、10% 预留算出约 76.8 分钟可录；再把原卡与两份备份分开核算，不把操作系统显示的 GiB 再填进计算器。</p><div class="article-meta"><span>9 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">存储计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
 
 <article class="article-body"><!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
@@ -78,9 +78,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入或条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入或条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -140,9 +140,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>计算或操作</th>
-<th>结果</th>
+<th scope="col">步骤</th>
+<th scope="col">计算或操作</th>
+<th scope="col">结果</th>
 </tr>
 </thead>
 <tbody>
@@ -193,10 +193,10 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
@@ -248,9 +248,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现象</th>
-<th>真正原因</th>
-<th>修复动作</th>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
 </tr>
 </thead>
 <tbody>
@@ -333,7 +333,11 @@
 <h2 id="section-12">经验说明</h2>
 <p>经验说明：本页提供透明公式、单位对照、可复算演示和记录方法，没有把任何真实存储卡、相机或备份系统的运行结果当作证据。128GB、200Mbps、10% 预留、70 分钟和三份目的地均为教学设定；76.8 分钟与 345.6GB 是按所列假设复算，不是实测容量或市场数据。适用于恒定或近似恒定平均码率的早期录制排卡，不用于持续写入认证、文件系统设计、平台上传规则或替代备份校验。最终以目标设备长录、实际文件与备份记录验收。</p></aside>
 <div class="related"><a href="/article/stripboard/">拍摄日程：把剧本拆成条 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/subtitle-cps/">字幕 CPS 计算器：读得完吗 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/nd-calculate/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/cine-camera/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -345,5 +349,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

@@ -69,9 +69,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -98,9 +98,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Check</th>
-<th>Pass line</th>
-<th>Record</th>
+<th scope="col">Check</th>
+<th scope="col">Pass line</th>
+<th scope="col">Record</th>
 </tr>
 </thead>
 <tbody>
@@ -136,9 +136,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Symptom</th>
-<th>Real cause</th>
-<th>Fix</th>
+<th scope="col">Symptom</th>
+<th scope="col">Real cause</th>
+<th scope="col">Fix</th>
 </tr>
 </thead>
 <tbody>
@@ -170,10 +170,10 @@
 <ul><li>Single-camera 1080p lightweight work</li><li>One drive for everything</li><li>Using NAS as an on-set drive</li></ul>
 <h2 id="section-8">Test protocol: reproducible, no invented scores</h2>
 <p>Record 30 minutes at the project bitrate or copy a 100GB file and log real write speed and throttling. Do not trust the interface label: USB-C is not Thunderbolt, and a spinning drive cannot saturate 10GbE.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Continuous write</td><td>At least twice the project bitrate with no drop for 30 minutes</td><td>Full disk or large files</td></tr><tr><td>Capacity</td><td>Two copies still leave headroom on the worst shoot day</td><td>Project-day calculation</td></tr><tr><td>Interface</td><td>Actual copy speed meets the target</td><td>100GB Timing</td></tr><tr><td>Heat dissipation</td><td>Continuous work without overheating or throttling</td><td>30 minutes</td></tr><tr><td>Warranty</td><td>3–5 Years; drive replaceable and recoverable</td><td>Invoice/serial number</td></tr></tbody></table></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Check</th><th scope="col">Pass line</th><th scope="col">Reference/log</th></tr></thead><tbody><tr><td>Continuous write</td><td>At least twice the project bitrate with no drop for 30 minutes</td><td>Full disk or large files</td></tr><tr><td>Capacity</td><td>Two copies still leave headroom on the worst shoot day</td><td>Project-day calculation</td></tr><tr><td>Interface</td><td>Actual copy speed meets the target</td><td>100GB Timing</td></tr><tr><td>Heat dissipation</td><td>Continuous work without overheating or throttling</td><td>30 minutes</td></tr><tr><td>Warranty</td><td>3–5 Years; drive replaceable and recoverable</td><td>Invoice/serial number</td></tr></tbody></table></div></div>
 <h2 id="section-9">Price bands: total cost of ownership first</h2>
 <p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>2–4TB portable SSD + backup drive</td><td>Limited capacity/sustained write</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>4–8TB fast SSD + two backups</td><td>Interface and heat</td></tr><tr><td>Advanced</td><td>¥8,000–25,000</td><td>NAS/array + 10GbE + offsite</td><td>Ops and power</td></tr></tbody></table></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Tier</th><th scope="col">Reference</th><th scope="col">Includes</th><th scope="col">Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>2–4TB portable SSD + backup drive</td><td>Limited capacity/sustained write</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>4–8TB fast SSD + two backups</td><td>Interface and heat</td></tr><tr><td>Advanced</td><td>¥8,000–25,000</td><td>NAS/array + 10GbE + offsite</td><td>Ops and power</td></tr></tbody></table></div></div>
 <p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p>
 <h2 id="section-10">Alternatives and upgrades: do not add money on the wrong axis</h2>
 <ul><li>Two ordinary SSDs for double backup</li><li>Rent an on-set DIT</li><li>Existing drives + cloud backup</li></ul>
@@ -186,7 +186,7 @@
 <p>Most people treat storage as one drive, then lose the working disk with no backup or keep an archive too slow to use. Split three layers: working fast, backup independent, archive readable in ten years.</p>
 <ol><li>Working: SSD/RAID 0, capacity covers the current project, speed at least twice the project bitrate.</li><li>Backup: independent HDD/NAS, at least one offline copy.</li><li>Archive: LTO or cold drive, verifiable and restorable.</li><li>Name, checksum and retention for every layer.</li></ol>
 <h2 id="section-14">Eight comparisons: capacity, speed and redundancy cannot all win</h2>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Item</th><th>Pass line</th><th>Fits</th><th>Does not fit</th></tr></thead><tbody><tr><td>Working disk</td><td>Sustained write at twice project bitrate</td><td>Editing</td><td>Long archive</td></tr><tr><td>RAID 0</td><td>Two-drive speed with a separate backup</td><td>Working disk</td><td>Only copy</td></tr><tr><td>RAID 1/5</td><td>Rebuilds after one drive failure</td><td>Team share</td><td>Extreme writes</td></tr><tr><td>NAS</td><td>10GbE reaches about 500MB/s</td><td>Multi-user</td><td>Single mobile</td></tr><tr><td>Portable drive</td><td>Stable USB 10Gbps</td><td>On-set backup</td><td>Long cold archive</td></tr><tr><td>LTO</td><td>Offline, verifiable, long life</td><td>Archive</td><td>Frequent access</td></tr><tr><td>Cloud</td><td>Restore time acceptable</td><td>Off-site backup</td><td>Daily edit of large projects</td></tr><tr><td>Total cost</td><td>Working + backup + archive + restore drill</td><td>Every project</td><td>Price per TB only</td></tr></tbody></table></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Item</th><th scope="col">Pass line</th><th scope="col">Fits</th><th scope="col">Does not fit</th></tr></thead><tbody><tr><td>Working disk</td><td>Sustained write at twice project bitrate</td><td>Editing</td><td>Long archive</td></tr><tr><td>RAID 0</td><td>Two-drive speed with a separate backup</td><td>Working disk</td><td>Only copy</td></tr><tr><td>RAID 1/5</td><td>Rebuilds after one drive failure</td><td>Team share</td><td>Extreme writes</td></tr><tr><td>NAS</td><td>10GbE reaches about 500MB/s</td><td>Multi-user</td><td>Single mobile</td></tr><tr><td>Portable drive</td><td>Stable USB 10Gbps</td><td>On-set backup</td><td>Long cold archive</td></tr><tr><td>LTO</td><td>Offline, verifiable, long life</td><td>Archive</td><td>Frequent access</td></tr><tr><td>Cloud</td><td>Restore time acceptable</td><td>Off-site backup</td><td>Daily edit of large projects</td></tr><tr><td>Total cost</td><td>Working + backup + archive + restore drill</td><td>Every project</td><td>Price per TB only</td></tr></tbody></table></div></div>
 <h2 id="section-15">Test scope: sustained write and restore drill</h2>
 <p>Write for thirty minutes and log speed, temperature and dropout; restore a random file from backup and time it; compare checksums. Not measured: lab IOPS or long-term aging.</p>
 <h2 id="section-16">Continue: storage and backup hub</h2>
@@ -200,11 +200,11 @@
 <ol><li>Rent the target body and a common lens once; shoot a real project.</li><li>Confirm mount, adapter, autofocus and power.</li><li>Total the cards, batteries, monitor, storage and repair.</li><li>Keep 10% for surprises and consumables.</li><li>Buy the second lens after the first delivery.</li></ol>
 <h2 id="section-19">Add: failure cases</h2>
 <p>The most common storage error is treating RAID 0 as the only copy.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Move</th><th>Result</th><th>Replace with</th></tr></thead><tbody><tr><td>Keep the only footage on RAID 0</td><td>One drive failure loses the project</td><td>Independent backup</td></tr><tr><td>Test peak speed only</td><td>Sustained writes drop and the edit stalls</td><td>Thirty-minute write</td></tr><tr><td>Use a USB hub</td><td>Shared bandwidth halves speed</td><td>Connect directly</td></tr></tbody></table></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Move</th><th scope="col">Result</th><th scope="col">Replace with</th></tr></thead><tbody><tr><td>Keep the only footage on RAID 0</td><td>One drive failure loses the project</td><td>Independent backup</td></tr><tr><td>Test peak speed only</td><td>Sustained writes drop and the edit stalls</td><td>Thirty-minute write</td></tr><tr><td>Use a USB hub</td><td>Shared bandwidth halves speed</td><td>Connect directly</td></tr></tbody></table></div></div>
 <!-- P5_EXTRA2_START -->
 <h2 id="section-20">Add: pre-purchase checklist</h2>
 <p>Storage fails on the project day. Run a restore drill before buying.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Sustained write</td><td>Thirty minutes at twice project bitrate</td><td>Speed screenshot</td></tr><tr><td>Backup</td><td>At least one independent copy</td><td>Backup list</td></tr><tr><td>Restore</td><td>A random file restores</td><td>Restore timing</td></tr><tr><td>Checksum</td><td>Matches</td><td>Verification tool</td></tr></tbody></table></div></div>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Check</th><th scope="col">Pass line</th><th scope="col">Log</th></tr></thead><tbody><tr><td>Sustained write</td><td>Thirty minutes at twice project bitrate</td><td>Speed screenshot</td></tr><tr><td>Backup</td><td>At least one independent copy</td><td>Backup list</td></tr><tr><td>Restore</td><td>A random file restores</td><td>Restore timing</td></tr><tr><td>Checksum</td><td>Matches</td><td>Verification tool</td></tr></tbody></table></div></div>
 <!-- P5_EXTRA3_START -->
 <h2 id="section-21">One line for the set</h2>
 <p>The working disk may fail; the backup must not fail with it. That is the whole point of three layers.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
@@ -228,9 +228,13 @@
 <li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs">Blackmagic: URSA Mini Pro 12K Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Buying steps: bring footage, not spec sheets” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
-<div class="related"><a href="/article/buy-storage-cards/">Buying Camera Cards: VPG, Sustained Write, and Heat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/buy-timecode/">Buying Timecode: Drift, Sync, and Battery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+<div class="related"><a href="../../../en/article/buy-storage-cards/">Buying Camera Cards: VPG, Sustained Write, and Heat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/buy-timecode/">Buying Timecode: Drift, Sync, and Battery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-light-kit"><span class="mono">PREVIOUS</span>Buying a Light Kit: Soft Before Bright</a><a href="/article/buy-monitor"><span class="mono">NEXT</span>Buying a Monitor: Brightness, Gamut, and Latency</a></nav>
-  </div>
+  </div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/buy-light-kit/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/buy-monitor/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -242,5 +246,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

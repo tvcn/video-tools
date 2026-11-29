@@ -1242,3 +1242,17 @@ img{max-width:100%;height:auto}
 .fov-diagram ~ table td, .article-diagram ~ table td { min-width: 120px; padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .fov-diagram ~ table th, .article-diagram ~ table th { color: var(--accent); font: 700 10px/1.4 var(--mono, monospace); letter-spacing: .06em; }
 .fov-diagram ~ table caption, .article-diagram ~ table caption { padding: 10px 12px; color: var(--muted); text-align: left; font-size: 12px; }
+
+/* Article trust row and pager (2026-11-29) */
+.article-pager{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:32px 0 8px;padding:14px 0;border-top:1px solid var(--line);font-size:12px}
+.article-pager a{color:var(--accent);text-decoration:none}
+.article-pager a:hover{text-decoration:underline}
+.article-pager .pager-empty{color:var(--muted)}
+.article-pager .copy-link{padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 11px/1.2 var(--mono,monospace);cursor:pointer}
+.article-pager .copy-link:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Site filter chips on the library search page (2026-11-29) */
+.search-filters{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.search-filter{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:500 11px/1.2 var(--mono,monospace);cursor:pointer}
+.search-filter:hover{border-color:var(--accent);color:var(--accent)}
+.search-filter.is-active{border-color:var(--accent);color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}

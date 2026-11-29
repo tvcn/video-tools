@@ -77,9 +77,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入</th>
-<th>从哪里查</th>
-<th>常见错误</th>
+<th scope="col">输入</th>
+<th scope="col">从哪里查</th>
+<th scope="col">常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -119,9 +119,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>计算</th>
-<th>结果</th>
+<th scope="col">步骤</th>
+<th scope="col">计算</th>
+<th scope="col">结果</th>
 </tr>
 </thead>
 <tbody>
@@ -158,11 +158,11 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>实际焦距</th>
+<th scope="col">实际焦距</th>
 <th style="text-align: right;">水平视角</th>
 <th style="text-align: right;">3m 处覆盖宽度</th>
 <th style="text-align: right;">覆盖 6m 的最小距离</th>
-<th>现场判断</th>
+<th scope="col">现场判断</th>
 </tr>
 </thead>
 <tbody>
@@ -201,10 +201,10 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>不要先做</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">不要先做</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
@@ -248,16 +248,16 @@
 <li>在相机或监视器上检查：门框是否完整、主体是否保留、边缘是否可接受。</li>
 <li>把“公式覆盖宽度”和“实拍结果”写进记录表；偏差超过约 10% 时，检查裁切、传感器宽度和距离测量。</li>
 </ol>
-<div class="table-scroll"><table class="data-table spec-table"><caption>现场记录示例</caption><thead><tr><th>镜头/画幅</th><th>目标宽度</th><th>机位距离</th><th>公式覆盖</th><th>实拍结果</th></tr></thead><tbody><tr><td>35mm / 全画幅</td><td>6.00m</td><td>3.00m</td><td>3.09m</td><td>门框两侧被裁，与计算方向一致</td></tr><tr><td>35mm / 全画幅</td><td>6.00m</td><td>6.00m</td><td>6.17m</td><td>门框完整，主体偏小，可接受环境交代</td></tr></tbody></table></div></div>
+<div class="table-scroll"><table class="data-table spec-table"><caption>现场记录示例</caption><thead><tr><th scope="col">镜头/画幅</th><th scope="col">目标宽度</th><th scope="col">机位距离</th><th scope="col">公式覆盖</th><th scope="col">实拍结果</th></tr></thead><tbody><tr><td>35mm / 全画幅</td><td>6.00m</td><td>3.00m</td><td>3.09m</td><td>门框两侧被裁，与计算方向一致</td></tr><tr><td>35mm / 全画幅</td><td>6.00m</td><td>6.00m</td><td>6.17m</td><td>门框完整，主体偏小，可接受环境交代</td></tr></tbody></table></div></div>
 
 <p><a href="../../assets/templates/fov-framing-record.zh.md" download>下载 FOV 现场记录模板（Markdown）</a></p>
 <h2 id="section-10">常见失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现象</th>
-<th>真正原因</th>
-<th>修复动作</th>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
 </tr>
 </thead>
 <tbody>
@@ -302,7 +302,11 @@
 <h2 id="section-12">经验说明</h2>
 <p>经验说明：本页数值由公开的几何公式计算，使用标称传感器宽度，并非某一机型或镜头的实测结果。示例假设镜头无额外裁切、相机位于目标平面正前方、目标宽度为水平方向；实际拍摄可能受到畸变、呼吸效应、稳定器和录制模式影响，必须通过现场回放确认。本页不用于未列明画幅、极端近摄或影院母版判断。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/gimbal/">稳定器：平衡与步伐 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/gimbal-balance/">稳定器调平：开机前五分钟 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-    </div>
+    </div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/test-protocols/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/deep-storage-chain/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -314,5 +318,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

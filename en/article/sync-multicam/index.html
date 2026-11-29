@@ -51,21 +51,35 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Multicam Sync: Timecode and Clap</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Tutorial</p><h1>Multicam Sync: Timecode and Clap</h1><p class="article-deck">Sync timecode first, clap as backup; with both, the edit can cut confidently.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Decision table</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">Give multicam one shared event</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">Multi-camera sync: timecode first, clap as backup</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-12">Judge</a></li><li><a href="#section-13">Failures</a></li><li><a href="#section-14">Extend</a></li><li><a href="#section-15">Check</a></li><li><a href="#section-16">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Tutorial</p><h1>Multicam Sync: Timecode and Clap</h1><p class="article-deck">Sync timecode first, clap as backup; with both, the edit can cut confidently.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Without timecode, use a clap, a line or a flash seen by every camera. Align by audio waveform in the edit; do not drag by “looks close.”</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure data-media-id="sync-multicam-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/sync-multicam-en.svg" alt="Structure diagram for Multicam Sync: Timecode and Clap.">
+  <figcaption>Watch “Sync timecode, then clap once more.” and “Build a multicam clip in the edit.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">Start with the answer</h2>
+<p>Task：Match frame rate, shutter and audio sample rate before rolling.…</p>
+<p>Conclusion：Sync timecode first, clap as backup; with both, the edit can cut confidently.</p>
+<p><strong>Give multicam one shared event</strong></p>
+<p>Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync.</p>
 
-<h2 id="section-1">Start with the answer</h2>
-<p>Task: turn Multicam Sync: Timecode and Clap into one executable work judgement instead of staying at the level of specs or labels.</p>
-<p>Conclusion: Sync timecode first, clap as backup; with both, the edit can cut confidently. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
-<h2 id="section-2">Conditions</h2>
+<p><strong>Multi-camera sync: timecode first, clap as backup</strong></p>
+<p>The fear is “looks aligned but is two frames off.” Jam timecode if available; if not, clap on every camera. Align waveforms first, then trim frames.</p>
+<ol><li>Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline.</li><li>Clap three times, one second apart, on every camera. Align on the first clap in post.</li><li>After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift.</li></ol>
+<p>Acceptance: all cameras film a stopwatch, pause on the same frame; readings should match. If not, return to timecode or frame rate.</p>
+
+<h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -86,82 +100,90 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Worked example</h2>
-<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<p>Syncing once is not syncing forever. Long takes drift; re-sync every twenty to thirty minutes or use timecode.</p>
+
+<h2 id="section-4">Do this</h2>
+<p>Sync timecode and clap once more. Build a multicam clip and switch using the camera map.</p>
+
+<p>Multicam sync uses timecode first and a clap as backup; with both, the edit dares to cut.</p>
+<ol><li>Sync timecode, then clap once more.</li><li>Build a multicam clip in the edit.</li><li>Switch by the camera map, not memory.</li></ol>
+
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: Sync timecode first</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Step</th>
-<th>Operation</th>
-<th>Observable result</th>
+<th scope="col">Step</th>
+<th scope="col">Operation</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline</td>
-<td>The action can be restated and its basis identified</td>
+<td>All cameras share timecode with a clap backup.</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Clap three times, one second apart, on every camera. Align on the first clap in post</td>
-<td>The action can be restated and its basis identified</td>
+<td>A multicam clip exists with the correct camera count.</td>
 </tr>
 <tr>
 <td>3</td>
 <td>After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift</td>
-<td>The action can be restated and its basis identified</td>
+<td>Switching follows the camera map and every shot&#x27;s source is…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Decision table</h2>
+<h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Situation</th>
-<th>Preferred action</th>
-<th>Alternative</th>
-<th>Verification</th>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Scope of the claim is unclear</td>
-<td>Check the boundary against the source block</td>
-<td>Quote only what can be confirmed</td>
-<td>The scope of the claim is explicit</td>
+<td>Syncing once is not syncing forever.</td>
+<td>Sync timecode, then clap once more.</td>
+<td>Build a multicam clip in the edit.</td>
+<td>All cameras share timecode with a clap backup.</td>
 </tr>
 <tr>
-<td>Field conditions change</td>
-<td>Confirm gear and scene before analogy</td>
-<td>Move to a smaller observation point</td>
-<td>Another person can restate the phenomenon</td>
+<td>Do not rely on timecode alone; one camera off-code throws…</td>
+<td>Switch by the camera map, not memory.</td>
+<td>Check 1 is only staged (“All cameras share timecode with…</td>
+<td>A multicam clip exists with the correct camera count.</td>
 </tr>
 <tr>
-<td>Key check cannot be reproduced</td>
-<td>Recheck gear and scene, then retest</td>
-<td>Retest one setting lower</td>
-<td>The checklist passes item by item</td>
+<td>Sync timecode first</td>
+<td>Match frame rate, shutter and audio sample rate before rolling.…</td>
+<td>Do not rely on timecode alone; one camera off-code throws…</td>
+<td>Switching follows the camera map and every shot&#x27;s source is…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-5">Reusable output</h2>
+<h2 id="section-7">Failure and fix</h2>
+<p>Do not rely on timecode alone; one camera off-code throws the whole multicam group.</p>
+
+<p>Any one of these means stop and fix it before post:</p>
+<ul><li><strong>1.</strong> Check 1 is only staged (“All cameras share timecode with a clap backup”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A multicam clip exists with the correct camera…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on timecode alone; one camera off-code throws the whole multicam group.</li></ul>
+
+<h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/sync-multicam-record.en.md" download>Download the Multicam Sync: Timecode and Clap work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<section><h2 id="section-1">Give multicam one shared event</h2><p>Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync.</p><h2 id="section-2">Limits</h2><p>Syncing once is not syncing forever. Long takes drift; re-sync every twenty to thirty minutes or use timecode.</p><h2 id="section-3">Multi-camera sync: timecode first, clap as backup</h2>
-<p>The fear is “looks aligned but is two frames off.” Jam timecode if available; if not, clap on every camera. Align waveforms first, then trim frames.</p>
-<ol><li>Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline.</li><li>Clap three times, one second apart, on every camera. Align on the first clap in post.</li><li>After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift.</li></ol>
-<p>Acceptance: all cameras film a stopwatch, pause on the same frame; readings should match. If not, return to timecode or frame rate.</p></section>
-<section><h2 id="section-4">On set</h2><p>Sync timecode and clap once more. Build a multicam clip and switch using the camera map.</p></section>
-<section><h2 id="section-5">Do this</h2><p>Multicam sync uses timecode first and a clap as backup; with both, the edit dares to cut.</p><ol><li>Sync timecode, then clap once more.</li><li>Build a multicam clip in the edit.</li><li>Switch by the camera map, not memory.</li></ol></section>
-<section><h2 id="section-6">Avoid</h2><p>Do not rely on timecode alone; one camera off-code throws the whole multicam group.</p></section>
-<section><h2 id="section-12">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All cameras share timecode with a clap backup.</li><li><strong>2.</strong> A multicam clip exists with the correct camera count.</li><li><strong>3.</strong> Switching follows the camera map and every shot&#x27;s source is nameable.</li></ul></section>
-<section><h2 id="section-13">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All cameras share timecode with a clap backup”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A multicam clip exists with the correct camera…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on timecode alone; one camera off-code throws the whole multicam group.</li></ul></section>
-<section><h2 id="section-14">Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Sync timecode, then clap once more.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2 id="section-15">Check</h2>
-<ul><li>All cameras share timecode with a clap backup.</li><li>A multicam clip exists with the correct camera count.</li><li>Switching follows the camera map and every shot's source is nameable.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/sync-multicam-en.svg" alt="Editorial cover for Multicam Sync: Timecode and Clap" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/sync-multicam-steps.svg" alt="Structure diagram for Multicam Sync: Timecode and Clap." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Sync timecode, then clap once more.” and “Build a multicam clip in the edit.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
+<h2 id="section-9">Check</h2>
+<p>This page passes on three observable checks, not slogans:</p>
+<ul><li><strong>1.</strong> All cameras share timecode with a clap backup.</li><li><strong>2.</strong> A multicam clip exists with the correct camera count.</li><li><strong>3.</strong> Switching follows the camera map and every shot&#x27;s source is nameable.</li></ul>
 
+<ul><li>All cameras share timecode with a clap backup.</li><li>A multicam clip exists with the correct camera count.</li><li>Switching follows the camera map and every shot's source is nameable.</li></ul>
 
+<h2 id="section-10">Extend</h2>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Sync timecode, then clap once more.”. Record two numbers: what you need and what the gear actually gives.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -173,13 +195,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-16">References and further reading</h2>
+<h2 id="section-11">References and further reading</h2>
 <ul>
 <li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Multi-camera sync: timecode first, clap as backup” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216">IETF: RFC 8216 (HLS)</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give multicam one shared event” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
-<div class="related"><a href="/article/test-protocols/">Test Protocol Library: Ten Reproducible On-Set Tests <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/timecode/">Timecode: Sync Without Guessing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/test-protocols/">Test Protocol Library: Ten Reproducible On-Set Tests <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/timecode/">Timecode: Sync Without Guessing <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/proxy-create/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/subtitle-srt/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -191,5 +217,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

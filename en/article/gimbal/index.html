@@ -51,18 +51,33 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Gimbal: Balance Before Power</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Gimbal: Balance Before Power</h1><p class="article-deck">Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.</p><div class="article-meta"><span>5 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Conditions</a></li><li><a href="#section-2">Worked example</a></li><li><a href="#section-3">Decision table</a></li><li><a href="#section-4">Failure and fix</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">What to compare first</a></li><li><a href="#section-3">On set</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Avoid</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">What this page does not solve</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Gimbal: Balance Before Power</h1><p class="article-deck">Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.</p><div class="article-meta"><span>5 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
 
 <article class="article-body"><p>For locked-off shots, long lenses or repeatable motion, a tripod and slider beat a gimbal. Do not trade “can walk” for “can hold.”</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure data-media-id="gimbal-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/gimbal-en.svg" alt="Structure diagram for Gimbal: Balance Before Power.">
+  <figcaption>Watch “Balance all three axes and listen for motor” and “Walk a ten-meter straight line.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">Start with the answer</h2>
+<p>Task：This page compares the capability and key parameters of “Gimbal…</p>
+<p>Conclusion：Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.</p>
+<p><strong>What to compare first</strong></p>
+<ul><li><strong>Payload and balance:</strong> calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance.</li><li><strong>Axis locks and plate:</strong> three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing.</li><li><strong>Follow and latency:</strong> check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject.</li></ul>
 
-<h2 id="section-1">Conditions</h2>
+<p><strong>What this page does not solve</strong></p>
+<p>This page compares the capability and key parameters of “Gimbal: Balance Before Power”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+
+<h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -83,72 +98,80 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-2">Worked example</h2>
-<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<h2 id="section-4">Do this</h2>
+<p>Balance all three axes and listen for motor noise. Walk ten meters straight and check for vertical bounce.</p>
+
+<p>A gimbal must be balanced before power-on; motors constantly correcting imbalance cause shake and drain battery.</p>
+<ol><li>Balance all three axes and listen for motor noise at power-on.</li><li>Walk a ten-meter straight line.</li><li>Play back and check vertical bounce.</li></ol>
+
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: Balance the gimbal before powering up;</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Step</th>
-<th>Operation</th>
-<th>Observable result</th>
+<th scope="col">Step</th>
+<th scope="col">Operation</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>Payload and balance: calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance</td>
-<td>The action can be restated and its basis identified</td>
+<td>Three axes balance and motors do not hum constantly at…</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Axis locks and plate: three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing</td>
-<td>The action can be restated and its basis identified</td>
+<td>A ten-meter walk shows no vertical bounce.</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Follow and latency: check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject</td>
-<td>The action can be restated and its basis identified</td>
+<td>Footage exists before and after balancing for comparison.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Decision table</h2>
+<h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Situation</th>
-<th>Preferred action</th>
-<th>Alternative</th>
-<th>Verification</th>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Scope of the claim is unclear</td>
-<td>Check the boundary against the source block</td>
-<td>Quote only what can be confirmed</td>
-<td>The scope of the claim is explicit</td>
+<td>This page solves one concrete problem and does not replace…</td>
+<td>Balance all three axes and listen for motor noise at…</td>
+<td>Walk a ten-meter straight line.</td>
+<td>Three axes balance and motors do not hum constantly at…</td>
 </tr>
 <tr>
-<td>Field conditions change</td>
-<td>Confirm gear and scene before analogy</td>
-<td>Move to a smaller observation point</td>
-<td>Another person can restate the phenomenon</td>
+<td>Do not let motors correct imbalance; constant effort makes the…</td>
+<td>Play back and check vertical bounce.</td>
+<td>Do not let motors correct imbalance; constant effort makes the…</td>
+<td>A ten-meter walk shows no vertical bounce.</td>
 </tr>
 <tr>
-<td>Key check cannot be reproduced</td>
-<td>Recheck gear and scene, then retest</td>
-<td>Retest one setting lower</td>
-<td>The checklist passes item by item</td>
+<td>Balance the gimbal before powering up;</td>
+<td>This page compares the capability and key parameters of “Gimbal…</td>
+<td>Do not let motors correct imbalance; constant effort makes the…</td>
+<td>Footage exists before and after balancing for comparison.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Failure and fix</h2>
+<h2 id="section-7">Failure and fix</h2>
+<p>Do not let motors correct imbalance; constant effort makes the image shakier.</p>
+
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Symptom</th>
-<th>Real cause</th>
-<th>Fix</th>
+<th scope="col">Symptom</th>
+<th scope="col">Real cause</th>
+<th scope="col">Fix</th>
 </tr>
 </thead>
 <tbody>
@@ -169,14 +192,10 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-5">Reusable output</h2>
+<h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/gimbal-record.en.md" download>Download the Gimbal: Balance Before Power work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<section><h2 id="section-1">What to compare first</h2><ul><li><strong>Payload and balance:</strong> calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance.</li><li><strong>Axis locks and plate:</strong> three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing.</li><li><strong>Follow and latency:</strong> check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject.</li></ul></section>
-<section><h2 id="section-3">On set</h2><p>Balance all three axes and listen for motor noise. Walk ten meters straight and check for vertical bounce.</p></section>
-<section><h2 id="section-4">Do this</h2><p>A gimbal must be balanced before power-on; motors constantly correcting imbalance cause shake and drain battery.</p><ol><li>Balance all three axes and listen for motor noise at power-on.</li><li>Walk a ten-meter straight line.</li><li>Play back and check vertical bounce.</li></ol></section>
-<section><h2 id="section-5">Avoid</h2><p>Do not let motors correct imbalance; constant effort makes the image shakier.</p></section>
-<h2 id="section-10">Check</h2>
+<h2 id="section-9">Check</h2>
 <ul><li>Three axes balance and motors do not hum constantly at power-on.</li><li>A ten-meter walk shows no vertical bounce.</li><li>Footage exists before and after balancing for comparison.</li></ul>
 
 <blockquote>
@@ -184,9 +203,7 @@
 </blockquote>
 <!-- INTENT_SCOPE -->
 
-<section><h2 id="section-11">What this page does not solve</h2><p>This page compares the capability and key parameters of “Gimbal: Balance Before Power”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p></section><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/gimbal-en.svg" alt="Editorial cover for Gimbal: Balance Before Power" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / TOOLS</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/gimbal-steps.svg" alt="Structure diagram for Gimbal: Balance Before Power." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Balance all three axes and listen for motor” and “Walk a ten-meter straight line.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
-
-
+<!-- INTENT_SCOPE --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -199,10 +216,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-12">Experience note</h2>
+<h2 id="section-10">Experience note</h2>
 <p>Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Gimbal: Balance Before Power”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
-<div class="related"><a href="/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/handheld-brace/">Handheld Brace: Three Contact Points <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/handheld-brace/">Handheld Brace: Three Contact Points <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/fluid-head/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/slider/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -214,5 +235,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

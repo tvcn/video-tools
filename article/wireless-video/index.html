@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>无线图传：延迟与干扰</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>无线图传：延迟与干扰</h1><p class="article-deck">无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">执行步骤</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-1">选型先看什么</a></li><li><a href="#section-3">现场</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">别踩</a></li><li><a href="#section-14">验收</a></li><li><a href="#section-15">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>无线图传：延迟与干扰</h1><p class="article-deck">无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
 
 <article class="article-body"><p>关键直播、长距离或强干扰环境，优先有线或本地录制；无线图传是便利，不是可靠性保证。</p>
 <!-- DIAGRAM_START -->
@@ -63,15 +63,25 @@
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：把「无线图传：延迟与干扰」转成一次可执行的工作判断，而不是停留在参数或名词。</p>
-<p>结论：无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。 先确认它解决了什么问题，再按步骤复现一次，最后用验收清单判断是否可用。</p>
+<p>任务：按顺序做，每一步都留下可复核的记录</p>
+<p>结论：无线图传先测延迟和干扰，再决定给导演还是给跟焦；信号断了，现场就会停。</p>
+<p><strong>执行步骤</strong></p>
+<ol>
+<li>在拍摄点走一圈，测延迟和断点</li>
+<li>给导演的信号和跟焦的信号分开</li>
+<li>断点位置记下来，加天线或换频段</li>
+</ol>
+<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
+<p><strong>选型先看什么</strong></p>
+<ul><li><strong>延迟：</strong>确认端到端延迟，不看“低延迟”广告；跟焦和直播对延迟要求不同。</li><li><strong>频段与干扰：</strong>确认可用频段、自动跳频和天线；现场 Wi-Fi 和人群会挤占。</li><li><strong>供电与备份：</strong>发射端和接收端都要能热插拔电池；没有有线备份，不要用于关键直播。</li></ul>
+
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入/条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -92,38 +102,36 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">执行步骤</h2>
-<ol>
-<li>在拍摄点走一圈，测延迟和断点</li>
-<li>给导演的信号和跟焦的信号分开</li>
-<li>断点位置记下来，加天线或换频段</li>
-</ol>
-<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
+<h2 id="section-4">怎么做</h2>
+<p>在拍摄点走一圈，测延迟和断点；给导演的信号和跟焦的信号分开，别共用。</p>
+
+<ol><li>在拍摄点走一圈，测延迟和断点。</li><li>给导演的信号和跟焦的信号分开。</li><li>断点位置记下来，加天线或换频段。</li></ol>
+
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。</p>
+<p>条件：无线图传先测延迟和干扰</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>操作</th>
-<th>可观察结果</th>
+<th scope="col">步骤</th>
+<th scope="col">操作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>在拍摄点走一圈，测延迟和断点</td>
-<td>能复述动作并指出判断依据</td>
+<td>[ ] 走遍拍摄点，延迟和断点有记录</td>
 </tr>
 <tr>
 <td>2</td>
 <td>给导演的信号和跟焦的信号分开</td>
-<td>能复述动作并指出判断依据</td>
+<td>[ ] 导演监看和跟焦监看是两路独立信号</td>
 </tr>
 <tr>
 <td>3</td>
 <td>断点位置记下来，加天线或换频段</td>
-<td>能复述动作并指出判断依据</td>
+<td>[ ] 断点位置有应对，比如加天线或换频段</td>
 </tr>
 </tbody>
 </table></div>
@@ -131,40 +139,42 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>回到来源块核对适用边界</td>
-<td>只引用可确认的部分</td>
-<td>能说出结论的适用范围</td>
+<td>在拍摄点走一圈，测延迟和断点。</td>
+<td>给导演的信号和跟焦的信号分开。</td>
+<td>[ ] 走遍拍摄点，延迟和断点有记录</td>
 </tr>
 <tr>
-<td>别让导演和跟焦共用一路图传；一断，两个人都停</td>
-<td>停止类比，先确认设备与场景</td>
-<td>换一个更小的观察点</td>
-<td>现象可以被第二个人复述</td>
+<td>别让导演和跟焦共用一路图传；一断，两个人都停。</td>
+<td>断点位置记下来，加天线或换频段。</td>
+<td>别让导演和跟焦共用一路图传；一断，两个人都停。</td>
+<td>[ ] 导演监看和跟焦监看是两路独立信号</td>
 </tr>
 <tr>
-<td>在拍摄点走一圈，测延迟和断点 不成立</td>
-<td>先做 给导演的信号和跟焦的信号分开</td>
-<td>降低一档配置重测</td>
-<td>验收清单逐条通过</td>
+<td>无线图传先测延迟和干扰</td>
+<td>按顺序做，每一步都留下可复核的记录</td>
+<td>别让导演和跟焦共用一路图传；一断，两个人都停。</td>
+<td>[ ] 断点位置有应对，比如加天线或换频段</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
+<p>别让导演和跟焦共用一路图传；一断，两个人都停。</p>
+
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现象</th>
-<th>真正原因</th>
-<th>修复动作</th>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
 </tr>
 </thead>
 <tbody>
@@ -185,21 +195,16 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">验收清单</h2>
+<h2 id="section-8">可复用产出</h2>
+<p><a href="../../assets/templates/wireless-video-record.zh.md" download>下载无线图传：延迟与干扰工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-9">验收</h2>
 <ul>
 <li>[ ] 走遍拍摄点，延迟和断点有记录</li>
 <li>[ ] 导演监看和跟焦监看是两路独立信号</li>
 <li>[ ] 断点位置有应对，比如加天线或换频段</li>
 <li>[ ] 来源边界与适用条件已写明</li>
 </ul>
-<h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/wireless-video-record.zh.md" download>下载无线图传：延迟与干扰工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<section><h2 id="section-1">选型先看什么</h2><ul><li><strong>延迟：</strong>确认端到端延迟，不看“低延迟”广告；跟焦和直播对延迟要求不同。</li><li><strong>频段与干扰：</strong>确认可用频段、自动跳频和天线；现场 Wi-Fi 和人群会挤占。</li><li><strong>供电与备份：</strong>发射端和接收端都要能热插拔电池；没有有线备份，不要用于关键直播。</li></ul></section>
-<section><h2 id="section-3">现场</h2><p>在拍摄点走一圈，测延迟和断点；给导演的信号和跟焦的信号分开，别共用。</p></section>
-<section><h2 id="section-4">怎么做</h2><ol><li>在拍摄点走一圈，测延迟和断点。</li><li>给导演的信号和跟焦的信号分开。</li><li>断点位置记下来，加天线或换频段。</li></ol></section>
-<section><h2 id="section-5">别踩</h2><p>别让导演和跟焦共用一路图传；一断，两个人都停。</p></section>
-<h2 id="section-14">验收</h2>
 <ul><li>走遍拍摄点，延迟和断点有记录。</li><li>导演监看和跟焦监看是两路独立信号。</li><li>断点位置有应对，比如加天线或换频段。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
@@ -212,10 +217,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-15">经验说明</h2>
+<h2 id="section-10">经验说明</h2>
 <p>经验说明：本页来自 7 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「无线图传：延迟与干扰」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
 <div class="related"><a href="/article/zoom-lens/">变焦镜头：方便与画质 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/ai-audio-tool/">AI 音频工具：授权与音质 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹：藏麦与备份 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/field-monitor/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/video-assist/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -227,5 +236,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>
