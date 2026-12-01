@@ -1,5 +1,11 @@
 # Depth-of-Field and Blocking Record
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Use one unit: s = 3m × 1000 | Use one unit: s = 3m × 1000 | s = 3000mm |
+
 ## Project and setup
 
 | Item | Entry |

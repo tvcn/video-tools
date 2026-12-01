@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
       <div class="breadcrumbs"><a href="../../">TVCN</a><span>/</span><a href="../../articles/">全部文章</a></div>
-      <header class="article-hero"><p class="eyebrow">CALC / FOV</p><h1>镜头视角计算器：焦距、画幅与水平视角</h1><p class="article-deck">输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。</p><div class="article-meta"><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">FOV 与机位距离计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">公式</a></li><li><a href="#section-6">换算例子：6 米场景要退多远</a></li><li><a href="#section-7">输入输出决策表</a></li><li><a href="#section-8">怎么选：空间不够时先改哪一个</a></li><li><a href="#section-9">实拍校验：用门框量视角</a></li><li><a href="#section-10">常见失败与修复</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
+      <header class="article-hero"><p class="eyebrow">CALC / FOV</p><h1>镜头视角计算器：焦距、画幅与水平视角</h1><p class="article-deck">输入传感器宽度、焦距、目标宽度和机位距离，算出水平视角、当前覆盖宽度与最小机位距离；附完整案例、决策表和可下载记录模板。</p><div class="article-meta"><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">FOV 与机位距离计算器</a></li><li><a href="#section-4">适用条件</a></li><li><a href="#section-5">公式</a></li><li><a href="#section-6">完整算例：6 米场景要退多远</a></li><li><a href="#section-7">输入输出决策表</a></li><li><a href="#section-8">怎么选：空间不够时先改哪一个</a></li><li><a href="#section-9">实拍校验：用门框量视角</a></li><li><a href="#section-10">常见失败与修复</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
       <section class="article-body"><!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="fov-diagram" data-media-id="fov-framing-plot" data-image-nature="editorial-illustration">
@@ -114,7 +114,7 @@
 <p>覆盖目标宽度所需的最小机位距离：</p>
 <p><strong>d ≥ W ÷ (2 × tan(θ ÷ 2))</strong></p>
 <p>其中 w 是传感器宽度，f 是实际焦距，二者使用相同单位；θ 是水平视角；d 是机位距离；C 是覆盖宽度；W 是目标宽度。距离与宽度使用相同单位。公式不考虑畸变、呼吸效应和机身裁切。</p>
-<h2 id="section-6">换算例子：6 米场景要退多远</h2>
+<h2 id="section-6">完整算例：6 米场景要退多远</h2>
 <p>条件：全画幅传感器宽 36mm，镜头 35mm，目标门框宽 6m，当前机位距离 3m。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -152,6 +152,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：全画幅 36mm、35mm 镜头在 3 米处只覆盖 3.09 米，6 米门框要退到 5.83 米，再留 5% 余量，实拍核对门框是否完整。</p>
 <p>结论：3m 机位少了约 2.91m 的覆盖宽度，不能完整拍下 6m 门框。优先后退到约 5.83m 并留 5%–10% 余量；如果后退会撞墙或改变透视，再考虑 24mm、竖幅或改变构图。</p>
 <h2 id="section-7">输入输出决策表</h2>
 <p>以下均按标称全画幅宽 36mm、目标宽 6m、机位距离 3m 计算。</p>
@@ -299,13 +300,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-no-coverage/">镜头不够剪</a>，下游读 <a href="https://shoot.tvcn.org/article/lens-distance/">焦距：先决定观众站多远</a>，横向读 <a href="https://tools.tvcn.org/article/speedbooster/">增光减焦：画幅与光圈</a>。</p>
 <h2 id="section-12">经验说明</h2>
 <p>经验说明：本页数值由公开的几何公式计算，使用标称传感器宽度，并非某一机型或镜头的实测结果。示例假设镜头无额外裁切、相机位于目标平面正前方、目标宽度为水平方向；实际拍摄可能受到畸变、呼吸效应、稳定器和录制模式影响，必须通过现场回放确认。本页不用于未列明画幅、极端近摄或影院母版判断。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/gimbal/">稳定器：平衡与步伐 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/gimbal-balance/">稳定器调平：开机前五分钟 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/test-protocols/">← 上一篇</a>
+    <a href="../../article/follow-focus-practice/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-storage-chain/">下一篇 →</a>
+    <a href="../../article/gimbal/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

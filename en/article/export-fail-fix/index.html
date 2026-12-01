@@ -51,20 +51,20 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Export Failure Fix: Codec, Disk, Permission</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Buying &amp; fixes</p><h1>Export Failure Fix: Codec, Disk, Permission</h1><p class="article-deck">Check codec, disk space, and permissions; only then rebuild the project.</p><div class="article-meta"><span>2 min quick read + 10 min deep read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Buying &amp; fixes</p><h1>Export Failure Fix: Codec, Disk, Permission</h1><p class="article-deck">Check codec, disk space, and permissions; only then rebuild the project.</p><div class="article-meta"><span>2 min quick read + 11 min deep read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Check in order: bad frames or offline media, disk space, codec support, special characters in the filename, hardware acceleration. Change one variable and log the result.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="export-fail-fix-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/export-fail-fix-en.svg" alt="Structure diagram for Export Failure Fix: Codec, Disk, Permission.">
-  <figcaption>Watch “Read the exact error and note the time” and “Failure at the start points to codec, path,”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Read the exact error and note the time" and "Failure at the start points to codec, path,"; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Copy the project, export to a local disk with a…</p>
-<p>Conclusion：Check codec, disk space, and permissions; only then rebuild the project.</p>
+<p>Task:Copy the project, export to a local disk with a short filename</p>
+<p>Conclusion:Check codec, disk space, and permissions; only then rebuild the project.</p>
 <p><strong>Find the failing step before reinstalling</strong></p>
 <p>Copy the project, export to a local disk with a short filename. If it passes, the issue is path or permission, not the project.</p>
 
@@ -80,12 +80,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Check the codec, disk space, pe…</td>
+<td>Summary and field note: Check the codec, disk space, permissions, and fonts</td>
 <td>A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Read the exact error and no…</td>
+<td>Field practice: Read the exact error and note the time and percentage where it fails</td>
 <td>Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries</td>
 </tr>
 <tr>
@@ -104,33 +104,45 @@
 <ol><li>Read the exact error and note the time and percentage where it fails.</li><li>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</li><li>Use a short English path, keep twice the space, and export in sections.</li></ol>
 
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Check codec</p>
+<p>Conditions: a TVCN-authored composite drill, not a client case or lab test. Take 1 project whose export fails, check 5 categories, codec, disk, permission, media and font, changing 1 item at a time; log the failure time and percentage.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Read the exact error and note the time and percentage where it fails</td>
-<td>The exact error and failure point are recorded.</td>
+<td>Read the raw error and log 2 items, the failure time and percentage</td>
+<td>The error text and 2 locating records are recorded</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts</td>
-<td>Codec, path, permissions, media, and fonts were checked as categories.</td>
+<td>If it fails at the start check 3 items in 1 round, codec, path and permission; at a fixed point check 2 items, media and font</td>
+<td>All 5 categories checked once with 1 verdict</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Use a short English path, keep twice the space, and export in sections</td>
-<td>A short English path, twice the space, and sectioned export…</td>
+<td>Switch to a short English path, leave 2 times the space, export in 2 segments</td>
+<td>Path, space and segments are each tried once</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Change 1 item at a time and export 1 version each</td>
+<td>Each item has 1 pass or 1 fail record across 2 checks</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rebuild the project once only after all 5 checks are excluded</td>
+<td>Export succeeds in 2 passes, or 1 cause is found in 2 tests</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if changing path and codec together in step 2 fixes it, you cannot tell which 1 worked; revert to the original, change 1 item at a time and export 1 version again until 1 cause is isolated across 2 checks, not "we tried everything".</p>
+<p>Final decision: a successful export is not a correct file; exclude the 5 types one at a time in 5 checks and isolate a single cause, then rebuild the project only after all 5 are ruled out.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -144,21 +156,21 @@
 <tbody>
 <tr>
 <td>A successful export is not a correct file.</td>
-<td>Read the exact error and note the time and percentage…</td>
-<td>Failure at the start points to codec, path, or permissions…</td>
+<td>Read the exact error and note the time and percentage where it fails</td>
+<td>Failure at the start points to codec, path, or permissions: do not write to the system root or a company share without write access</td>
 <td>The exact error and failure point are recorded.</td>
 </tr>
 <tr>
-<td>Do not reinstall the software on the first failure; locate…</td>
-<td>Use a short English path, keep twice the space, and…</td>
-<td>Check 1 is only staged (“The exact error and failure…</td>
+<td>Do not reinstall the software on the first failure; locate the variable first</td>
+<td>Use a short English path, keep twice the space, and export in sections</td>
+<td>Check 1 is only staged ("The exact error and failure point are recorded")</td>
 <td>Codec, path, permissions, media, and fonts were checked as categories.</td>
 </tr>
 <tr>
 <td>Check codec</td>
-<td>Copy the project, export to a local disk with a…</td>
-<td>Do not reinstall the software on the first failure; locate…</td>
-<td>A short English path, twice the space, and sectioned export…</td>
+<td>Copy the project, export to a local disk with a short filename</td>
+<td>Do not reinstall the software on the first failure; locate the variable first</td>
+<td>A short English path, twice the space, and sectioned export were tested</td>
 </tr>
 </tbody>
 </table></div>
@@ -167,7 +179,7 @@
 <aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts wer…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("The exact error and failure point are recorded"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Codec, path, permissions, media, and fonts were checked as categories"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/export-fail-fix-record.en.md" download>Download the Export Failure Fix: Codec, Disk, Permission work record (Markdown)</a></p>
@@ -179,13 +191,13 @@
 <ul><li>The exact error and failure point are recorded.</li><li>Codec, path, permissions, media, and fonts were checked as categories.</li><li>A short English path, twice the space, and sectioned export were tested.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Read the exact error and note the time”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Read the exact error and note the time". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 <h2 id="section-11">Deep dive</h2>
 <p><strong>About 7 minutes.</strong> A failed export is not broken software. One variable does not match. Classify first, eliminate one by one; reinstalling is always the last step.</p>
 <h3>Classify: codec, disk, permission, media, resources</h3>
-<p>Read the error, not just “export failed.” Unsupported codec, no disk space, no write permission, corrupted media, exhausted memory or GPU: five categories, five fixes. First decide whether it fails at the start or at a specific point.</p>
+<p>Read the error, not just "export failed." Unsupported codec, no disk space, no write permission, corrupted media, exhausted memory or GPU: five categories, five fixes. First decide whether it fails at the start or at a specific point.</p>
 <p>Failure at the start usually means codec settings, output path, or permission. Failure at a fixed time usually means one frame of media, a transition, or a font. Failure at 99% usually means disk space, a file-size limit, or container issue. Note the failure time; it is more useful than pressing retry.</p>
 <h3>Codec and media: transcode to something editable</h3>
 <p>Variable-frame-rate phone footage, screen recordings, alpha animation, and HDR clips can crash an export at one frame. Transcode to constant-frame-rate ProRes or DNxHR intermediates and replace the clips on the timeline; do not keep changing settings on the original.</p>
@@ -204,7 +216,7 @@
 <p>Prevention is cheaper than repair: export a ten-second test at the start to confirm codec, path, fonts, and audio; split long films; leave half a day for export before delivery. The expensive part is not rerunning; it is discovering the failure two hours before deadline.</p>
 <h3>Ten export-failure checks</h3>
 <ul><li>Read the full error text</li><li>Record the failure time</li><li>Start failure: check codec and path</li><li>Fixed-time failure: check media and fonts</li><li>99% failure: check disk and file limit</li><li>Transcode variable frame rate to constant</li><li>Leave twice the estimated space</li><li>Short English path, pause cloud sync</li><li>Change one setting at a time</li><li>Split export to locate the bad section</li></ul>
-<p>Export troubleshooting does not end at “it passed this time.” It ends at “I know why it will pass next time.”</p>
+<p>Export troubleshooting does not end at "it passed this time." It ends at "I know why it will pass next time."</p>
 <!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
@@ -217,16 +229,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://context.tvcn.org/en/article/data-security/">Data Security: Client Privacy and Leaks</a> upstream, <a href="https://shoot.tvcn.org/en/article/live-encoding/">Live Encoding: Bitrate, Uplink, Backup</a> downstream and <a href="https://tools.tvcn.org/en/article/audio-noise-fix/">Audio Noise Fix: Start With the Room</a> sideways.</p>
 <h2 id="section-12">References and further reading</h2>
 <ul>
-<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Find the failing step before reinstalling” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the failing step before reinstalling" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/export-h264/">H.264 Export: Bitrate and Compatibility <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/export-prores/">ProRes Export: Archive and Delivery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/audio-noise-fix/">← Previous</a>
+    <a href="../../../en/article/dual-system-sync/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/budget-quote/">Next →</a>
+    <a href="../../../en/article/export-h264/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -2,6 +2,12 @@
 
 Use: record the signal chain, reference images, subject waveform, vector observations, fixes and recorded-file rechecks. Duplicate and complete one row per shot or significant setting change. Example readings explain the method; they are not measurements from any model.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Send a known gray-step reference and record model, format, range and LUT state | Send a known gray-step reference and record model, format, range and LUT state | Black is about 0 IRE and white about 100 IRE, so chain range agrees |
+
 ## Task
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mic head up, not under a button or zipper. Test sweaters and scarves for rustle first | Mic head up, not under a button or zipper. Test sweaters and scarves for rustle first | The lav tries collar then hair with positions logged. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 Use: keep project hard conditions, system cost, candidate specifications and actual tests in one record. Copy one per candidate system and add a record when format, lens, temperature or test duration changes instead of overwriting earlier results. The template presumes no brand, price or performance conclusion.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Make delivery, 90-minute recording, six-hour volume and two-hour handheld work hard… | Make delivery, 90-minute recording, six-hour volume and two-hour handheld work hard… | A candidate advances only after passing all of them |
+
 ## Project hard conditions
 
 | Condition | Must or prefer | Target | Confirmation source | If unmet |

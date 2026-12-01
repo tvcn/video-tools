@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>SRT 字幕：编码、时间轴、标点</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 教程</p><h1>SRT 字幕：编码、时间轴、标点</h1><p class="article-deck">SRT 字幕先保 UTF-8 编码、时间轴和标点；编码错了，平台会显示乱码。</p><div class="article-meta"><span>6 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-23</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 教程</p><h1>SRT 字幕：编码、时间轴、标点</h1><p class="article-deck">SRT 字幕先保 UTF-8 编码、时间轴和标点；编码错了，平台会显示乱码。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-23</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>别用 ANSI 存中文 SRT；到平台上全是问号。</p>
 <!-- DIAGRAM_START -->
@@ -85,8 +85,8 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：存 UTF-8，时间轴精确到毫秒；每条不超过 2 行、每行 1…</td>
-<td>本页只解决「SRT 字幕：编码、时间轴、标点」这一个问题；不替代 多机位同步：时间码与手动、测试协议库：十项现场可复现测试、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 ## 参考与延伸阅读 - [S68] <a href="https://www.w3.org/TR/webvtt1/">W3C：WebVTT</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 - [S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube：上传编码建议</a> — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试</td>
+<td>摘要与现场说明：存 UTF-8，时间轴精确到毫秒；每条不超过 2 行、每行 16 字</td>
+<td>本页只解决「SRT 字幕：编码、时间轴、标点」这一个问题；不替代 多机位同步：时间码与手动、测试协议库：十项现场可复现测试、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</td>
 </tr>
 <tr>
 <td>现场条件</td>
@@ -111,6 +111,7 @@
 
 <h2 id="section-5">完整例子</h2>
 <p>代入本页对象复现一次：存 UTF-8。</p>
+<p>复算：字幕存 UTF-8，1 帧对齐画面，检查 3 条字幕的时间码，用 30 秒素材在 5 分钟内回放核对。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -174,6 +175,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-subtitle-bad/">字幕难读</a>，下游读 <a href="https://formats.tvcn.org/article/music-video-structure/">MV 结构：歌是时间轴</a>，横向读 <a href="https://tools.tvcn.org/article/sync-multicam/">多机位同步：时间码与手动</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C：WebVTT</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -181,9 +183,9 @@
 </ul></aside>
 <div class="related"><a href="/article/sync-multicam/">多机位同步：时间码与手动 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/test-protocols/">测试协议库：十项现场可复现测试 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/sync-multicam/">← 上一篇</a>
+    <a href="../../article/subtitle-cps/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/export-h264/">下一篇 →</a>
+    <a href="../../article/sync-multicam/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

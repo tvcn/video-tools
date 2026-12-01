@@ -2,6 +2,12 @@
 
 Use: copy this template for each project. Define the total basis first, then replace starting shares with real quotes. Keep the basis for every amount; add a row for each quote change instead of overwriting the earlier record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 20,000 × 50% / 25% / 15% / 10% | 20,000 × 50% / 25% / 15% / 10% | Shoot 10,000; post 5,000; gear and location 3,000; contingency 2,000 |
+
 ## Project and total basis
 
 | Item | Entry |

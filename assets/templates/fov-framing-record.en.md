@@ -2,6 +2,12 @@
 
 Use: record lens, frame, target width, camera distance, calculated coverage and photographed deviation. Duplicate the file and keep one sheet per setup.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Find the ratio | 1. Find the ratio | 36 ÷ (2 × 35) |
+
 ## Formulas
 
 - Horizontal field of view θ = 2 × arctan(w ÷ (2f)) × 180 ÷ π

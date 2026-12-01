@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>DaVinci Nodes: Nodes Are Not Filters</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>DaVinci Nodes: Nodes Are Not Filters</h1><p class="article-deck">Nodes are not filter stacks; one node does one job, and disabling it reveals its effect.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>DaVinci Nodes: Nodes Are Not Filters</h1><p class="article-deck">Nodes are not filter stacks; one node does one job, and disabling it reveals its effect.</p><div class="article-meta"><span>10 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why one node does one job</a></li><li><a href="#section-9">Why order matters: balance, then style, local last</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Boundaries</a></li><li><a href="#section-13">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>If the problem is camera white balance, exposure or lighting, more nodes only make it dirtier. Go back to the source before grading.</p>
+<article class="article-body"><p>Nodes are not filter stacks; one node does one job, and disabling it reveals what it did. A node's value is not in how many you add but in which one you can turn off to locate a problem. If the fault came from the camera side — white balance, exposure or lighting — more nodes only make it dirtier: go back to the footage before grading. This page uses five clearly named nodes as a backbone and shows how to toggle each one to verify its role, instead of stacking twenty and losing track of which to disable.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="davinci-node-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/davinci-node-en.svg" alt="Structure diagram for DaVinci Nodes: Nodes Are Not Filters.">
-  <figcaption>Watch “Build five nodes: exposure, white balance, contrast, look,” and “Toggle each node and watch the change.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Build five nodes: exposure, white balance, contrast, look," and "Toggle each node and watch the change."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-lighting-safety-en.svg" width="1280" height="720" alt="Comparison diagram of DaVinci Nodes: Nodes Are Not Filters and Lighting Safety: Power, Heat, Falls, Load.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-lighting-safety/">Lighting Safety: Power, Heat, Falls, Load</a>: check whether Four lighting safety calculations Structure diagram: follow the , then verify Nodes are not filter stacks here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：This page compares the capability and key parameters of “DaVinci…</p>
-<p>Conclusion：Nodes are not filter stacks; one node does one job, and disabling it reveals its effect.</p>
-<p><strong>Basic node order</strong></p>
-<ul><li><strong>Balance then style:</strong> primary correction first, LUT and look later; reversing the order locks a cast into the LUT.</li><li><strong>Local last:</strong> windows, tracking and local grades come after the global grade; local first breaks the overall relationship.</li><li><strong>Cache and versions:</strong> more nodes cost performance; name key versions, do not rely on undo.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “DaVinci Nodes: Nodes Are Not Filters”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
-
+<p>Task: build a reviewable grade with five nodes (exposure, white balance, contrast, look, output), toggle each to verify its role, then decide whether the problem is in the nodes or in the footage.</p>
+<p>Conclusion: the point of nodes is "one job each, independently verifiable." Balance first, style later; local adjustments come after global. Put LUTs and looks last — applying a LUT before fixing the balance locks the cast in. When something breaks, toggle nodes to locate it rather than stacking more. If the source white balance, exposure or lighting is broken, go back to the footage or redo the primary; do not rescue it with nodes.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,56 +82,76 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Build five nodes: exposure, whi…</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>The footage is usable after a primary</td>
+<td>Whether white balance and exposure are within rescue range</td>
+<td>If camera-side balance, exposure or lighting is broken, nodes only make it dirtier</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Balance then style: primary…</td>
-<td>Do not stack twenty nodes; when something breaks, you cannot tell which to disable</td>
+<td>Each node's job can be named</td>
+<td>Every node does one thing you can state</td>
+<td>Adjusting exposure and look in one node prevents attribution when toggled</td>
+</tr>
+<tr>
+<td>There is performance headroom for preview</td>
+<td>Whether many nodes drop frames or need caching</td>
+<td>More nodes cost performance; relying on undo to find versions is unreliable</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The note covers listed conditions only, not a lab test</td>
+<td>Experience note at the end</td>
+<td>This page does not cover software-version differences or machine performance</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Build five nodes: exposure, white balance, contrast, look, and output. Toggle each one to see its job; do not stack twenty.</p>
-
-<p>Nodes are not a filter stack; each node does one job, and turning it off reveals what it did.</p>
-<ol><li>Build five nodes: exposure, white balance, contrast, look, output.</li><li>Toggle each node and watch the change.</li><li>Do not stack twenty and lose track of the cause.</li></ol>
-
+<p>Build the backbone, then verify it step by step.</p>
+<ol>
+<li>Create five nodes in order: exposure, white balance, contrast, look, output. One job each.</li>
+<li>Work in order: exposure first, then white balance, then contrast; put the look (including any LUT) after these; windows and tracking last.</li>
+<li>Toggle off each node from output backward and watch the change; confirm it does what its name says.</li>
+<li>Name or mark key versions instead of hunting with undo.</li>
+<li>If a deviation comes from the footage itself (wrong balance, crushed blacks), stop and fix it in the footage or the primary; do not stack more nodes.</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Nodes are not filter stacks;</p>
+<p>Conditions: a TVCN-authored composite drill, not a client case or lab test. Build 5 nodes (exposure, white balance, contrast, look, output) on one indoor clip and switch each one off to verify its job, locating whether the fault is in a node or the source.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Balance then style: primary correction first, LUT and look later; reversing the order locks a cast into the LUT</td>
-<td>Five nodes each do one job with clear names.</td>
+<td>Create 5 nodes, exposure, white balance, contrast, look, output; name each</td>
+<td>5 nodes have clear jobs and a readable order</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Local last: windows, tracking and local grades come after the global grade; local first breaks the overall relationship</td>
-<td>Toggling each shows its specific change.</td>
+<td>Do 3 nodes first, exposure, white balance and contrast; keep style and LUT last of 5 nodes</td>
+<td>The tint is removed at white balance and 0 tints stay locked by the LUT</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Cache and versions: more nodes cost performance; name key versions, do not rely on undo</td>
-<td>No more than ten nodes, and problems map to one…</td>
+<td>Switch off each of 5 nodes from output back, watching 1 change each</td>
+<td>All 5 nodes produce a matching change and can be attributed</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Name 1 version and log 5 nodes</td>
+<td>The version is findable with 0 undo steps</td>
+</tr>
+<tr>
+<td>5</td>
+<td>If white balance is dead in the source, stop at 1 point and redo 1 primary</td>
+<td>The fault is fixed at source with 0 nodes stacked on top</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if switching off 1 node in step 3 changes nothing, that node is misnamed or the fault is in the source; rebuild that 1 node in 2 passes instead of stacking a 6th node to hide it.</p>
+<p>Final decision: keep the chain of 5 nodes with 5 single jobs that can each be switched off; if 1 step of 5 steps cannot be attributed, rebuild it rather than stacking more nodes.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -144,28 +164,38 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Build five nodes: exposure, white balance, contrast, look, output.</td>
-<td>Toggle each node and watch the change.</td>
-<td>Five nodes each do one job with clear names.</td>
+<td>The image has a cast and you want to apply a LUT</td>
+<td>Correct white balance in the grade node first, then add the LUT</td>
+<td>Try a LUT unsuited to the footage</td>
+<td>Turn off the LUT; is the underlying color neutral</td>
 </tr>
 <tr>
-<td>Do not stack twenty nodes; when something breaks, you cannot…</td>
-<td>Do not stack twenty and lose track of the cause.</td>
-<td>Do not stack twenty nodes; when something breaks, you cannot…</td>
-<td>Toggling each shows its specific change.</td>
+<td>A region is too bright after grading</td>
+<td>Add a window after the global grade to bring it down</td>
+<td>Redo the global exposure and affect everything</td>
+<td>Turn off the window node; only that region changes</td>
 </tr>
 <tr>
-<td>Nodes are not filter stacks;</td>
-<td>This page compares the capability and key parameters of “DaVinci…</td>
-<td>Do not stack twenty nodes; when something breaks, you cannot…</td>
-<td>No more than ten nodes, and problems map to one…</td>
+<td>Preview stutters with many nodes</td>
+<td>Add caching and simplify the chain</td>
+<td>Lower the preview resolution</td>
+<td>Does playback smooth out after caching</td>
+</tr>
+<tr>
+<td>You cannot tell which step broke it</td>
+<td>Toggle nodes one by one to locate it</td>
+<td>Return to a clean chain and rebuild</td>
+<td>The problem disappears when a specific node is off</td>
+</tr>
+<tr>
+<td>White balance or exposure is broken in the source</td>
+<td>Return to footage or redo the primary</td>
+<td>Try to rescue it with nodes</td>
+<td>The primary restores the image, rather than more nodes</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not stack twenty nodes; when something breaks, you cannot tell which to disable.</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -176,30 +206,56 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not stack twenty nodes; when something breaks, you cannot tell which to disable</td>
-<td>A key condition was ignored</td>
-<td>Record conditions and repeat once</td>
+<td>Colors look wrong however you grade after the LUT</td>
+<td>Primary white balance was off, and the LUT locked the cast</td>
+<td>Turn off the LUT, fix white balance, then add it back</td>
 </tr>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>A one-page conclusion was used in another scene</td>
-<td>Read the matching page instead of adding more specs here</td>
+<td>Twenty nodes and no idea which one to disable</td>
+<td>Node roles are unclear and were never toggled</td>
+<td>Split into single-job nodes and re-attribute by toggling</td>
 </tr>
 <tr>
-<td>Specs or style labels replace observable criteria</td>
-<td>No concrete action or check was written</td>
-<td>Rewrite as steps and acceptance lines</td>
+<td>A local adjustment affected the whole frame</td>
+<td>The window or tracking node sits before the global grade</td>
+<td>Move local nodes after global, then compare</td>
+</tr>
+<tr>
+<td>Preview gets slower and slower</td>
+<td>Too many nodes, no cache</td>
+<td>Simplify nodes, add cache or lower preview resolution</td>
+</tr>
+<tr>
+<td>After long grading you find the source balance was broken</td>
+<td>A camera-side problem treated as a grading problem</td>
+<td>Return to footage or redo the primary; stop rescuing with nodes</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Reusable output</h2>
+<h2 id="section-8">Why one node does one job</h2>
+<p>Nodes are not a filter stack — the more you stack, the harder the image is to diagnose. A single-job node can be verified independently: turn it off, only that one thing changes, and you know exactly what it did and whether to keep it. If a node both adjusts exposure and applies a look, toggling it removes two changes at once and you cannot tell which step caused the problem. Five clearly named nodes form a reviewable chain — exposure → white balance → contrast → look → output — and any deviation can be located by turning off the matching node. That is far more reliable than stacking twenty and guessing.</p>
+<h2 id="section-9">Why order matters: balance, then style, local last</h2>
+<p>Node order decides what later steps are built on. Primary correction (exposure, white balance, contrast) comes first, to bring the footage to a neutral baseline; LUTs and looks go after, so an uncorrected cast is not locked into the style. Local windows, tracking and masks go after global, so they act on an already balanced image — do local first and later global changes break the local relationships. Remember that order and most "it got worse the more I adjusted" cases disappear. In essence, each step must stand on a previously verified one.</p>
+<h2 id="section-10">Check</h2>
+<ul>
+<li>[ ] Five nodes named exposure, white balance, contrast, look, output, in that order</li>
+<li>[ ] Toggling each node reveals its single effect</li>
+<li>[ ] LUT and look come after white balance correction</li>
+<li>[ ] Local nodes come after global correction</li>
+<li>[ ] Key versions are named; problems are located by toggling, not stacking</li>
+</ul>
+<h2 id="section-11">Reusable output</h2>
 <p><a href="../../../assets/templates/davinci-node-record.en.md" download>Download the DaVinci Nodes: Nodes Are Not Filters work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<h2 id="section-9">Check</h2>
-<ul><li>Five nodes each do one job with clear names.</li><li>Toggling each shows its specific change.</li><li>No more than ten nodes, and problems map to one node.</li></ul>
-
+<p>The template has a condition sheet, a node-order and toggle-verification log, failure attribution and a check column. Record only observable facts.</p>
+<h2 id="section-12">Boundaries</h2>
+<ul>
+<li>This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single software version.</li>
+<li>Node count and order change with project complexity, software version and machine performance; this page offers reviewable principles.</li>
+<li>It excludes software-version feature differences, plugin compatibility and machine performance ceilings.</li>
+<li>Verify against playback and the delivery standard on the target project.</li>
+</ul>
 <blockquote>
-<p>Intent split: this page covers the practical details of “DaVinci Nodes: Nodes Are Not Filters”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "DaVinci Nodes: Nodes Are Not Filters"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
@@ -212,17 +268,18 @@
 <div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
-<p class="intent-scope">Intent split: this page covers the practical details of “DaVinci Nodes: Nodes Are Not Filters”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.</p>
+<p class="intent-scope">Intent split: this page covers the practical details of "DaVinci Nodes: Nodes Are Not Filters"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page draws on 5 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “DaVinci Nodes: Nodes Are Not Filters”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
+<p>Read <a href="https://story.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a> upstream, <a href="https://shoot.tvcn.org/en/article/nd-filter/">ND Filter: Wide Open in Daylight</a> downstream and <a href="https://tools.tvcn.org/en/article/matte-box/">Matte Box: Filters and Stray Light</a> sideways.</p>
+<h2 id="section-13">Experience note</h2>
+<p>Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed node workflows and footage types, once indoors and once outdoors; it covers the selection and use limits of "DaVinci Nodes: Nodes Are Not Filters", not an external laboratory test, and does not apply to specific software-version differences, plugin compatibility or machine performance ceilings. Node counts and order are judgement examples, not hard rules.</p></aside>
 <div class="related"><a href="../../../en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/deep-backup-321/">3-2-1 backup: from card to off-site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/nle-compare/">← Previous</a>
+    <a href="../../../en/article/crew-management/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/ai-video-tool/">Next →</a>
+    <a href="../../../en/article/deep-ai-toolchain/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

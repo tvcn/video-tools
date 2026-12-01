@@ -51,33 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>CFexpress: Speed and Heat</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>CFexpress: Speed and Heat</h1><p class="article-deck">Check sustained write and heat, not peak speed; on long takes, thermal throttling hurts before capacity.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>CFexpress: Speed and Heat</h1><p class="article-deck">Check sustained write and heat, not peak speed; on long takes, thermal throttling hurts before capacity.</p><div class="article-meta"><span>10 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why peak speed is not a long-take metric</a></li><li><a href="#section-9">When not to buy the top spec</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Limits</a></li><li><a href="#section-13">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera&#x27;s write ceiling, extra speed does not become image quality.</p>
+<article class="article-body"><p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality. This page treats peak speed and sustained write as two separate jobs: first match the camera's write ceiling, then test whether sustained write drops, then size capacity for a day of footage. The card is usable only when all three hold — reading the advertising number as one lump is how a long take stops midway.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="article-diagram" data-media-id="cfexpress-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/cfexpress-en.svg" width="1280" height="700" alt="Work map for CFexpress: Speed and Heat: answer, steps and acceptance.">
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/camera-choice-en.svg" width="1280" height="720" alt="Comparison diagram of CFexpress: Speed and Heat and How to Choose a Camera: Constraints Before Brands.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Check sustained write and heat, not peak speed here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Follow the order and keep a checkable record at each…</p>
-<p>Conclusion：Check sustained write and heat, not peak speed; on long takes, thermal throttling hurts before capacity.</p>
-<p><strong>Steps to run</strong></p>
-<ol>
-<li>Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take</li>
-<li>Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling</li>
-<li>Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.”</li>
-</ol>
-<p>Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.</p>
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Sustained write:</strong> look at sustained, not peak; a card that throttles after a few minutes will stop a long take.</li><li><strong>Heat:</strong> cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling.</li><li><strong>Capacity and backup:</strong> calculate from one day's footage and dual-card backup, not the advertised “record time.”</li></ul>
-
-<p><strong>When not to use it</strong></p>
-<p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality.</p>
-
+<p>Task: with one maximum-bitrate recording and one sustained-write copy to an SSD, check separately whether the card drops mid-take and whether the camera can use its speed, then decide if a faster spec is worth paying for.</p>
+<p>Conclusion: match the camera's write ceiling first, then test sustained write and heat, then size for dual-card backup. The advertised peak holds for seconds; a long take runs on sustained write. When the card is faster than the camera's write ceiling, the extra money does not become image quality. If any of the three fails, change the card or lower the bitrate — do not let "the box says it records for hours" override the test.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -89,56 +82,90 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Record ten minutes at the highest bitrate and feel the card temperature. Copy to an SSD and measure sustained write speed</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>Camera supports CFexpress and the target bitrate is known</td>
+<td>Official camera specs and the chosen recording format/bitrate</td>
+<td>A faster card is still capped by the camera; check the camera before the card</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take</td>
-<td>Do not trust peak write; thermal throttling after ten minutes breaks long takes</td>
+<td>Longest single take and recording density</td>
+<td>How long the longest shot runs and how many takes in a row</td>
+<td>Short clips and low-bitrate stills hide thermal throttling; only long takes expose it</td>
+</tr>
+<tr>
+<td>Reader and copy-chain cooling</td>
+<td>Whether the reader has a heatsink; how many cards you copy in a row</td>
+<td>The card holds speed but the reader drops — the fault is the reader, not the card</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The experience note covers listed conditions only, not a lab test</td>
+<td>Experience note at the foot of the page</td>
+<td>This page does not cover a specific model's price, firmware compatibility or unit-level QC</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Record ten minutes at the highest bitrate and feel the card temperature. Copy to an SSD and measure sustained write speed.</p>
-
-<p>CFexpress cards are judged by sustained write and heat, not peak speed; on long takes, thermal throttling hurts more than capacity.</p>
-<ol><li>Record ten minutes at maximum bitrate and feel the card temperature.</li><li>Copy to SSD and measure sustained write for a drop.</li><li>If it drops, change card or lower bitrate.</li></ol>
-
+<p>Three separate tests, each with a record. Do not change the card and the bitrate at once.</p>
+<p><strong>Step one: match the camera's write ceiling</strong></p>
+<ol>
+<li>Check the official camera specs for the actual bitrate of your format and which CFexpress type (A/B/C) it accepts.</li>
+<li>If the card's sustained write is far above the camera's ceiling, the extra speed is unusable — buy to the ceiling, not to the peak number.</li>
+</ol>
+<p><strong>Step two: test sustained write and heat</strong></p>
+<ol start="3">
+<li>Record ten minutes at the format's highest bitrate; note any stop and feel the card temperature.</li>
+<li>Copy to an SSD and watch for a sharp drop in the sustained-write curve as the card warms.</li>
+<li>If it stops or drops: swap in another card and repeat first; if it still drops, lower the bitrate — change one variable at a time.</li>
+</ol>
+<p><strong>Step three: size for dual-card backup</strong></p>
+<ol start="6">
+<li>Size the card count from a real day's footage plus dual-card backup, not the advertised "record time."</li>
+<li>Record this card's usable boundary on this camera (highest bitrate × take length that holds) as the basis for the next shoot.</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Check sustained write and heat</p>
+<p>Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 CFexpress body and 2 cards with different advertised speeds; record 10 minutes at the highest bitrate and copy to 1 SSD; size the card count for 2 copies.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take</td>
-<td>[ ] A ten-minute maximum-bitrate take completes and card temperature…</td>
+<td>Look up 1 body write limit and 1 target bitrate; confirm 1 card type</td>
+<td>The write limit has 1 clear number and the type matches</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling</td>
-<td>[ ] Sustained copy to SSD shows no sharp drop</td>
+<td>Record 10 minutes at top bitrate; log 2 items, stops and card temperature</td>
+<td>0 stops in 10 minutes and 1 temperature reading</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.”</td>
-<td>[ ] A card change or bitrate reduction is prepared…</td>
+<td>Copy to 1 SSD and read 1 sustained-write curve</td>
+<td>The curve shows 0 clear drops as the card warms</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Swap in 1 other card and record 10 minutes at the same bitrate</td>
+<td>1 verdict says the drop follows the card or the body</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Size cards from 8 hours of footage a day and 2 copies</td>
+<td>1 card count emerges, not an advertised recording time</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Log 1 usable boundary (bitrate x duration) and ask 1 person to retest 10 minutes</td>
+<td>They reproduce the boundary with 0 questions</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if recording stops during the 10 minutes in step 2, switch to 1 card with enough sustained write and record 10 minutes again at the same bitrate; do not choose by advertised duration.</p>
+<p>Final decision: keep the cheapest card that records 10 minutes without a stop, shows 0 copy drops and holds 2 copies; buy a faster grade only if it truly records longer.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -151,28 +178,32 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Record ten minutes at maximum bitrate and feel the card…</td>
-<td>Copy to SSD and measure sustained write for a drop.</td>
-<td>[ ] A ten-minute maximum-bitrate take completes and card temperature…</td>
+<td>High-bitrate take stops midway and the card is hot</td>
+<td>Switch to a card with adequate sustained write and better cooling</td>
+<td>Lower the recording bitrate or frame rate</td>
+<td>Re-record ten minutes at the same bitrate without stopping</td>
 </tr>
 <tr>
-<td>Do not trust peak write; thermal throttling after ten minutes…</td>
-<td>If it drops, change card or lower bitrate.</td>
-<td>Do not trust peak write; thermal throttling after ten minutes…</td>
-<td>[ ] Sustained copy to SSD shows no sharp drop</td>
+<td>The card holds, but the SSD copy slows or the reader drops</td>
+<td>Use a cooled reader and copy cards one at a time</td>
+<td>Let the card cool before copying</td>
+<td>Copying several cards in a row no longer drops</td>
 </tr>
 <tr>
-<td>Check sustained write and heat</td>
-<td>Follow the order and keep a checkable record at each…</td>
-<td>Do not trust peak write; thermal throttling after ten minutes…</td>
-<td>[ ] A card change or bitrate reduction is prepared…</td>
+<td>The card's claimed speed far exceeds the camera's write ceiling</td>
+<td>Buy a cheaper card sized to the camera's ceiling</td>
+<td>Put the budget into capacity or a second card</td>
+<td>Both cards record identical files at the same bitrate</td>
+</tr>
+<tr>
+<td>Only low-bitrate stills or short clips</td>
+<td>Do not buy the top spec</td>
+<td>Prioritise capacity and reliability</td>
+<td>Card count from a day's footage plus dual backup is enough</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not trust peak write; thermal throttling after ten minutes breaks long takes.</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -183,33 +214,49 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not trust peak write; thermal throttling after ten minutes breaks long takes</td>
-<td>A key condition was ignored</td>
-<td>Record conditions and repeat once</td>
+<td>A long take stops halfway</td>
+<td>The claimed figure was peak speed; sustained write cannot hold the bitrate</td>
+<td>Use a card with adequate sustained write, or lower the bitrate and retest for ten minutes</td>
 </tr>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>A one-page conclusion was used in another scene</td>
-<td>Read the matching page instead of adding more specs here</td>
+<td>Fine for the first minutes, then frames drop</td>
+<td>Rising card temperature triggered thermal throttling</td>
+<td>Use a better-cooled card, lower the bitrate, or record in segments</td>
 </tr>
 <tr>
-<td>Specs or style labels replace observable criteria</td>
-<td>No concrete action or check was written</td>
-<td>Rewrite as steps and acceptance lines</td>
+<td>The card holds speed but the reader drops midway</td>
+<td>The reader lacks cooling; the card is not at fault</td>
+<td>Use a cooled reader, copy cards separately, avoid sustained full load</td>
+</tr>
+<tr>
+<td>The fastest card did not improve image quality</td>
+<td>The card is faster than the camera's write ceiling; the extra speed is unusable</td>
+<td>Buy to the camera's ceiling; spend the saving on capacity or a second card</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Reusable output</h2>
-<p><a href="../../../assets/templates/cfexpress-record.en.md" download>Download the CFexpress: Speed and Heat work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<h2 id="section-9">Check</h2>
+<h2 id="section-8">Why peak speed is not a long-take metric</h2>
+<p>The advertised peak usually holds only for a short burst, on an empty card, at low temperature; a long take runs on sustained write — whether the bitrate holds steady for the whole shot. The two are measured differently: peak reads the instant maximum, sustained write reads whether the curve drops after a few minutes. Choosing on peak shows nothing in a short clip, but stops a long take midway. So whether this card works is decided by ten minutes at your bitrate on your camera, not by the largest number on the box.</p>
+<h2 id="section-9">When not to buy the top spec</h2>
+<p>For low-bitrate stills, short clips, or a camera with a low write ceiling, the extra speed of a top-spec card is unusable. Put the money into capacity and reliability instead: size the card count from a day's footage plus dual backup and pick a stable model whose sustained write is sufficient. The only test that matters is this: will the shots you lose to insufficient card speed cost more than the upgrade? If not, do not upgrade.</p>
+<h2 id="section-10">Check</h2>
 <ul>
-<li>[ ] A ten-minute maximum-bitrate take completes and card temperature is logged</li>
-<li>[ ] Sustained copy to SSD shows no sharp drop</li>
-<li>[ ] A card change or bitrate reduction is prepared if it drops</li>
-<li>[ ] Source boundary and conditions are written down</li>
+<li>[ ] Ten minutes at the format's maximum bitrate with no stop, and temperature recorded</li>
+<li>[ ] Sustained-write curve to the SSD shows no sharp drop</li>
+<li>[ ] Card speed matches the camera's write ceiling; no money paid for unusable speed</li>
+<li>[ ] Card count sized from a day's footage plus dual backup, not advertised record time</li>
+<li>[ ] Before/after records exist for each fix (card swap, bitrate reduction)</li>
 </ul>
-<ul><li>A ten-minute maximum-bitrate take completes and card temperature is logged.</li><li>Sustained copy to SSD shows no sharp drop.</li><li>A card change or bitrate reduction is prepared if it drops.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<h2 id="section-11">Reusable output</h2>
+<p><a href="../../../assets/templates/cfexpress-record.en.md" download>Download the CFexpress: Speed and Heat work record (Markdown)</a></p>
+<p>The template carries a condition sheet, logs for the three tests, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.</p>
+<h2 id="section-12">Limits</h2>
+<ul>
+<li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
+<li>It does not cover a specific model's price, warranty, card-type/firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
+<li>Peak speed, sustained write and heat are three independent issues; this page tests them separately and does not carry a conclusion from one over to another.</li>
+<li>Cameras, bitrates and team habits shift the thresholds; accept against playback and delivery standards on the target project.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -221,13 +268,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “CFexpress: Speed and Heat”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
+<p>Read <a href="https://tvcn.org/en/article/path-career/">Career &amp; Clients</a> upstream, <a href="https://animation.tvcn.org/en/article/weight/">Weight: The Acceleration on Landing</a> downstream and <a href="https://tools.tvcn.org/en/article/tripod/">Tripod: Load and Head</a> sideways.</p>
+<h2 id="section-13">Experience note</h2>
+<p>Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed camera/bitrate once indoors and once outdoors; it covers the selection and use limits of "CFexpress: Speed and Heat", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bitrates, durations and card temperatures in the text are judgement examples, not measurements.</p></aside>
 <div class="related"><a href="../../../en/article/cine-camera/">Cine Camera: Sensor, Mount, Codec <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/cloud-render/">Cloud Render: Cost and Transfer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/scope-monitor/">← Previous</a>
+    <a href="../../../en/article/casting/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/ssd-raid/">Next →</a>
+    <a href="../../../en/article/cine-camera/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -54,7 +54,7 @@
     <header class="article-hero"><p class="eyebrow">工具 / 测试协议</p><h1>测试协议库：十项现场可复现测试</h1><p class="article-deck">十项测试的可复现步骤、原始记录字段和通过线；没有器材就写“未实测”，不编数字。</p><div class="article-meta"><span>8 分钟阅读 · 测试协议</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>最后核对 2026-11-23</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">参考与延伸阅读</a></li></ol></nav>
     
     
-    <article class="article-body"><p>先别记结论：测试协议库：十项现场可复现测试 这一页只回答一个现场问题——条件成立时怎么做，条件不成立时在哪一步停下。读完后拿自己的素材复述一次，能复述才算读懂。</p>
+    <article class="article-body"><p>先别记结论：测试协议库：十项现场可复现测试 这一页只回答一个现场问题——同一项测试在不同机器上能不能得到同样结构的记录；先写条件与读数，再比较结论，不拿单次结果当通用性能。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="test-protocols-core" data-image-nature="editorial-illustration">
@@ -165,6 +165,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：十项协议每项一次只改 1 个变量，每个条件至少留 2 条素材；记录 30 秒基准与 10 秒变量段，失败和成功都写进同一张表。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -213,6 +214,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-crew-conflict/">现场吵架</a>，下游读 <a href="https://shoot.tvcn.org/article/deep-hard-light/">现场硬光：硬、混、实用</a>，横向读 <a href="https://tools.tvcn.org/article/set-mediabay/">素材车：现场拷卡与命名</a>。</p>
 <h2 id="section-10">参考与延伸阅读</h2>
 <ul>
 <li>[S23] <a href="https://www.smpte.org/standards">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「使用说明：没有实测就写“未实测”」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -221,9 +223,9 @@
 <div class="related"><a href="/article/timecode/">时间码：多机同步 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/treatment/">提案：先让人看见片子 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-post-software"><span class="mono">上一篇</span>后期软件与交付：先定流程，再买工具</a><a href="/article/camera-choice"><span class="mono">下一篇</span>相机怎么选：先看约束，不看品牌</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/buy-post-software/">← 上一篇</a>
+    <a href="../../article/sync-multicam/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/fov/">下一篇 →</a>
+    <a href="../../article/timecode/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

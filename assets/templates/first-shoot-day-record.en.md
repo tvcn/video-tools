@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Batteries and cards are not labelled. You discover both batteries are flat and the… | 1. Batteries and cards are not labelled. You discover both batteries are flat and the… | [ ] Six Things to Write Down Before Your First Shoot Day |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

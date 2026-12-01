@@ -2,6 +2,12 @@
 
 > Copy one sheet per purchase. Record only observable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Throughput | Throughput | 10GbE Sustained 500MB/s+ |
+
 ## Condition sheet
 | Input or condition | Where to confirm | This run |
 |---|---|---|

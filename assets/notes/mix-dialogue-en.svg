@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Dialogue premix: clarity, dynamics, masking and devices</title>
+  <desc id="desc">The upper flow starts with a reference line, then checks intelligibility, natural dynamics and masking. The lower strip cross-checks the same premix on headphones, phone and laptop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c31"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b45"/><stop offset="1" stop-color="#132238"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6ee7c8"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="60" r="170" fill="#1d3b52" opacity="0.35"/>
+  <text x="64" y="60" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">AUDIO / DIALOGUE PREMIX</text>
+  <text x="64" y="110" fill="#f4f8ff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Dialogue premix: clarity is not levelling</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, sans-serif" font-size="18">A/B every layer; conflicting devices send you back to dialogue and masking.</text>
+  <g font-family="Arial, sans-serif">
+    <g><rect x="64" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="88" y="220" fill="#f4c76a" font-size="15" font-weight="700">01 / REFERENCE</text><text x="88" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Reference line</text><text x="88" y="304" fill="#b9c8db" font-size="17">Natural distance, full handles</text><text x="88" y="338" fill="#b9c8db" font-size="17">Not the loudest or softest</text><text x="88" y="362" fill="#6ee7c8" font-size="16">Listen twice, no subtitles</text></g>
+    <line x1="332" y1="286" x2="350" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="352" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="376" y="220" fill="#f4c76a" font-size="15" font-weight="700">02 / CLARITY</text><text x="376" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Intelligibility</text><text x="376" y="304" fill="#b9c8db" font-size="17">Replace source; treat locally</text><text x="376" y="338" fill="#b9c8db" font-size="17">Starts, negations, endings</text><text x="376" y="362" fill="#6ee7c8" font-size="16">Subtitles cannot restore words</text></g>
+    <line x1="620" y1="286" x2="638" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="640" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="664" y="220" fill="#f4c76a" font-size="15" font-weight="700">03 / DYNAMICS</text><text x="664" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Natural dynamics</text><text x="664" y="304" fill="#b9c8db" font-size="17">Repair uncontrolled jumps</text><text x="664" y="338" fill="#b9c8db" font-size="17">Keep whispers and emphasis</text><text x="664" y="362" fill="#6ee7c8" font-size="16">Compare with bypass</text></g>
+    <line x1="908" y1="286" x2="926" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="928" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="952" y="220" fill="#f4c76a" font-size="15" font-weight="700">04 / MASKING</text><text x="952" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Resolve masking</text><text x="952" y="304" fill="#b9c8db" font-size="17">Change music or ambience first</text><text x="952" y="338" fill="#b9c8db" font-size="17">Locate the covered word starts</text><text x="952" y="362" fill="#6ee7c8" font-size="16">Do not raise dialogue first</text></g>
+    <rect x="64" y="420" width="1152" height="204" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="460" fill="#f4c76a" font-size="21" font-weight="700">One premix file, three playback paths, cross-checked</text>
+    <g><rect x="92" y="486" width="336" height="108" rx="14" fill="#1d3049"/><text x="116" y="522" fill="#6ee7c8" font-size="20" font-weight="700">Headphones</text><text x="116" y="556" fill="#b9c8db" font-size="17">Sibilance, plosives, dynamics</text><text x="116" y="580" fill="#a9bad0" font-size="15">Faults: harsh / muffled</text></g>
+    <g><rect x="460" y="486" width="336" height="108" rx="14" fill="#1d3049"/><text x="484" y="522" fill="#6ee7c8" font-size="20" font-weight="700">Phone</text><text x="484" y="556" fill="#b9c8db" font-size="17">Midrange masking, missed words</text><text x="484" y="580" fill="#a9bad0" font-size="15">Faults: lyrics / soft consonants</text></g>
+    <g><rect x="828" y="486" width="360" height="108" rx="14" fill="#1d3049"/><text x="852" y="522" fill="#6ee7c8" font-size="20" font-weight="700">Laptop</text><text x="852" y="556" fill="#b9c8db" font-size="17">A second playback path</text><text x="852" y="580" fill="#a9bad0" font-size="15">Log conflict; do not take a vote</text></g>
+  </g>
+  <line x1="64" y1="662" x2="1216" y2="662" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, sans-serif" font-size="15">Original TVCN flow diagram · listening settings are not universal standards</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / MIX DIALOGUE</text>
+</svg>

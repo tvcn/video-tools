@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Four stop-shoot lines are written | once with this page's object: Four stop-shoot lines are written | Each of the five blocks has a cap and cut order tied to a deliverable |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

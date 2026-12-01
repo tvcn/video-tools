@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters… | Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters… | The boom follows the chest, not the mouth. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

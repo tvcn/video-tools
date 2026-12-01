@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>达芬奇节点：节点不是滤镜</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>达芬奇节点：节点不是滤镜</h1><p class="article-deck">节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>达芬奇节点：节点不是滤镜</h1><p class="article-deck">节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。</p><div class="article-meta"><span>8 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么一个节点只做一件事</a></li><li><a href="#section-9">顺序为什么重要：先平衡、后风格、局部在后</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>如果问题来自拍摄端的白平衡、曝光或灯光，节点越多只会越脏。先回素材，再谈调色。</p>
+<article class="article-body"><p>节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。节点的价值不在"加了多少"，而在"关掉哪个能定位问题"。如果问题来自拍摄端的白平衡、曝光或灯光，节点越多只会越脏——先回素材，再谈调色。本页用五个职责清晰的节点做骨架，教你逐个关闭来验证每一步的作用，而不是叠二十个连自己都找不到该关哪个。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="davinci-node-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/davinci-node.svg" alt="达芬奇节点：节点不是滤镜的结构示意图。">
-  <figcaption>看“建 5 个节点：曝光、白平衡、对比、…”和“每个节点关掉看变化”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“建 5 个节点：曝光、白平衡、对比、风格、输出”和“每个节点关掉看变化”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-lighting-safety.svg" width="1280" height="720" alt="达芬奇节点：节点不是滤镜与灯光安全：电、热、坠与承重的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>：看“灯光安全四算 结构图：看各步之间的顺序与判断点 电：总功率与分路 热：灯罩/线缆温度 坠：灯架配重与沙袋 承重：横臂/挂点/人”，再回本页核“节点不是滤镜叠叠乐”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：本页只比较「达芬奇节点：节点不是滤镜」的能力与关键参数</p>
-<p>结论：节点不是滤镜叠叠乐；每个节点只做一件事，关掉它就能看出它干了什么。</p>
-<p><strong>节点顺序的基本原则</strong></p>
-<ul><li><strong>先平衡，再风格：</strong>一级校正在前，LUT 和风格化在后；顺序反了会把偏色锁进 LUT。</li><li><strong>局部在后：</strong>窗口、跟踪和局部调色放在全局之后；先做局部会破坏整体关系。</li><li><strong>缓存与版本：</strong>节点越多越吃性能；给关键版本命名，不要只靠撤销。</li></ul>
-
-<p><strong>不解决什么</strong></p>
-<p>本页只比较「达芬奇节点：节点不是滤镜」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p>
-
+<p>任务：用五个节点（曝光、白平衡、对比、风格、输出）搭一条可复查的调色链，逐个关闭验证每步作用，再判断问题是出在节点还是出在素材。</p>
+<p>结论：节点的核心是"一节点一职责、可独立验证"。顺序上先平衡后风格、局部放在全局之后；LUT 和风格化放最后，前面偏色没校好就上 LUT 会把偏色锁死。出问题时逐个关节点定位，而不是继续往上叠。若源头是拍摄端的白平衡、曝光或灯光问题，回素材重拍或重做一级校正，别靠节点硬救。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,55 +82,76 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：建 5 个节点：曝光、白平衡、对比、风格、输出；每个节点关掉看…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>素材本身一级校正可用</td>
+<td>先看白平衡和曝光是否在可救范围</td>
+<td>拍摄端白平衡、曝光或灯光已经坏了，加节点只会越脏</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：建 5 个节点：曝光、白平衡、对比、风格、输出</td>
-<td>别叠二十个节点；出问题时，你不知道该关哪一个</td>
+<td>节点职责能一一定名</td>
+<td>每个节点只做一件事并能说出名字</td>
+<td>一个节点里又调曝光又加风格，关掉时无法归因</td>
+</tr>
+<tr>
+<td>有性能余量做实时预览</td>
+<td>节点多会不会掉帧、需不需要缓存</td>
+<td>节点越多越吃性能，靠撤销找版本不可靠</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不覆盖具体软件版本的功能差异与机器性能</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>建 5 个节点：曝光、白平衡、对比、风格、输出；每个节点关掉看变化，别叠 20 个。</p>
-
-<ol><li>建 5 个节点：曝光、白平衡、对比、风格、输出。</li><li>每个节点关掉看变化。</li><li>别叠 20 个，找不到问题来自哪。</li></ol>
-
+<p>先搭骨架，再逐个验证。</p>
+<ol>
+<li>建五个节点，按顺序命名：曝光、白平衡、对比、风格、输出。每个只做一件事。</li>
+<li>顺序执行：先做曝光，再校白平衡，再调对比；风格化（含 LUT）放在这几个之后；局部的窗口、跟踪放最后。</li>
+<li>逐个关闭：从输出节点往前，关掉一个看画面变化，确认它做的正是它名字说的事。</li>
+<li>给关键版本命名或加标记，不靠"撤销"来回找。</li>
+<li>若某一步的偏差来自素材本身（白平衡错、曝光死黑），停下，回到素材或一级校正解决，别继续叠节点。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：节点不是滤镜叠叠乐；</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。用一段普通室内素材搭 5 个节点（曝光、白平衡、对比、风格、输出），逐个关闭验证作用，判断偏差出在节点还是素材。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>建 5 个节点：曝光、白平衡、对比、风格、输出</td>
-<td>五个节点各自只做一件事，命名清楚。</td>
+<td>建曝光、白平衡、对比、风格、输出 5 个节点并逐一命名</td>
+<td>5 个节点职责清楚，一眼读出顺序</td>
 </tr>
 <tr>
 <td>2</td>
-<td>每个节点关掉看变化</td>
-<td>逐个关闭时能看到对应变化。</td>
+<td>先曝光、再白平衡、再对比，风格与 LUT 放最后 1 位</td>
+<td>偏色在校白平衡时消除，没被 LUT 锁死</td>
 </tr>
 <tr>
 <td>3</td>
-<td>别叠 20 个，找不到问题来自哪</td>
-<td>没有超过十个节点，问题能定位到单个节点。</td>
+<td>从输出往前逐个关闭 5 个节点，各看 1 次画面变化</td>
+<td>5 个节点关掉时各有对应变化，能归因</td>
+</tr>
+<tr>
+<td>4</td>
+<td>给关键版本命名并加 1 个标记</td>
+<td>关键版本可找回，0 次靠撤销翻找</td>
+</tr>
+<tr>
+<td>5</td>
+<td>发现白平衡在素材里已偏死，停在 1 处回素材或重做一级</td>
+<td>偏差回到源头解决，0 个新节点被叠加</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若关掉某 1 个节点画面 0 变化，说明该节点名不副实或问题在素材；拆开重做这 1 个节点，不要继续往上叠第 6 个节点掩盖。</p>
+<p>最终决定：保留这条可逐个关闭、职责单一的 5 节点链；任 1 步归因不清就拆开重做，而不是继续叠节点。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -143,28 +164,38 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>建 5 个节点：曝光、白平衡、对比、风格、输出。</td>
-<td>每个节点关掉看变化。</td>
-<td>五个节点各自只做一件事，命名清楚。</td>
+<td>画面偏色、想直接套 LUT</td>
+<td>先在校色节点把白平衡做对，再加 LUT</td>
+<td>换一个不适合当前素材的 LUT</td>
+<td>关掉 LUT 后底色是否中性</td>
 </tr>
 <tr>
-<td>别叠二十个节点；出问题时，你不知道该关哪一个。</td>
-<td>别叠 20 个，找不到问题来自哪。</td>
-<td>别叠二十个节点；出问题时，你不知道该关哪一个。</td>
-<td>逐个关闭时能看到对应变化。</td>
+<td>调完发现某个区域太亮</td>
+<td>在全局之后加窗口局部压暗</td>
+<td>重做全局曝光影响全画面</td>
+<td>关掉窗口节点，只有该区域回到原状</td>
 </tr>
 <tr>
-<td>节点不是滤镜叠叠乐；</td>
-<td>本页只比较「达芬奇节点：节点不是滤镜」的能力与关键参数</td>
-<td>别叠二十个节点；出问题时，你不知道该关哪一个。</td>
-<td>没有超过十个节点，问题能定位到单个节点。</td>
+<td>节点多了预览卡顿</td>
+<td>给链条加缓存、精简节点</td>
+<td>降低预览分辨率</td>
+<td>加缓存后回放是否流畅</td>
+</tr>
+<tr>
+<td>出问题找不到是哪步</td>
+<td>逐个关闭节点定位</td>
+<td>退回干净节点链重做</td>
+<td>关到某个节点时问题消失</td>
+</tr>
+<tr>
+<td>素材白平衡、曝光已坏</td>
+<td>回素材重拍或重做一级校正</td>
+<td>用节点硬救</td>
+<td>一级校正后画面是否恢复，而非继续叠节点</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别叠二十个节点；出问题时，你不知道该关哪一个。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -175,28 +206,54 @@
 </thead>
 <tbody>
 <tr>
-<td>别叠二十个节点；出问题时，你不知道该关哪一个</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>套 LUT 后颜色怎么调都怪</td>
+<td>一级白平衡没校好，偏色被 LUT 锁死</td>
+<td>把 LUT 节点关掉，先校白平衡再加回来</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>叠了二十个节点，出问题不知道关哪个</td>
+<td>节点职责不清，且没有逐个验证</td>
+<td>拆成单一职责的节点，逐个关闭重新归因</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>局部调整影响了整个画面</td>
+<td>把窗口、跟踪放在了全局校正之前</td>
+<td>把局部节点移到全局之后，再对比</td>
+</tr>
+<tr>
+<td>预览越来越卡</td>
+<td>节点过多、缺缓存</td>
+<td>精简节点、加缓存或降预览分辨率</td>
+</tr>
+<tr>
+<td>改了半天发现是素材白平衡坏了</td>
+<td>拍摄端问题被当成调色问题</td>
+<td>回素材或重做一级校正，别靠节点硬救</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
+<h2 id="section-8">为什么一个节点只做一件事</h2>
+<p>节点不是滤镜叠叠乐——叠得越多，画面越难诊断。一个节点只做一件事，价值在于可独立验证：关掉它，画面只变这一件事，你就能确定它到底起了什么作用、是不是该留。反过来，如果一个节点里既调曝光又套风格，关掉它时两种变化一起消失，你就无法判断问题出在哪一步。五个命名清晰的节点构成一条可复查的链：曝光→白平衡→对比→风格→输出，任何一个环节出偏差，关掉对应节点就能定位。这比"叠二十个再凭感觉找"可靠得多。</p>
+<h2 id="section-9">顺序为什么重要：先平衡、后风格、局部在后</h2>
+<p>节点顺序决定后面的操作建立在什么基础上。一级校正（曝光、白平衡、对比）在前，是为了先把素材拉到一个中性的基准；LUT 和风格化放在后面，才不会把没校好的偏色锁进风格里。局部的窗口、跟踪、遮罩放在全局之后，是为了让局部调整只作用于已经平衡好的画面——如果先做局部，后面改全局时局部关系会被一起破坏。记住这条顺序，多数"越调越乱"的情况都能避免；它本质上是让每一步都建立在已验证的前一步之上。</p>
+<h2 id="section-10">验收</h2>
+<ul>
+<li>[ ] 五个节点按曝光、白平衡、对比、风格、输出命名且顺序正确</li>
+<li>[ ] 逐个关闭节点，每步作用都能被单独看出</li>
+<li>[ ] LUT 与风格化在白平衡校正之后</li>
+<li>[ ] 局部节点放在全局校正之后</li>
+<li>[ ] 关键版本已命名，出问题能关节点定位而非继续叠</li>
+</ul>
+<h2 id="section-11">可复用产出</h2>
 <p><a href="../../assets/templates/davinci-node-record.zh.md" download>下载达芬奇节点：节点不是滤镜工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
-<ul><li>五个节点各自只做一件事，命名清楚。</li><li>逐个关闭时能看到对应变化。</li><li>没有超过十个节点，问题能定位到单个节点。</li></ul>
-
+<p>模板含条件表、节点顺序与开关验证记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一软件版本。</li>
+<li>具体节点数量与顺序随项目复杂度、软件版本和机器性能调整，本页给的是可复查的原则。</li>
+<li>不含具体软件版本的功能差异、插件兼容与机器性能上限。</li>
+<li>最终以目标项目上的回放和交付标准验收。</li>
+</ul>
 <blockquote>
 <p>意图分工：本页负责「达芬奇节点：节点不是滤镜」的可执行细节；同集群先读 <a href="https://post.tvcn.org/article/lut/">LUT：起点不是终点</a> 建立总判断，再回到本页。</p>
 </blockquote>
@@ -215,13 +272,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 5 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「达芬奇节点：节点不是滤镜」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
+<p>上游读 <a href="https://story.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>，下游读 <a href="https://shoot.tvcn.org/article/nd-filter/">ND 滤镜：白天大光圈怎么拍</a>，横向读 <a href="https://tools.tvcn.org/article/matte-box/">遮光斗：滤镜与漏光</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列节点流程与素材类型、室内外各一次；只讨论「达芬奇节点：节点不是滤镜」的选型与使用边界，不含外部实验室测试；不适用于具体软件版本差异、插件兼容与机器性能上限。文中节点数量与顺序均为判据示例，不是硬性规定。</p></aside>
 <div class="related"><a href="/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-backup-321/">3-2-1 备份：从卡到异地 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/nle-compare/">← 上一篇</a>
+    <a href="../../article/crew-management/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/ai-video-tool/">下一篇 →</a>
+    <a href="../../article/deep-ai-toolchain/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

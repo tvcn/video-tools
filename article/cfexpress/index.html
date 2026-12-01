@@ -51,30 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>CFexpress 卡：速度与发热</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>CFexpress 卡：速度与发热</h1><p class="article-deck">CFexpress 卡先看持续写入和发热，不看峰值；拍长条时，热降速比容量更致命。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>CFexpress 卡：速度与发热</h1><p class="article-deck">CFexpress 卡先看持续写入和发热，不看峰值；拍长条时，热降速比容量更致命。</p><div class="article-meta"><span>8 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么峰值不是长镜头的指标</a></li><li><a href="#section-9">什么时候不必买最高规格</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>只拍低码率照片或短视频时，不必为最高规格付钱。卡的速度超过机身写入上限，多出的钱不会变成画质。</p>
+<article class="article-body"><p>只拍低码率照片或短视频时，不必为最高规格付钱。卡的速度超过机身写入上限，多出的钱不会变成画质。本页把「峰值速度」和「持续写入」当成两件独立的事：先看机身写入上限，再测持续写入会不会掉，最后算一天素材量的容量。三项各自成立，这张卡才算能用——混在一起看广告数字，最容易在长镜头中途停下来。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="cfexpress-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/cfexpress.svg" width="1280" height="700" alt="CFexpress 卡：速度与发热 工作图：结论、步骤与验收">
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/camera-choice.svg" width="1280" height="720" alt="CFexpress 卡：速度与发热与相机怎么选：先看约束，不看品牌的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“CFexpress 卡先看持续写入和发热，不看峰值”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：按顺序做，每一步都留下可复核的记录</p>
-<p>结论：CFexpress 卡先看持续写入和发热，不看峰值；拍长条时，热降速比容量更致命。</p>
-<p><strong>执行步骤</strong></p>
-<ol>
-<li>录 10 分钟最高码率，摸卡温度</li>
-<li>拷到 SSD，测持续写入是否掉速</li>
-<li>掉速就换卡或降码率</li>
-</ol>
-<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
-<p><strong>选型先看什么</strong></p>
-<ul><li><strong>持续写入：</strong>看持续写入，不看峰值；高码率录制几分钟后掉速的卡，会在长镜头中途停。</li><li><strong>发热：</strong>卡和读卡器都会热；连续拷卡时降速或掉盘，说明散热不够。</li><li><strong>容量与备份：</strong>按一天拍摄量和双卡备份算，不要按“能录多久”的广告数字算。</li></ul>
-
+<p>任务：用一次最高码率连录、一次到 SSD 的持续写入测量，分别判断这张卡会不会中途掉速、机身能不能吃下它的速度，再决定要不要为更高规格付钱。</p>
+<p>结论：先对齐机身写入上限，再测持续写入和发热，最后按双备份算容量。厂商标的峰值只在几秒内成立，长镜头靠的是持续写入；卡速超过机身写入上限时，多付的钱不会变成画质。三项里任何一项不达标，就换卡或降码率，不要用「广告写能录多久」覆盖它。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -86,55 +82,90 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：录 10 分钟最高码率，摸卡温度；再拷贝到 SSD，测持续写入是否掉速</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>机身支持 CFexpress 且目标码率明确</td>
+<td>机身官方规格与所选录制格式/码率</td>
+<td>卡再快也受限于机身写入上限；先查机身再选卡</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：录 10 分钟最高码率，摸卡温度</td>
-<td>别只看峰值写入；十分钟后热降速，长条就会断</td>
+<td>最长单条时长与连续录制密度</td>
+<td>这一场最长镜头多久、连录条数</td>
+<td>短片、低码率照片看不出热降速，长条才会暴露</td>
+</tr>
+<tr>
+<td>读卡器与拷贝链路的散热</td>
+<td>读卡器是否带散热、连续拷多张卡</td>
+<td>卡没掉速但读卡器掉盘，问题在读卡器不在卡</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不覆盖具体型号的价格、固件兼容与个体品控</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>录 10 分钟最高码率，摸卡温度；再拷贝到 SSD，测持续写入是否掉速。</p>
-
-<ol><li>录 10 分钟最高码率，摸卡温度。</li><li>拷到 SSD，测持续写入是否掉速。</li><li>掉速就换卡或降码率。</li></ol>
-
+<p>三步分开测，每步留下记录，不要同时改卡和码率。</p>
+<p><strong>第一步：对齐机身写入上限</strong></p>
+<ol>
+<li>查机身官方规格，确认目标格式的实际码率，以及支持哪一代 CFexpress（A/B/C 型别混用）。</li>
+<li>若卡的持续写入明显高于机身写入上限，多出的速度用不上——按上限选卡，不按峰值数字选。</li>
+</ol>
+<p><strong>第二步：测持续写入与发热</strong></p>
+<ol start="3">
+<li>用目标格式的最高码率连录 10 分钟，中途记录是否停录，并摸卡温。</li>
+<li>拷贝到 SSD，看持续写入曲线有没有随卡温升高而明显掉速。</li>
+<li>中途停录或掉速：先换一张卡复测，仍掉速再降码率——一次只改一个变量。</li>
+</ol>
+<p><strong>第三步：按双备份算容量</strong></p>
+<ol start="6">
+<li>按一天实际拍摄量和双卡备份算需要几张卡，不按广告的「可录时长」算。</li>
+<li>记下这张卡在这一机身上的可用边界（最高码率 × 可连录时长），作为下一场的选型依据。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：CFexpress 卡先看持续写入和发热</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。用 1 台支持 CFexpress 的机身、2 张不同标称速度的卡，在最高码率下连录 10 分钟并拷入 1 块 SSD；按 2 份备份算卡数。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>录 10 分钟最高码率，摸卡温度</td>
-<td>[ ] 最高码率连录 10 分钟没有中断，卡温有记录</td>
+<td>查 1 个机身写入上限与 1 个目标码率，确认 1 个卡型</td>
+<td>写入上限有 1 个明确数字，卡型对得上</td>
 </tr>
 <tr>
 <td>2</td>
-<td>拷到 SSD，测持续写入是否掉速</td>
-<td>[ ] 拷到 SSD 的持续写入曲线没有明显掉速</td>
+<td>最高码率连录 10 分钟，记停录与卡温 2 项</td>
+<td>10 分钟内 0 次停录，卡温有 1 条记录</td>
 </tr>
 <tr>
 <td>3</td>
-<td>掉速就换卡或降码率</td>
-<td>[ ] 掉速时有换卡或降码率的处理方案</td>
+<td>拷入 1 块 SSD，看 1 条持续写入曲线</td>
+<td>曲线随卡温升高出现 0 处明显掉速</td>
+</tr>
+<tr>
+<td>4</td>
+<td>换 1 张卡在同 1 码率下重录 10 分钟</td>
+<td>掉速跟卡走还是跟机身走，有 1 个结论</td>
+</tr>
+<tr>
+<td>5</td>
+<td>按 1 天 8 小时素材量与 2 份备份算卡数</td>
+<td>得出 1 个卡数，不是广告里的可录时长</td>
+</tr>
+<tr>
+<td>6</td>
+<td>记下 1 组可用边界（码率×连录时长），请 1 人复测 10 分钟</td>
+<td>对方 0 个疑问复现同一边界</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 2 步若连录 10 分钟中途停录，换 1 张持续写入达标的卡，在同 1 码率下重录 10 分钟复验，不要按广告时长选卡。</p>
+<p>最终决定：保留连录 10 分钟不停、拷卡 0 处掉速、容量够 2 份备份的最低成本卡；更高规格只在确实能录更长时才买。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -147,28 +178,32 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>录 10 分钟最高码率，摸卡温度。</td>
-<td>拷到 SSD，测持续写入是否掉速。</td>
-<td>[ ] 最高码率连录 10 分钟没有中断，卡温有记录</td>
+<td>高码率连录中途停，卡明显发烫</td>
+<td>换持续写入达标、散热更好的卡</td>
+<td>降低录制码率或帧率</td>
+<td>同码率重录 10 分钟不中断</td>
 </tr>
 <tr>
-<td>别只看峰值写入；十分钟后热降速，长条就会断。</td>
-<td>掉速就换卡或降码率。</td>
-<td>别只看峰值写入；十分钟后热降速，长条就会断。</td>
-<td>[ ] 拷到 SSD 的持续写入曲线没有明显掉速</td>
+<td>卡没停录，但拷到 SSD 时掉速或掉盘</td>
+<td>换带散热的读卡器，分张拷</td>
+<td>让卡冷却后再拷</td>
+<td>连续拷多张卡不再掉盘</td>
 </tr>
 <tr>
-<td>CFexpress 卡先看持续写入和发热</td>
-<td>按顺序做，每一步都留下可复核的记录</td>
-<td>别只看峰值写入；十分钟后热降速，长条就会断。</td>
-<td>[ ] 掉速时有换卡或降码率的处理方案</td>
+<td>卡标称速度远高于机身写入上限</td>
+<td>按机身上限选更便宜的卡</td>
+<td>把预算放到容量或第二张卡</td>
+<td>同码率下两卡录出的文件无差异</td>
+</tr>
+<tr>
+<td>只拍低码率照片或短视频</td>
+<td>不买最高规格卡</td>
+<td>优先容量与可靠性</td>
+<td>一天素材量加双备份算出的卡数够用</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别只看峰值写入；十分钟后热降速，长条就会断。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -179,33 +214,49 @@
 </thead>
 <tbody>
 <tr>
-<td>别只看峰值写入；十分钟后热降速，长条就会断</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>长镜头录到一半自动停</td>
+<td>标称是峰值速度，持续写入撑不住该码率</td>
+<td>换持续写入达标的卡，或降码率后复测 10 分钟</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>连录前几分钟正常、后面开始掉帧</td>
+<td>卡温升高触发热降速</td>
+<td>换散热好的卡、降低码率，或分段录</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>卡没掉速但读卡器拷一半掉盘</td>
+<td>读卡器散热不足，不是卡的问题</td>
+<td>换带散热的读卡器、分张拷，避免连续满载</td>
+</tr>
+<tr>
+<td>买了最快卡画质却没变好</td>
+<td>卡速超过机身写入上限，多余速度用不上</td>
+<td>按机身上限选卡，省下的钱加容量或第二张卡</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
-<p><a href="../../assets/templates/cfexpress-record.zh.md" download>下载CFexpress 卡：速度与发热工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">为什么峰值不是长镜头的指标</h2>
+<p>厂商标的峰值速度通常只在极短时间、空卡、低温下成立，而长镜头考验的是持续写入：码率能否在整条里稳定维持。两者测法不同——峰值看瞬间最大值，持续写入看几分钟后的曲线是否掉。把峰值当选型依据，短片看不出问题，一到长条就中途停录。所以这张卡能不能用，要看它在你的机身上、你的码率下连录 10 分钟的结果，而不是包装上的最大数字。</p>
+<h2 id="section-9">什么时候不必买最高规格</h2>
+<p>低码率照片、短视频、或机身本身写入上限不高的场景，最高规格卡的多余速度用不上。这时候更该把钱放在容量和可靠性上：按一天素材量加双备份算够几张卡，选持续写入达标、评价稳定的型号即可。判断标准只有一个——这一场因为卡速不够丢掉的镜头，比升级卡多花的钱更贵吗？如果不是，就不升级。</p>
+<h2 id="section-10">验收</h2>
 <ul>
-<li>[ ] 最高码率连录 10 分钟没有中断，卡温有记录</li>
-<li>[ ] 拷到 SSD 的持续写入曲线没有明显掉速</li>
-<li>[ ] 掉速时有换卡或降码率的处理方案</li>
-<li>[ ] 来源边界与适用条件已写明</li>
+<li>[ ] 目标格式最高码率连录 10 分钟不中断，卡温有记录</li>
+<li>[ ] 拷入 SSD 的持续写入曲线没有明显掉速</li>
+<li>[ ] 确认卡速与机身写入上限匹配，没有为用不上的速度付钱</li>
+<li>[ ] 按一天素材量与双备份算出卡数，而非广告时长</li>
+<li>[ ] 换卡/降码率等修复动作都有前后对比</li>
 </ul>
-<ul><li>最高码率连录 10 分钟没有中断，卡温有记录。</li><li>拷到 SSD 的持续写入曲线没有明显掉速。</li><li>掉速时有换卡或降码率的处理方案。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
+<h2 id="section-11">可复用产出</h2>
+<p><a href="../../assets/templates/cfexpress-record.zh.md" download>下载CFexpress 卡：速度与发热工作记录模板（Markdown）</a></p>
+<p>模板含条件表、三步测试的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、卡型/固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>峰值、持续写入、发热是三类独立问题，本页分别测试，不把其中一项的结论套用到另一项。</li>
+<li>机身、码率与团队习惯会改变临界值；最终以目标项目上的回放和交付标准验收。</li>
+</ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -217,13 +268,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 3 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「CFexpress 卡：速度与发热」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
+<p>上游读 <a href="https://tvcn.org/article/path-career/">职业与接单</a>，下游读 <a href="https://animation.tvcn.org/article/weight/">重量：落地的加速度</a>，横向读 <a href="https://tools.tvcn.org/article/tripod/">三脚架：云台与承重</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列机身/码率与室内外各一次；只讨论「CFexpress 卡：速度与发热」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中码率、时长与卡温均为判据示例，不是测量结果。</p></aside>
 <div class="related"><a href="/article/cine-camera/">电影机：传感器、卡口、录制 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/cloud-render/">云渲染：成本与传输 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/scope-monitor/">← 上一篇</a>
+    <a href="../../article/casting/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/ssd-raid/">下一篇 →</a>
+    <a href="../../article/cine-camera/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

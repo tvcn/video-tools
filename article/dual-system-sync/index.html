@@ -86,7 +86,7 @@
 <tr>
 <td>核心用途</td>
 <td>摘要与现场说明：拍手 3 次，录机也录；后期对波形，再对时间码，偏差小于 1 帧</td>
-<td>本页只解决「双系统合板：拍手与时间码」这一个问题；不替代 导出失败排查：编码、磁盘、权限、H.264 导出：码率与兼容、双系统录音：合板不靠猜。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 ## 参考与延伸阅读 - [S23] <a href="https://www.smpte.org/standards">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 - [S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216">IETF：RFC 8216（HLS）</a> — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试</td>
+<td>本页只解决「双系统合板：拍手与时间码」这一个问题；不替代 导出失败排查：编码、磁盘、权限、H.264 导出：码率与兼容、双系统录音：合板不靠猜。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</td>
 </tr>
 <tr>
 <td>现场条件</td>
@@ -113,6 +113,7 @@
 
 <h2 id="section-5">完整例子</h2>
 <p>代入本页对象复现一次：拍手 3 次，录机也录。</p>
+<p>复算：拍手 3 次且录机也录，取 30 秒窗口对齐；30 秒内 3 次拍手都落在 1 帧以内，才算双系统同步成立。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -176,6 +177,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-deadline/">时间不够</a>，下游读 <a href="https://shoot.tvcn.org/article/dual-system-sound/">双系统录音：合板不靠猜</a>，横向读 <a href="https://tools.tvcn.org/article/sync-multicam/">多机位同步：时间码与手动</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S23] <a href="https://www.smpte.org/standards">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -183,9 +185,9 @@
 </ul></aside>
 <div class="related"><a href="/article/export-fail-fix/">导出失败排查：编码、磁盘、权限 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/export-h264/">H.264 导出：码率与兼容 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/dual-system-sound/">双系统录音：合板不靠猜 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/lav-hidden/">← 上一篇</a>
+    <a href="../../article/dof-calculator/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/room-tone-record/">下一篇 →</a>
+    <a href="../../article/export-fail-fix/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

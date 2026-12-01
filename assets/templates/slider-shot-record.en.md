@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rehearse once and mark start and end. Do not look for the position after rolling | Rehearse once and mark start and end. Do not look for the position after rolling | Start hold, three-second travel, and end hold are timecoded. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

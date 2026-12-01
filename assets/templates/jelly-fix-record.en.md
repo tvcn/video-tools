@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Pan across a railing or window and review whether straight lines bend | Pan across a railing or window and review whether straight lines bend | A pan across a railing or window was shot and straight lines reviewed |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

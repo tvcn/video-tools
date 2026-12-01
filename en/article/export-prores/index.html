@@ -58,15 +58,15 @@
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="export-prores-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/export-prores-en.svg" alt="Structure diagram for ProRes Export: Archive and Delivery.">
-  <figcaption>Watch “Archive in ProRes 422 HQ.” and “Deliver in 422.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Archive in ProRes 422 HQ." and "Deliver in 422."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：For “ProRes Export: Archive and Delivery”, check three directions first.…</p>
-<p>Conclusion：ProRes is for archive and regrading, not direct upload everywhere; big files, but editable.</p>
+<p>Task:For "ProRes Export: Archive and Delivery", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows</p>
+<p>Conclusion:ProRes is for archive and regrading, not direct upload everywhere; big files, but editable.</p>
 <p><strong>Three causes</strong></p>
-<p>For “ProRes Export: Archive and Delivery”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p>
+<p>For "ProRes Export: Archive and Delivery", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Cause</th><th scope="col">Signal on set</th><th scope="col">Five-minute test</th></tr></thead><tbody><tr><td>Wrong profile</td><td>Using ProRes 422 LT as a master leaves no room for grading</td><td>Archive with 422 HQ or 4444</td></tr><tr><td>Wrong colour space</td><td>Mislabeled Log/Rec.709 shifts colour downstream</td><td>Follow the project colour pipeline</td></tr><tr><td>Not enough storage</td><td>ProRes files are large and the write fails halfway</td><td>Reserve twice the space and verify</td></tr></tbody></table></div></div>
 
 <p><strong>On-set diagnosis</strong></p>
@@ -77,7 +77,7 @@
 <ol><li>Archive/grading: ProRes 422 HQ; alpha or maximum: 4444.</li><li>Proxy/offline: ProRes Proxy or 422 LT; never use them as the final master.</li><li>Keep source frame rate, colour space and audio channels; do not change them here.</li><li>Checksum the export to confirm the file is complete.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
@@ -91,8 +91,8 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Archive in ProRes 422 HQ and de…</td>
-<td>This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test</td>
+<td>Summary and field note: Archive in ProRes 422 HQ and deliver 422</td>
+<td>This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</td>
 </tr>
 <tr>
 <td>Field conditions</td>
@@ -113,6 +113,7 @@
 
 <h2 id="section-5">Worked example</h2>
 <p>Reproduce once with this page's object: Archive in ProRes 422 HQ.</p>
+<p>Recompute: archive in ProRes 422 HQ, deliver 422, export a separate H.264 for the platform, reserve 2 times the space, and verify 60 seconds of footage over 10 minutes.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -125,21 +126,21 @@
 </thead>
 <tbody>
 <tr>
-<td>This page only covers “ProRes Export: Archive and Delivery”; it…</td>
+<td>This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look</td>
 <td>Archive in ProRes 422 HQ.</td>
 <td>Deliver in 422.</td>
 <td>Archive is ProRes 422 HQ and regradable.</td>
 </tr>
 <tr>
-<td>Do not treat ProRes as a platform delivery format; it…</td>
-<td>Do not upload ProRes to platforms; the file is too…</td>
-<td>Check 1 is only staged (“Archive is ProRes 422 HQ…</td>
+<td>Do not treat ProRes as a platform delivery format; it gets compressed back to H</td>
+<td>Do not upload ProRes to platforms; the file is too large</td>
+<td>Check 1 is only staged ("Archive is ProRes 422 HQ and regradable")</td>
 <td>Client delivery is 422 within the contracted size.</td>
 </tr>
 <tr>
 <td>ProRes is for archive and regrading</td>
-<td>For “ProRes Export: Archive and Delivery”, check three directions first.…</td>
-<td>With “ProRes Export: Archive and Delivery”, these three moves make…</td>
+<td>For "ProRes Export: Archive and Delivery", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows</td>
+<td>With "ProRes Export: Archive and Delivery", these three moves make it worse</td>
 <td>A separate H.264 upload exists; ProRes is not uploaded.</td>
 </tr>
 </tbody>
@@ -147,17 +148,17 @@
 <h2 id="section-7">Failure and fix</h2>
 <p>Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</p>
 
-<p>With “ProRes Export: Archive and Delivery”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p>
+<p>With "ProRes Export: Archive and Delivery", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Failure</th><th scope="col">Why it gets worse</th><th scope="col">Replace with</th></tr></thead><tbody><tr><td>Upload ProRes to a platform</td><td>The file is huge and gets rejected or transcoded</td><td>Make a separate H.264 deliverable</td></tr><tr><td>Use LT as master</td><td>There is too little room for grading and shadows break</td><td>Use HQ for the master</td></tr><tr><td>Ignore audio</td><td>Wrong audio channels are discovered in post</td><td>Check before export</td></tr></tbody></table></div></div>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Archive is ProRes 422 HQ and regradable”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Client delivery is 422 within the contracted s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Archive is ProRes 422 HQ and regradable"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Client delivery is 422 within the contracted size"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/export-prores-record.en.md" download>Download the ProRes Export: Archive and Delivery work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
 <h2 id="section-9">Check</h2>
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Check</th><th scope="col">Pass line</th><th scope="col">Log</th></tr></thead><tbody><tr><td>Profile</td><td>Matches the pipeline position</td><td>MediaInfo</td></tr><tr><td>Colour</td><td>Tags match the project</td><td>Import into NLE</td></tr><tr><td>Integrity</td><td>Checksum matches and the last frame decodes</td><td>Verify</td></tr><tr><td>Audio</td><td>Channels and sample rate are correct</td><td>Listen separately</td></tr></tbody></table></div></div>
 
 <p>This page passes on three observable checks, not slogans:</p>
@@ -166,7 +167,7 @@
 <ul><li>Archive is ProRes 422 HQ and regradable.</li><li>Client delivery is 422 within the contracted size.</li><li>A separate H.264 upload exists; ProRes is not uploaded.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Archive in ProRes 422 HQ.”. Record two numbers: what you need and what the gear actually gives.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Archive in ProRes 422 HQ.". Record two numbers: what you need and what the gear actually gives.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -178,16 +179,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/deep-delivery-risk/">Delivery Risk: From Master to Client Sign-Off</a> upstream, <a href="https://post.tvcn.org/en/article/archive-reuse/">Archive and Asset Reuse: Make the Next Film Faster</a> downstream and <a href="https://tools.tvcn.org/en/article/export-h264/">H.264 Export: Bitrate and Compatibility</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/exposure-check/">Exposure Check: Waveform, Zebra, False Color <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/field-monitor/">Field Monitor: Brightness, Scopes, LUT <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
     <a href="../../../en/article/export-h264/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/backup-3-2-1/">Next →</a>
+    <a href="../../../en/article/exposure-check/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

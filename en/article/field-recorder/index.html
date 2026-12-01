@@ -51,30 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Field Recorder: 32-Bit Is Not Magic</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Field Recorder: 32-Bit Is Not Magic</h1><p class="article-deck">32-bit float can rescue clipping, not dialogue eaten by wind; mic and placement still come first.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Field Recorder: 32-Bit Is Not Magic</h1><p class="article-deck">32-bit float can rescue clipping, not dialogue eaten by wind; mic and placement still come first.</p><div class="article-meta"><span>9 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why float cannot rescue wind</a></li><li><a href="#section-9">When not to use a separate recorder</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Limits</a></li><li><a href="#section-13">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>If one camera input is enough and sound is controlled, a separate recorder adds a sync step; solve mic distance and camera preamp first. Do not hide missing monitoring behind more gear.</p>
+<article class="article-body"><p>If one camera input is enough and sound is controlled, a separate recorder adds a sync step; solve mic distance and camera preamp first. Do not hide missing monitoring behind more gear. This page uses one clipped take and one wind test to draw the real line of 32-bit float.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
-<figure class="article-diagram" data-media-id="field-recorder-core" data-image-nature="editorial-illustration">
-  <img src="../../../assets/notes/field-recorder-en.svg" width="1280" height="700" alt="Work map for Field Recorder: 32-Bit Is Not Magic: answer, steps and acceptance.">
-  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figure data-media-id="field-recorder-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/field-recorder-en.svg" alt="Structure diagram for Field Recorder: 32-Bit Is Not Magic.">
+  <figcaption>Watch "deliberately clip once and see if it recovers" and "test wind to confirm it cannot"; find the real boundary of float recording. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="audio-position-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/audio-position-en.svg" width="1280" height="720" alt="Comparison diagram of Field Recorder: 32-Bit Is Not Magic and Audio Basics: Mic Position Beats Price.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/audio-position/">Audio Basics: Mic Position Beats Price</a>: check whether The left side compares lavalier, then verify 32-bit float can rescue clipping, not dialogue eaten by wind here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Follow the order and keep a checkable record at each…</p>
-<p>Conclusion：32-bit float can rescue clipping, not dialogue eaten by wind; mic and placement still come first.</p>
-<p><strong>Steps to run</strong></p>
-<ol>
-<li>Channels and preamps: how many independent inputs, phantom power and gain range; preamp noise matters more than a 32-bit claim</li>
-<li>Limits of 32-bit: it rescues a clipped peak, not a missing lav, a stopped record or wind in the capsule; still watch levels and monitor</li>
-<li>Media and power: card type, dual-card backup, battery runtime and external power; a card change must not stop recording</li>
-</ol>
-<p>Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.</p>
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Channels and preamps:</strong> how many independent inputs, phantom power and gain range; preamp noise matters more than a 32-bit claim.</li><li><strong>Limits of 32-bit:</strong> it rescues a clipped peak, not a missing lav, a stopped record or wind in the capsule; still watch levels and monitor.</li><li><strong>Media and power:</strong> card type, dual-card backup, battery runtime and external power; a card change must not stop recording.</li></ul>
-
+<p>Task: record a quiet line, clip it on purpose, then record a wind test — use the three to find what 32-bit float can and cannot rescue.</p>
+<p>Conclusion: 32-bit float rescues clipping, not dialogue eaten by wind — mic and placement still come first. Float gives headroom, not a quality insurance: it saves an over-hot signal peak, not a missing lav, a stopped record or wind in the capsule. Levels and monitoring stay non-negotiable.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -86,56 +82,74 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Record a quiet line with peaks at -12 dB, then clip it on purpose and see whether 32-bit float recovers it</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>Mic-to-mouth distance</td>
+<td>Lav at the collar, about a hand's span from the mouth; record a line and check placement</td>
+<td>Float cannot fix a distant mic or clothing rustle</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Channels and preamps: how many independent inputs, phantom power and gain range; preamp noise matters more than a 32-bit claim</td>
-<td>Do not treat 32-bit as universal insurance; it cannot save wind noise or bad placement</td>
+<td>Clipping recoverable, noise floor not</td>
+<td>Push peaks past 0 dBFS on purpose, pull gain back in playback and check intelligibility</td>
+<td>Treating float as universal insurance while ignoring preamp noise and wind</td>
+</tr>
+<tr>
+<td>Channels, preamps and power</td>
+<td>Inputs needed, phantom power, gain range; card type, dual-card backup, battery runtime</td>
+<td>A card change that stops recording, a dead battery or a loose plug is worse than average sound</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The experience note covers listed conditions only, not a lab test</td>
+<td>Experience note at the end</td>
+<td>No pricing, firmware compatibility or unit-level QC here</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Record a quiet line with peaks at -12 dB, then clip it on purpose and see whether 32-bit float recovers it.</p>
-
-<p>32-bit float can rescue clipping but not dialogue eaten by wind; microphone and position still come first.</p>
-<ol><li>Record quiet dialogue with peaks at -12 dB.</li><li>Deliberately clip once and see whether 32-bit recovers it.</li><li>Test wind and confirm float cannot rescue it; do not treat it as insurance.</li></ol>
-
+<p>Three independent tests in order:</p>
+<ol>
+<li>Record a quiet line with peaks around −12 dB; play back and check whether the noise floor is audible.</li>
+<li>Deliberately push the peaks past 0 dBFS to clip; pull the gain down in playback and see whether float restores intelligibility.</li>
+<li>Blow across the mic, or record without wind protection; confirm float cannot rescue dialogue swallowed by wind.</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: 32-bit float can rescue clipping</p>
+<p>Conditions: a TVCN-authored composite drill, not a client case or lab test. Indoors and outdoors once each, 1 lavalier and 1 recorder; use 3 tests to see what 32-bit float saves and what it cannot.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Channels and preamps: how many independent inputs, phantom power and gain range; preamp noise matters more than a 32-bit claim</td>
-<td>[ ] Quiet dialogue peaks near -12 dB with audible…</td>
+<td>Record 1 quiet line with peaks near −12 dB</td>
+<td>Peaks sit near −12 dB and noise is audible but under the line</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Limits of 32-bit: it rescues a clipped peak, not a missing lav, a stopped record or wind in the capsule; still watch levels and monitor</td>
-<td>[ ] Deliberate clipping is recovered to intelligibility in 32-bit</td>
+<td>Deliberately clip once past 0 dBFS, then lower gain on playback</td>
+<td>The clipped part is intelligible after 32-bit with 0 hard distortions</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Media and power: card type, dual-card backup, battery runtime and external power; a card change must not stop recording</td>
-<td>[ ] A wind test proves float cannot rescue wind-eaten…</td>
+<td>Record 1 wind passage with no windscreen</td>
+<td>Wind covers the line and float recovers 0 of it, proving it is no insurance</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Record to 2 cards and swap 1 mid-take</td>
+<td>The other card keeps recording while 1 stops, with 0 lost clips</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Play back once and check 3 items, peaks, intelligibility and monitoring</td>
+<td>All 3 are logged, not left to float as a safety net</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if you expect 32-bit float to rescue a line swallowed by wind in step 3, playback shows 0 recovery; add a windscreen or move the mic closer and record once more, not treat float as audio insurance that replaces mic distance.</p>
+<p>Final decision: use float as level headroom and keep 3 things, mic distance, wind protection and monitoring; missing 1 means no reliable recording.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -148,28 +162,32 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Record quiet dialogue with peaks at -12 dB.</td>
-<td>Deliberately clip once and see whether 32-bit recovers it.</td>
-<td>[ ] Quiet dialogue peaks near -12 dB with audible…</td>
+<td>Dialogue peaks above 0 dBFS</td>
+<td>Record in 32-bit and pull gain back into an intelligible range in post</td>
+<td>Lower preamp gain and re-record on the spot</td>
+<td>After pulling gain down, the clipped passage remains intelligible</td>
 </tr>
 <tr>
-<td>Do not treat 32-bit as universal insurance; it cannot save…</td>
-<td>Test wind and confirm float cannot rescue it; do not…</td>
-<td>Do not treat 32-bit as universal insurance; it cannot save…</td>
-<td>[ ] Deliberate clipping is recovered to intelligibility in 32-bit</td>
+<td>Dialogue is buried in wind</td>
+<td>Add a wind muff or re-aim the mic toward the source</td>
+<td>Re-record from a sheltered position</td>
+<td>The same line is clear with wind protection, without relying on float</td>
 </tr>
 <tr>
-<td>32-bit float can rescue clipping</td>
-<td>Follow the order and keep a checkable record at each…</td>
-<td>Do not treat 32-bit as universal insurance; it cannot save…</td>
-<td>[ ] A wind test proves float cannot rescue wind-eaten…</td>
+<td>A quiet line has an audible noise floor</td>
+<td>Move the mic closer and raise preamp gain, do not expect float to cut noise</td>
+<td>Switch to a lower-noise preamp</td>
+<td>Peaks stay near −12 dB while the noise floor drops noticeably</td>
+</tr>
+<tr>
+<td>One camera input is enough and sound is controlled</td>
+<td>Record straight into camera and skip the sync step</td>
+<td>Add a separate recorder only for key dialogue</td>
+<td>In-camera audio lines up with the picture and adds no sync error</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not treat 32-bit as universal insurance; it cannot save wind noise or bad placement.</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -180,39 +198,52 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not treat 32-bit as universal insurance; it cannot save wind noise or bad placement</td>
-<td>A key condition was ignored</td>
-<td>Record conditions and repeat once</td>
+<td>You trusted 32-bit yet the clipped passage still distorts</td>
+<td>Float was treated as universal insurance while the preamp hard-clipped</td>
+<td>Pull gain down in playback to verify intelligibility; lower gain and re-record if needed</td>
 </tr>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>A one-page conclusion was used in another scene</td>
-<td>Read the matching page instead of adding more specs here</td>
+<td>The recorded dialogue is all wind</td>
+<td>No wind protection, mic facing the wind, wrong placement</td>
+<td>Add a muff, re-aim and move closer, then re-record; float cannot fix wind</td>
 </tr>
 <tr>
-<td>Specs or style labels replace observable criteria</td>
-<td>No concrete action or check was written</td>
-<td>Rewrite as steps and acceptance lines</td>
+<td>A quiet line is buried in the noise floor</td>
+<td>The mic is too far and preamp gain too low</td>
+<td>Move the mic closer and raise gain; do not expect float to suppress noise</td>
+</tr>
+<tr>
+<td>Recording stopped while swapping the card</td>
+<td>No dual-card backup; the swap interrupted recording</td>
+<td>Record to two cards at once, or use external power for continuous recording</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Reusable output</h2>
-<p><a href="../../../assets/templates/field-recorder-record.en.md" download>Download the Field Recorder: 32-Bit Is Not Magic work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<h2 id="section-9">Check</h2>
+<h2 id="section-8">Why float cannot rescue wind</h2>
+<p>Clipping is a signal exceeding the recording ceiling — 32-bit float lifts that ceiling so far that the over-hot peak is still there, and pulling down gain in post restores it. Wind is not clipping: it is broadband noise driven straight into the capsule, layered onto the dialogue, and float cannot tell which part is noise. What can be rescued is a level problem; what cannot is an acoustic problem — mic distance, wind protection and placement belong to the latter. Keep that line clear and you will not use a spec to hide missing monitoring and placement.</p>
+<h2 id="section-9">When not to use a separate recorder</h2>
+<p>With a single camera feed, controlled sound and no need for multiple tracks, a separate recorder only adds a sync step. Fixing mic distance and the camera preamp often does more than adding another device. One test: is the extra time and error risk from adding a recorder, syncing timecode and merging tracks worth more than the headroom it gives? If so, keep it simple with in-camera audio.</p>
+<h2 id="section-10">Check</h2>
 <ul>
-<li>[ ] Quiet dialogue peaks near -12 dB with audible noise floor</li>
+<li>[ ] A quiet line peaks near −12 dB with an audible noise floor that does not cover the dialogue</li>
 <li>[ ] Deliberate clipping is recovered to intelligibility in 32-bit</li>
 <li>[ ] A wind test proves float cannot rescue wind-eaten dialogue</li>
-<li>[ ] Source boundary and conditions are written down</li>
+<li>[ ] Mic distance, wind protection and monitoring are all in place</li>
+<li>[ ] A judgement is made on whether a separate recorder is needed here (sync cost)</li>
 </ul>
-<ul><li>Quiet dialogue peaks near -12 dB with audible noise floor.</li><li>Deliberate clipping is recovered to intelligibility in 32-bit.</li><li>A wind test proves float cannot rescue wind-eaten dialogue.</li></ul>
-
+<h2 id="section-11">Reusable output</h2>
+<p><a href="../../../assets/templates/field-recorder-record.en.md" download>Download the Field Recorder: 32-Bit Is Not Magic work record (Markdown)</a></p>
+<p>The template has a condition sheet, clipping and wind test log, failure attribution and an acceptance column. Record only observable facts, not spec labels.</p>
+<h2 id="section-12">Limits</h2>
+<ul>
+<li>This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.</li>
+<li>No pricing, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
+<li>Clipping, wind, noise floor and sync are four independent judgements; each has its own test here and the float conclusion is not transferred to acoustic problems.</li>
+<li>Environment and preamps shift the thresholds; acceptance is always on the target project's playback and delivery standard.</li>
+</ul>
 <blockquote>
-<p>Intent split: this page covers the practical details of “Field Recorder: 32-Bit Is Not Magic”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "Field Recorder: 32-Bit Is Not Magic"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-
 <!-- INTENT_SCOPE --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
@@ -222,17 +253,18 @@
 <div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
-<p class="intent-scope">Intent split: this page covers the practical details of “Field Recorder: 32-Bit Is Not Magic”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
+<p class="intent-scope">Intent split: this page covers the practical details of "Field Recorder: 32-Bit Is Not Magic"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Field Recorder: 32-Bit Is Not Magic”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
+<p>Read <a href="https://tvcn.org/en/article/tool-card-audio-kit/">Audio Starter Kit</a> upstream, <a href="https://shoot.tvcn.org/en/article/dual-system-sound/">Dual-System Sound: Slate and Timecode</a> downstream and <a href="https://tools.tvcn.org/en/article/timecode/">Timecode: Sync Without Guessing</a> sideways.</p>
+<h2 id="section-13">Experience note</h2>
+<p>Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mic and recorder, with quiet, clipped and wind takes once each; it covers the selection and use limits of "Field Recorder: 32-Bit Is Not Magic", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The −12 dB and 0 dBFS figures are example criteria, not measurements.</p></aside>
 <div class="related"><a href="../../../en/article/first-shoot-day/">Six Things to Write Down Before Your First Shoot Day <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/fluid-head/">Fluid Head: Pan and Tilt Need Drag <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/lav-system/">← Previous</a>
+    <a href="../../../en/article/field-monitor/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/headphone-monitor/">Next →</a>
+    <a href="../../../en/article/first-shoot-day/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

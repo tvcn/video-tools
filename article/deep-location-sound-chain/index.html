@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-location-sound-chain.svg" width="1280" height="720" alt="现场声音链：从麦克风到备份 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「录音机：32-bit 浮点」向右看：先用「小声对白峰值在 -12 dB 左右，底噪可听」定输入，再用「故意削波后 32-bit 能恢复可懂度」做动作，最后用「风噪测试证明浮点救不回被风吞掉的对白」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="field-recorder-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/field-recorder.svg" width="1280" height="720" alt="现场声音链：从麦克风到备份与录音机：32-bit 浮点的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/field-recorder/">录音机：32-bit 浮点</a>：看录音机的 32 位浮点怎么给整条链留余量；再回本页核自己的麦克风、无线、录音机、备份和场记有没有接成一条链，只升级一支麦克风不算。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「录音机：32-bit 浮点」「枪麦：指向性与离轴」「无线领夹系统：频段与备份」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「小声对白峰值在 -12 dB 左右，底噪可听」确定输入；再用「故意削波后 32-bit 能恢复可懂度」做一次最小动作；最后用「风噪测试证明浮点救不回被风吞掉的对白」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：把录音机、枪麦和无线领夹接成一条现场能用的声音链，交出一份别人能照着搭起来的记录。</p>
+<p>结论：输入以「小声对白峰值在 −12 dB 左右，底噪可听」锁定；动作以「故意削波后 32-bit 能恢复可懂度」检查；交接以「风噪测试证明浮点救不回被风吞掉的对白」判定。三项中任何一项不成立，就回到对应单页修那个点，不要拿整条链掩盖它。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -106,48 +111,57 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「小声对白峰值在 -12 dB 左右，底噪可听」。</li>
-<li>只按「录音机：32-bit 浮点」做 20 分钟最小动作，不加入「枪麦：指向性与离轴」的方法。</li>
-<li>接上「枪麦：指向性与离轴」：把「故意削波后 32-bit 能恢复可懂度」作为中途检查点，达不到就停在这里修。</li>
-<li>用「无线领夹系统：频段与备份」做对照，按「风噪测试证明浮点救不回被风吞掉的对白」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>小声说台词，把峰值控制在 −12 dB 左右，回放时底噪可听但不盖过对白。</li>
+<li>故意把一条录到削波，回放确认 32-bit 文件仍可懂，与正常那条一起存。</li>
+<li>同一句台词在 1 米、2 米、3 米各录一条，回放时指出从哪一米起环境声盖住对白。</li>
+<li>室外有风时先戴防风再录一条，和没戴防风那条对比；浮点救不回被风吞掉的字就记下来。</li>
+<li>到场扫频 2 分钟选干净频段，连录 2 分钟无断点，同时录一条独立备份轨。</li>
+<li>把麦距、防风、频段与备份设置存档，让下一个人按记录搭出同样链路。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。对象是一句重复台词，分别在 1 米、2 米、3 米录制；小声峰值按 −12 dB 设置，到场扫频 2 分钟。这些数字是执行时可调的条件，不是宣称的测量结果。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「小声对白峰值在 -12 dB 左右，底噪可听」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>小声说台词，把峰值控制在 −12 dB 左右并回放</td>
+<td>底噪可听但不盖过对白；不达标就先调麦距或增益</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「录音机：32-bit 浮点」</td>
-<td>「小声对白峰值在 -12 dB 左右，底噪可听」成立再继续，否则停在单点</td>
+<td>故意录一条削波，与正常那条一起回放</td>
+<td>削波那条仍能听懂，作为电平余量的证据存档</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「枪麦：指向性与离轴」并检查「故意削波后 32-bit 能恢复可懂度」</td>
-<td>两版只有一个变量不同</td>
+<td>同一句在 1 米、2 米、3 米各录一条</td>
+<td>能指出从哪一米起环境声盖住对白；超过 2 米的镜头准备领夹或吊杆</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「无线领夹系统：频段与备份」复核「风噪测试证明浮点救不回被风吞掉的对白」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>有风时戴防风录一条，与未戴防风那条对比</td>
+<td>浮点没削波但风声仍盖住字，就记为「浮点救不回」</td>
+</tr>
+<tr>
+<td>5</td>
+<td>扫频 2 分钟选频段，连录 2 分钟，并录一条备份轨</td>
+<td>选中的频段无断点，备份轨独立可用；出厂频段不直接开录</td>
+</tr>
+<tr>
+<td>6</td>
+<td>存档麦距、防风、频段与备份设置，请下一个人复现</td>
+<td>对方按记录搭出同样链路并得到同样的对白</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 4 步若戴防风后风声仍盖住对白，回到「风噪测试证明浮点救不回被风吞掉的对白」。只调麦向或换领夹其中一个变量，再录同一句；不要因为 32-bit 没有削波就判定这条可用。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>别把 32-bit 当万能保险；风噪和位置错误，它一样救不回来</td>
-<td>回到条件表第一行，把「小声对白峰值在 -12 dB 左右，底噪可听」写成可勾选判据</td>
+<td>以为 32-bit 能救，结果风噪和错位置照样救不回</td>
+<td>先摆好麦克风、戴防风，再谈电平余量</td>
 <td>先退回「录音机：32-bit 浮点」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>小声对白峰值在 −12 dB 左右，底噪可听但不盖过对白</td>
 </tr>
 <tr>
-<td>别用后期降噪救远距离枪麦；对白已经被环境盖住了</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>枪麦离得太远，对白被环境盖住</td>
+<td>把枪麦靠近声源、对准嘴，别指望后期降噪</td>
+<td>缩短到 10 分钟，只验证麦距这一点</td>
+<td>同一句靠近后清晰，被环境盖住的部分明显减少</td>
 </tr>
 <tr>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废</td>
-<td>把「风噪测试证明浮点救不回被风吞掉的对白」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>用出厂频段开录，撞上干扰整条废</td>
+<td>到场扫频 2 分钟，选干净频段并录备份轨</td>
+<td>干扰严重就换有线或领夹</td>
+<td>换频段后连录 2 分钟无断点，备份轨独立可用</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>交接后对方接不出同样的声音链</td>
+<td>补齐麦距、防风、频段与备份记录</td>
+<td>约定同条件复核时间，当场核对一次</td>
+<td>对方按记录独立搭出同样的链路</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,24 +210,24 @@
 </thead>
 <tbody>
 <tr>
-<td>别把 32-bit 当万能保险；风噪和位置错误，它一样救不回来</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「小声对白峰值在 -12 dB 左右，底噪可听」重写条件表第一行</td>
+<td>浮点录的削波救回了，风声却救不回</td>
+<td>风噪是声学问题，不是电平问题</td>
+<td>戴防风、调麦向，浮点只当电平余量用</td>
 </tr>
 <tr>
-<td>别用后期降噪救远距离枪麦；对白已经被环境盖住了</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>远距离枪麦的对白被环境吞掉</td>
+<td>麦距太远，降噪救不回已经盖住的对白</td>
+<td>靠近声源并对准，必要时换领夹</td>
 </tr>
 <tr>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「风噪测试证明浮点救不回被风吞掉的对白」改成具体动作或状态</td>
+<td>出厂频段一开录就全是干扰</td>
+<td>没到场扫频，撞上拥挤频段</td>
+<td>扫频 2 分钟换干净频段，并录一条备份轨</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>下一个人接不出同样的声音链</td>
+<td>麦距、防风、频段与备份没记录</td>
+<td>存档失败样本并补写链路日志，让对方独立复现</td>
 </tr>
 </tbody>
 </table></div>
@@ -225,12 +239,10 @@
 <li>[ ] 1 米、2 米、3 米各有一条同台词录音</li>
 <li>[ ] 回放能听出超过 2 米后对白被环境盖住</li>
 <li>[ ] 超过 2 米的镜头准备了领夹或吊杆替代</li>
-<li>[ ] 已用「小声对白峰值在 -12 dB 左右，底噪可听」「故意削波后 32-bit 能恢复可懂度」「风噪测试证明浮点救不回被风吞掉的对白」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] 每项判据与演练结果都已勾选记录；麦距、防风、频段与备份记录各有存档，失败原因可追溯。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-location-sound-chain-record.zh.md" download>下载现场声音链：从麦克风到备份记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-location-sound-chain-record.zh.md" download>下载现场声音链：从麦克风到备份记录模板（Markdown）</a> 模板包含本页专属字段：−12 dB 峰值设定、1/2/3 米同台词录音、削波恢复的可懂度、防风前后对比、2 分钟扫频与 2 分钟连录、备份轨是否独立可用。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +260,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-crew-conflict/">现场吵架</a>，下游读 <a href="https://shoot.tvcn.org/article/deep-sound-rig/">声音吊杆：双系统、无线、杆操</a>，横向读 <a href="https://tools.tvcn.org/article/deep-backup-321/">3-2-1 备份：从卡到异地</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S27] <a href="https://www.itu.int/rec/R-REC-BS.1770/en">ITU-R BS.1770：响度与真峰值测量</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -255,7 +268,7 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-one-light-kit/">单灯套装：柔光、反光、色温 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-post-workstation/">后期工作站：NLE、代理、节点 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-storage-chain/">← 上一篇</a>
+    <a href="../../article/deep-live-stream-chain/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
     <a href="../../article/deep-one-light-kit/">下一篇 →</a>
   </nav>

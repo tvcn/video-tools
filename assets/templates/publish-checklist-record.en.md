@@ -2,6 +2,12 @@
 
 Use: copy this record for every release. All 12 items need an evidence location; do not publish while a blocker remains open. Write unconfirmed for unknowns, repeat affected checks after a fix, and retain the earlier record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Group and number | Group and number | Check |
+
 ## Release information
 
 | Item | Entry |

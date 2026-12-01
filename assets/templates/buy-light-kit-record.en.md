@@ -2,6 +2,12 @@
 
 > Copy one sheet per purchase. Record only observable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Color rendering | Color rendering | Natural skin tone, no green or magenta cast |
+
 ## Condition sheet
 | Input or condition | Where to confirm | This run |
 |---|---|---|

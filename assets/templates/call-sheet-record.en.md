@@ -2,6 +2,12 @@
 
 Use: keep arrival information, time blocks, versions, changes and receipts in one record. Copy one per shoot day and raise the version after any change affecting time, location, people or safety; do not overwrite a distributed version. This template does not replace contracts, permits, insurance or a dedicated emergency plan.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Call at 06:30, breakfast and safety briefing at 06:45, loading at 07:10 | Call at 06:30, breakfast and safety briefing at 06:45, loading at 07:10 | Arrival, food and loading have separate blocks; call is not roll |
+
 ## Document control
 
 | Item | Entry |

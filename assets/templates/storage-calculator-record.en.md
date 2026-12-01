@@ -1,5 +1,11 @@
 # Storage-Time and Backup Verification Record
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1GB = 8000Mb; convert nominal capacity to Mb | 1GB = 8000Mb; convert nominal capacity to Mb | 128 × 8000 = 1,024,000Mb |
+
 ## Project and equipment
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Common: 1080p ProRes Proxy or high-bitrate H.264, same frame rate as source, audio kept | Common: 1080p ProRes Proxy or high-bitrate H.264, same frame rate as source, audio kept | Proxies are quarter-resolution ProRes Proxy on a separate SSD. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

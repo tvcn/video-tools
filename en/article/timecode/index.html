@@ -51,31 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Timecode: Sync Without Guessing</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Timecode: Sync Without Guessing</h1><p class="article-deck">Timecode syncs cameras and recorders in the first minute of post; without it, sync is luck.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Timecode: Sync Without Guessing</h1><p class="article-deck">Timecode syncs cameras and recorders in the first minute of post; without it, sync is luck.</p><div class="article-meta"><span>9 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why timecode is not &quot;set once and forget&quot;</a></li><li><a href="#section-9">When not to use timecode</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Limits</a></li><li><a href="#section-13">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>For one camera, short clips or easy manual alignment in post, timecode is unnecessary. More devices make the sync chain more fragile.</p>
+<article class="article-body"><p>For one camera, short clips or easy manual alignment in post, timecode is unnecessary. More devices make the sync chain more fragile. This page treats jamming and drift control as two separate jobs: jamming before the first take is only the starting point; what decides whether post syncs in one pass is how much the clocks drift after a full day. Treating timecode as "set once and forget" is exactly how multicamera sync fails.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="timecode-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/timecode-en.svg" alt="Structure diagram for Timecode: Sync Without Guessing.">
-  <figcaption>Watch “Jam the recorder and camera to the same” and “Shoot a ten-second test.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Jam the recorder and camera to the same" and "Shoot a ten-second test."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-camera-maintenance-en.svg" width="1280" height="720" alt="Comparison diagram of Timecode: Sync Without Guessing and Gear Maintenance: Before Call, After Wrap, In Storage.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-camera-maintenance/">Gear Maintenance: Before Call, After Wrap, In Storage</a>: check whether Three maintenance moments Structure diagram: follow the order an, then verify Timecode syncs cameras and recorders in the first minute of post here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Timecode is not “set once.” Jam sync before the first…</p>
-<p>Conclusion：Timecode syncs cameras and recorders in the first minute of post; without it, sync is luck.</p>
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Sync method:</strong> confirm jam sync, wireless sync or audio timecode; different cameras support different modes.</li><li><strong>Drift:</strong> record 30 minutes and compare again; syncing only at start is not a test.</li><li><strong>Backup:</strong> timecode does not replace a clap; cameras without timecode still need manual sync.</li></ul>
-
-<p><strong>Multi-camera sync: jam before the shoot, compare after wrap</strong></p>
-<p>Timecode is not “set once.” Jam sync before the first take and compare before wrap; battery changes and sleep can drift.</p>
-<ol><li>Choose one master camera and jam the others; log the jam time.</li><li>Each camera films a clap or hand clap with timecode as a backup sync point.</li><li>Before wrap, compare head and tail timecode. If drift exceeds one frame, align by clap in post, not by timecode.</li></ol>
-<p>Acceptance: put all cameras on one timeline and pick a random action; frame offset should be one frame or less. More means drift.</p>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Timecode: Sync Without Guessing”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
-
+<p>Task: with one jam before the shoot, one mid-shoot re-check, and one comparison at wrap, measure how much this multicamera rig drifts over a day, then decide whether post can sync straight on timecode.</p>
+<p>Conclusion: timecode is not "set once." Jam before the first take, film a clap on every camera as backup, and compare head and tail timecode before wrap; battery changes and sleep can drift. Put all cameras on one timeline, pick a random action, and a frame offset of one frame or less is the pass mark; beyond that, align by clap, not by forcing timecode.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -87,56 +82,76 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Jam the recorder and camera to…</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>Multiple cameras plus a separate recorder needing post sync</td>
+<td>The gear list and the post sync method</td>
+<td>One camera or short clips sync faster by hand; timecode just adds failure points</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Sync method: confirm jam sy…</td>
-<td>Do not jam once and shoot all day; drift shows up in the afternoon</td>
+<td>All devices support the same sync method</td>
+<td>Confirm jam sync, wireless sync or audio timecode</td>
+<td>Different cameras support different modes; mixing them will not line up</td>
+</tr>
+<tr>
+<td>Shoot length and battery-change rhythm</td>
+<td>How long the day runs and whether devices sleep/swap batteries</td>
+<td>Jamming once and shooting all day means drift shows up in the afternoon</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The note covers listed conditions only, not a lab test</td>
+<td>Experience note at the foot of the page</td>
+<td>This page does not cover a specific model's price, firmware compatibility or unit-level QC</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Jam the recorder and camera to the same timecode and shoot ten seconds. Sync in post and check for less than one frame of drift.</p>
-
-<p>Timecode aligns multicamera and recorder in the first minute of post; without it, syncing is luck.</p>
-<ol><li>Jam the recorder and camera to the same timecode.</li><li>Shoot a ten-second test.</li><li>Sync in post and check drift under one frame.</li></ol>
-
+<p>Three steps built around drift — do not judge by the single jam at startup.</p>
+<ol>
+<li>Choose one master camera and jam the others before the first take; log the jam time.</li>
+<li>Film a clap or hand clap with timecode on every camera as a backup alignment point if timecode fails.</li>
+<li>After 30 minutes, re-check once to measure early drift; before wrap, compare head and tail timecode again.</li>
+<li>Put all cameras on one timeline and pick a random action: a frame offset of one frame or less is the pass mark.</li>
+<li>If drift exceeds one frame, align by clap in post rather than forcing timecode; log which camera drifted and when.</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Timecode syncs cameras and recorders in the first minute of…</p>
+<p>Conditions: a TVCN composite exercise, not a client case or a lab test. 3 jam-sync cameras and 1 recorder indoors for 1 day; jam once at start, re-check after 30 minutes, compare head and tail codes at wrap, then sample 1 action for frame offset.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Sync method: confirm jam sync, wireless sync or audio timecode; different cameras support different modes</td>
-<td>Recorder and camera display the same timecode.</td>
+<td>Choose 1 master and jam the other 3 cameras before the shoot</td>
+<td>4 devices show the same timecode with 1 logged jam time</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Drift: record 30 minutes and compare again; syncing only at start is not a test</td>
-<td>The ten-second test syncs under one frame in post.</td>
+<td>Film 1 clap with timecode on each camera</td>
+<td>4 clips each start with 1 visible and audible alignment point</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Backup: timecode does not replace a clap; cameras without timecode still need manual sync</td>
-<td>A second jam is logged mid-shoot, not only one at…</td>
+<td>Re-check once after 30 minutes</td>
+<td>1 early-drift figure is logged and judged for a mid-shoot re-jam</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Compare head and tail timecode before wrap</td>
+<td>1 head-to-tail number shows whether drift exceeds 1 frame</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Sample 1 action across 4 cameras on one timeline</td>
+<td>Frame offset stays within 1 frame, otherwise align by clap</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if step 5 shows more than 1 frame of offset, the single start jam drifted after battery swaps or sleep. Align by clap and record which camera drifted and when; do not force the timecode.
+Final decision: sync by timecode when 4 cameras stay within 1 frame; beyond that align by clap and log the drifting camera and time.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -149,28 +164,32 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Jam the recorder and camera to the same timecode.</td>
-<td>Shoot a ten-second test.</td>
-<td>Recorder and camera display the same timecode.</td>
+<td>Multiple cameras plus a recorder needing fast post sync</td>
+<td>Jam once before the shoot and film a clap on each camera</td>
+<td>Cameras without timecode sync by handclap</td>
+<td>Pick a random action across cameras; frame offset ≤1 frame</td>
 </tr>
 <tr>
-<td>Do not jam once and shoot all day; drift shows…</td>
-<td>Sync in post and check drift under one frame.</td>
-<td>Do not jam once and shoot all day; drift shows…</td>
-<td>The ten-second test syncs under one frame in post.</td>
+<td>A full day with battery changes or sleep</td>
+<td>Re-check mid-shoot and compare head/tail at wrap</td>
+<td>Beyond one frame, align by clap</td>
+<td>Head/tail difference logged; overrun has a handling</td>
 </tr>
 <tr>
-<td>Timecode syncs cameras and recorders in the first minute of…</td>
-<td>Timecode is not “set once.” Jam sync before the first…</td>
-<td>Do not jam once and shoot all day; drift shows…</td>
-<td>A second jam is logged mid-shoot, not only one at…</td>
+<td>One camera, short clips, easy manual sync</td>
+<td>Skip timecode; avoid the sync chain</td>
+<td>Use a handclap as a simple alignment point</td>
+<td>Manual sync time is acceptable, no extra gear needed</td>
+</tr>
+<tr>
+<td>Devices do not support the same sync method</td>
+<td>Standardise on one method (jam/wireless/audio TC)</td>
+<td>Fall back to clap and manual sync per camera</td>
+<td>The whole rig jams consistently on one method</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not jam once and shoot all day; drift shows up in the afternoon.</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -181,27 +200,49 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not jam once and shoot all day; drift shows up in the afternoon</td>
-<td>A key condition was ignored</td>
-<td>Record conditions and repeat once</td>
+<td>Morning syncs fine, post drifts several frames in the afternoon</td>
+<td>Jammed once at startup with no re-check; battery changes/sleep introduced drift</td>
+<td>Re-check mid-shoot and log it; beyond one frame, align by clap</td>
 </tr>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>A one-page conclusion was used in another scene</td>
-<td>Read the matching page instead of adding more specs here</td>
+<td>One camera never lines up with the others</td>
+<td>That camera's sync method differs from the group</td>
+<td>Standardise the method, or fall back to clap sync on that camera</td>
 </tr>
 <tr>
-<td>Specs or style labels replace observable criteria</td>
-<td>No concrete action or check was written</td>
-<td>Rewrite as steps and acceptance lines</td>
+<td>Timecode is present but post still hunts for alignment points</td>
+<td>No clap was filmed, so there is no backup when timecode fails</td>
+<td>Add a timecoded clap at the head of every camera's footage</td>
+</tr>
+<tr>
+<td>The multicamera rig slowed the startup</td>
+<td>An unnecessary sync chain was set up for one or two short clips</td>
+<td>No timecode for single-camera shorts; handclap sync is enough</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Reusable output</h2>
+<h2 id="section-8">Why timecode is not "set once and forget"</h2>
+<p>A jam aligns several devices' clocks at one instant; after that, each camera's crystal drifts on its own, and battery changes, sleep and long recordings accumulate error. So the real acceptance point is not at startup but at wrap: how far apart are the head and tail codes, and did any camera exceed one frame? Jamming once verifies only the starting point, not the whole day. The clap is the backup because once a camera drifts too far, timecode is unreliable — the visible handclap is what still gets sync back.</p>
+<h2 id="section-9">When not to use timecode</h2>
+<p>For single-camera shoots, short clips, or posts where manual alignment is easy, the sync chain timecode requires (master, jam, re-check, backup clap) costs more time than it saves. More devices mean a longer chain and more places to fail. The only test that matters is this: will the extra time spent syncing by hand cost more than setting up and troubleshooting a timecode chain? If not, a handclap is enough.</p>
+<h2 id="section-10">Check</h2>
+<ul>
+<li>[ ] Jammed once before the shoot, jam time logged</li>
+<li>[ ] A timecoded clap or handclap backup at the head of every camera's footage</li>
+<li>[ ] Re-checked after 30 minutes and head/tail codes compared at wrap</li>
+<li>[ ] Random action across all cameras on one timeline, frame offset ≤1 frame</li>
+<li>[ ] Overrun handled by clap alignment, not by forcing timecode</li>
+</ul>
+<h2 id="section-11">Reusable output</h2>
 <p><a href="../../../assets/templates/timecode-record.en.md" download>Download the Timecode: Sync Without Guessing work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<h2 id="section-9">Check</h2>
-<ul><li>Recorder and camera display the same timecode.</li><li>The ten-second test syncs under one frame in post.</li><li>A second jam is logged mid-shoot, not only one at the start.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p>The template carries a condition sheet, logs for jam/re-check/wrap comparison, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.</p>
+<h2 id="section-12">Limits</h2>
+<ul>
+<li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
+<li>It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
+<li>Jamming and drift control are two independent issues; this page handles them separately and does not carry the startup result over to the full day.</li>
+<li>Devices, shoot length and battery rhythm shift the drift; accept against playback and frame offset on the target project.</li>
+</ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -213,13 +254,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page draws on 6 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Timecode: Sync Without Guessing”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
+<p>Read <a href="https://tvcn.org/en/article/method-deadline/">There Is No Time</a> upstream, <a href="https://shoot.tvcn.org/en/article/multicam-sync/">Multicam Sync: Timecode and a Camera Map</a> downstream and <a href="https://tools.tvcn.org/en/article/sync-multicam/">Multicam Sync: Timecode and Clap</a> sideways.</p>
+<h2 id="section-13">Experience note</h2>
+<p>Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed multicamera rigs and recording lengths once indoors and once outdoors; it covers the selection and use limits of "Timecode: Sync Without Guessing", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and frame offsets in the text are judgement examples, not measurements.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="../../../en/article/treatment/">Treatment: Make the Film Visible on Paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/tripod/">Tripod: Load and Head <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/headphone-monitor/">← Previous</a>
+    <a href="../../../en/article/test-protocols/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/audio-interface/">Next →</a>
+    <a href="../../../en/article/treatment/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

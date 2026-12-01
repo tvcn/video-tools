@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Resolution or bitrate is lower and stabilization and long monitoring are off |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

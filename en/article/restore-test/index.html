@@ -58,19 +58,19 @@
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="restore-test-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/restore-test-en.svg" alt="Structure diagram for Restore Test: Pick One Random File.">
-  <figcaption>Watch “Pick one file at random.” and “Restore it to another machine.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Pick one file at random." and "Restore it to another machine."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Record restore time and missing files; if every restore needs…</p>
-<p>Conclusion：Restore one random file from backup; a backup that will not open does not exist.</p>
+<p>Task:Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken</p>
+<p>Conclusion:Restore one random file from backup; a backup that will not open does not exist.</p>
 <p><strong>A backup passes when it restores, not when it exists</strong></p>
 <p>Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken.</p>
 
 <p><strong>Restore drill: pick a random file and actually restore it</strong></p>
 <p>A backup that has never been restored is not a backup. Run a 30-minute drill monthly: pick a random project file, restore to a clean disk, open it and compare the hash.</p>
-<ol><li>Pick at random, not “the most important,” so you do not only rehearse the familiar path.</li><li>Restore to a machine without the original; never overwrite in place.</li><li>Check size, hash and that it opens. Log the time; over two hours means change the plan.</li></ol>
+<ol><li>Pick at random, not "the most important," so you do not only rehearse the familiar path.</li><li>Restore to a machine without the original; never overwrite in place.</li><li>Check size, hash and that it opens. Log the time; over two hours means change the plan.</li></ol>
 <p>Acceptance: the file opens, the timeline has no offline media and the hash matches. Missing one means the backup plan is not proven.</p>
 
 <h2 id="section-3">Conditions</h2>
@@ -85,12 +85,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Restore one random file to anot…</td>
+<td>Summary and field note: Restore one random file to another machine and play it</td>
 <td>RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Pick at random, not “the mo…</td>
+<td>Field practice: Pick at random, not "the most important," so you do not only rehearse the familiar path</td>
 <td>Do not trust a green check in backup software; without a restore, you do not know it opens</td>
 </tr>
 <tr>
@@ -121,7 +121,7 @@
 <tbody>
 <tr>
 <td>1</td>
-<td>Pick at random, not “the most important,” so you do not only rehearse the familiar path</td>
+<td>Pick at random, not "the most important," so you do not only rehearse the familiar path</td>
 <td>A random file is chosen, not the most familiar one.</td>
 </tr>
 <tr>
@@ -154,15 +154,15 @@
 <td>A random file is chosen, not the most familiar one.</td>
 </tr>
 <tr>
-<td>Do not trust a green check in backup software; without…</td>
+<td>Do not trust a green check in backup software; without a restore, you do not know it opens</td>
 <td>Open and play; if it fails, redo the backup.</td>
-<td>Check 1 is only staged (“A random file is chosen…</td>
+<td>Check 1 is only staged ("A random file is chosen, not the most familiar one</td>
 <td>Restore goes to another machine, not the original path.</td>
 </tr>
 <tr>
 <td>Restore one random file from backup;</td>
-<td>Record restore time and missing files; if every restore needs…</td>
-<td>Do not trust a green check in backup software; without…</td>
+<td>Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken</td>
+<td>Do not trust a green check in backup software; without a restore, you do not know it opens</td>
 <td>The file opens and plays; failures trigger a redo log.</td>
 </tr>
 </tbody>
@@ -171,7 +171,7 @@
 <p>Do not trust a green check in backup software; without a restore, you do not know it opens.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“A random file is chosen, not the most familiar…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Restore goes to another machine, not the origi…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust a green check in backup software; without a restore, you do not know it opens.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("A random file is chosen, not the most familiar one"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Restore goes to another machine, not the original path"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust a green check in backup software; without a restore, you do not know it opens.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/restore-test-record.en.md" download>Download the Restore Test: Pick One Random File work record (Markdown)</a></p>
@@ -183,12 +183,12 @@
 <ul><li>A random file is chosen, not the most familiar one.</li><li>Restore goes to another machine, not the original path.</li><li>The file opens and plays; failures trigger a redo log.</li></ul>
 
 <blockquote>
-<p>Intent split: this page covers the practical details of “Restore Test: Pick One Random File”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "Restore Test: Pick One Random File"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Pick one file at random.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Pick one file at random.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
@@ -199,17 +199,18 @@
 <div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
-<p class="intent-scope">Intent split: this page covers the practical details of “Restore Test: Pick One Random File”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
+<p class="intent-scope">Intent split: this page covers the practical details of "Restore Test: Pick One Random File"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/case-vlog/">Travel Vlog Case: One Discovery Only</a> upstream, <a href="https://post.tvcn.org/en/article/backup-recovery/">Backup Recovery: Rehearse One Restore</a> downstream and <a href="https://tools.tvcn.org/en/article/export-prores/">ProRes Export: Archive and Delivery</a> sideways.</p>
 <h2 id="section-11">Experience note</h2>
-<p>Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Restore Test: Pick One Random File”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
+<p>Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Restore Test: Pick One Random File", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="../../../en/article/room-tone-record/">Room Tone: Thirty Seconds per Location <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/scope-monitor/">Scope Monitor: Exposure and Color Together <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/backup-3-2-1/">← Previous</a>
+    <a href="../../../en/article/rent-lighting/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/set-mediabay/">Next →</a>
+    <a href="../../../en/article/room-tone-record/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

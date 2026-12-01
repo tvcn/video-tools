@@ -2,6 +2,12 @@
 
 > Copy one sheet per purchase. Record only observable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Drift | Drift | 8 hours <1 frames |
+
 ## Condition sheet
 | Input or condition | Where to confirm | This run |
 |---|---|---|

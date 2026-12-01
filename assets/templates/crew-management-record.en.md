@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Call sheet 24 hours ahead with address, contact, hospital… | once with this page's object: Call sheet 24 hours ahead with address, contact, hospital… | Camera, lighting, makeup and talent arrive at their own times with no idle waiting |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

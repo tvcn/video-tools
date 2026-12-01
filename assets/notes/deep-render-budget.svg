@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="渲染预算：先算，再渲">
+<rect width="1280" height="720" fill="#f2eee6"/>
+<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
+<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
+<text x="96" y="140" font-family="Georgia, serif" font-size="40" fill="#1e2a24">渲染预算：先算，再渲</text>
+<text x="860" y="140" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">条件 → 门槛 → 验收</text>
+<rect x="96" y="260" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">01  渲染：采样与噪点</text><path d="M636 303 L676 303" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="288" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">50% 低采样下能看出噪点集中在灯光还是材质</text>
+<rect x="96" y="380" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">02  云渲染：成本与传输</text><path d="M636 423 L676 423" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="408" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">灯光采样和材质采样分开调整过</text>
+<rect x="96" y="500" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">03  资产交接：命名、版本、缓存</text><path d="M636 543 L676 543" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="528" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">最终噪点来自具体一项，不是靠无脑拉高总采样</text>
+<text x="96" y="620" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">每轮只改一个变量</text>
+<text x="96" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">失败版本一起存档</text>
+<text x="700" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">下一个人按记录复做</text>
+<text x="96" y="672" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · 复合演练 · 2026</text>
+</svg>

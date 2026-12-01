@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Media: camera card → two backups → checksum. | once with this page's object: Media: camera card → two backups → checksum. | The timeline references proxies; originals stay untouched. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

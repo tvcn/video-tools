@@ -58,7 +58,7 @@
 <h2 id="section-1">图解</h2>
 <figure data-media-id="ssd-raid-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/ssd-raid.svg" alt="SSD RAID：剪辑阵列的结构示意图。">
-  <figcaption>看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备…”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备份”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -88,8 +88,8 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：建 RAID 0 只放工作素材，另设 RAID 1 或 NAS…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>摘要与现场说明：建 RAID 0 只放工作素材，另设 RAID 1 或 NAS 做备份</td>
+<td>本页只判断：SSD RAID 是剪辑工作盘，不是归档。</td>
 </tr>
 <tr>
 <td>现场条件</td>
@@ -114,6 +114,7 @@
 
 <h2 id="section-5">完整例子</h2>
 <p>代入本页对象复现一次：建 RAID 0 只放工作素材。</p>
+<p>复算：建 RAID 0 只放工作素材，用 10Gb 链路，写 30 秒素材后读取校验 5 次，30 分钟内能回套原项目才算可用。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -126,22 +127,22 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>建 RAID 0 只放工作素材。</td>
-<td>另设 RAID 1 或 NAS 做备份。</td>
-<td>RAID 0 只存工作素材，原始素材另有备份。</td>
+<td>只有一块 RAID 0，一块盘坏全部素材没</td>
+<td>RAID 0 只放工作素材，另设 RAID 1 或 NAS 备份</td>
+<td>原始素材在另两块介质各存一份</td>
+<td>拔掉一块盘，原始素材仍能从备份打开</td>
 </tr>
 <tr>
-<td>别把 RAID 0 当唯一存储</td>
-<td>跑满盘测试，看降速。</td>
-<td>处理“SSD RAID：剪辑阵列”时，下面三种做法会更糟</td>
-<td>RAID 1 或 NAS 的备份任务在运行。</td>
+<td>标称速度很快，剪辑却卡</td>
+<td>跑满盘 30 分钟测试，看持续写入降速</td>
+<td>直连主机，不用 USB 集线器</td>
+<td>持续写入不低于项目码率两倍，无腰斩</td>
 </tr>
 <tr>
-<td>SSD RAID 是剪辑工作盘</td>
-<td>针对“SSD RAID：剪辑阵列”，先按三个方向排查</td>
-<td>处理“SSD RAID：剪辑阵列”时，下面三种做法会更糟</td>
-<td>满盘测试记录了写入降速幅度。</td>
+<td>多盘阵列持续写入过热降速</td>
+<td>检查散热，降低同时写入的盘数</td>
+<td>分盘轮写</td>
+<td>温度稳定，满盘测试记录下降速幅度</td>
 </tr>
 </tbody>
 </table></div>
@@ -179,13 +180,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/path-post/">剪辑、调色与声音</a>，下游读 <a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>，横向读 <a href="https://tools.tvcn.org/article/nle-compare/">剪辑软件怎么选：项目先定</a>。</p>
 <h2 id="section-10">经验说明</h2>
 <p>经验说明：本页来自 5 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「SSD RAID：剪辑阵列」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
 <div class="related"><a href="/article/storage/">素材管理：当天备份，命名可查 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/storage-calculator/">存储时长计算器：卡能录多久 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/cfexpress/">← 上一篇</a>
+    <a href="../../article/speedbooster/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/nas/">下一篇 →</a>
+    <a href="../../article/storage/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

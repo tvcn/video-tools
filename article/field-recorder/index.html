@@ -51,30 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>录音机：32-bit 浮点</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>录音机：32-bit 浮点</h1><p class="article-deck">32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>录音机：32-bit 浮点</h1><p class="article-deck">32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。</p><div class="article-meta"><span>7 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么浮点救不了风</a></li><li><a href="#section-9">什么时候不用独立录音机</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>单机直接进相机且声音可控时，独立录音机是额外同步步骤；先解决麦距和相机话放。不要用设备数量掩盖监听缺失。</p>
+<article class="article-body"><p>单机直接进相机且声音可控时，独立录音机是额外同步步骤；先解决麦距和相机话放。不要用设备数量掩盖监听缺失。本页用一次削波和一次风噪，划出 32-bit 浮点真正的边界。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
-<figure class="article-diagram" data-media-id="field-recorder-core" data-image-nature="editorial-illustration">
-  <img src="../../assets/notes/field-recorder.svg" width="1280" height="700" alt="录音机：32-bit 浮点 工作图：结论、步骤与验收">
-  <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figure data-media-id="field-recorder-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/field-recorder.svg" alt="录音机：32-bit 浮点的结构示意图。">
+  <figcaption>看“故意削波一次看能否救回”和“再试风噪确认救不回”两处，判断浮点录音的边界在哪。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="audio-position-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/audio-position.svg" width="1280" height="720" alt="录音机：32-bit 浮点与录音入门：话筒位置比设备贵更重要的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/audio-position/">录音入门：话筒位置比设备贵更重要</a>：看“左侧比较领夹、枪麦和机顶麦与嘴部的距离及用途，右侧依次展示动作测试、房间声和第二套录音”，再回本页核“32-bit 浮点录音能救回削波，但救不回被风吞掉的对白”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：按顺序做，每一步都留下可复核的记录</p>
-<p>结论：32-bit 浮点录音能救回削波，但救不回被风吞掉的对白；麦克风和位置还是第一位。</p>
-<p><strong>执行步骤</strong></p>
-<ol>
-<li>录一段小声对白，峰值开到 -12 dB</li>
-<li>故意削波一次，回放看 32-bit 能否救回</li>
-<li>再试风噪，确认它救不回风。别把浮点当保险</li>
-</ol>
-<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
-<p><strong>选型先看什么</strong></p>
-<ul><li><strong>通道与话放：</strong>确认需要几路独立输入、幻象电源和增益范围；话放底噪比 32-bit 标称更重要。</li><li><strong>32-bit 的边界：</strong>它能救爆点，救不了没戴麦、没按录制或风灌咪头；仍要看电平和监听。</li><li><strong>媒体与供电：</strong>卡型、双卡备份、电池续航和外接电源；现场换卡不能停录。</li></ul>
-
+<p>任务：录一段小声对白、故意削波一次、再试一次风噪，用这三个测试确认 32-bit 浮点能救什么、救不了什么。</p>
+<p>结论：32-bit 浮点能救回削波，但救不回被风吞掉的对白——麦克风和位置还是第一位。浮点给的是电平余量，不是音质保险：它救得回爆掉的信号峰值，救不回没戴麦、没按录制或风灌咪头。电平和监听一样都不能省。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -86,55 +82,74 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：录一段小声对白，峰值开到 -12 dB；再故意削波一次，回放看 32-bit 能否救回</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>麦克风与说话人的距离</td>
+<td>麦克风别在衣领、离嘴一掌左右，试录一句听位置对不对</td>
+<td>浮点救不了麦太远、被衣服摩擦的对白</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：录一段小声对白，峰值开到 -12 dB</td>
-<td>别把 32-bit 当万能保险；风噪和位置错误，它一样救不回来</td>
+<td>削波能救 vs 底噪不能</td>
+<td>故意把峰值推过 0 dBFS，回放把增益拉回来看是否可懂</td>
+<td>把浮点当万能保险，忽略话放底噪和风噪</td>
+</tr>
+<tr>
+<td>通道、话放与供电</td>
+<td>需要几路输入、幻象电源、增益范围；卡型、双卡备份、电池续航</td>
+<td>现场换卡停录、没电或接头松，比音质差更致命</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不含具体型号价格、固件兼容与个体品控</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>录一段小声对白，峰值开到 -12 dB；再故意削波一次，回放看 32-bit 能否救回。</p>
-
-<ol><li>录一段小声对白，峰值开到 -12 dB。</li><li>故意削波一次，回放看 32-bit 能否救回。</li><li>再试风噪，确认它救不回风。别把浮点当保险。</li></ol>
-
+<p>三步按顺序，各自独立判定：</p>
+<ol>
+<li>录一段小声对白，峰值开到 −12 dB 左右，回放听底噪是否可闻。</li>
+<li>故意把峰值推过 0 dBFS 削波一次，回放拉低增益，看 32-bit 能否把可懂度救回来。</li>
+<li>对着麦克风吹气或用防风缺失的状态录风噪，回放确认浮点救不回被风吞掉的对白。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：32-bit 浮点录音能救回削波</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。室内外各 1 次，1 支领夹、1 台录音机；用 3 个测试确认 32-bit 浮点救什么、救不了什么。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>录一段小声对白，峰值开到 -12 dB</td>
-<td>[ ] 小声对白峰值在 -12 dB 左右，底噪可听</td>
+<td>录 1 段小声对白，峰值开到 −12 dB</td>
+<td>峰值在 −12 dB 左右，底噪可闻但不盖过对白</td>
 </tr>
 <tr>
 <td>2</td>
-<td>故意削波一次，回放看 32-bit 能否救回</td>
-<td>[ ] 故意削波后 32-bit 能恢复可懂度</td>
+<td>故意把峰值推过 0 dBFS 削波 1 次，回放拉低增益</td>
+<td>削波段经 32-bit 恢复后可懂，0 处硬削破音</td>
 </tr>
 <tr>
 <td>3</td>
-<td>再试风噪，确认它救不回风。别把浮点当保险</td>
-<td>[ ] 风噪测试证明浮点救不回被风吞掉的对白</td>
+<td>无防风录 1 段风噪</td>
+<td>风噪盖住对白，浮点恢复 0 效果，证明它不是保险</td>
+</tr>
+<tr>
+<td>4</td>
+<td>双卡同时录，中途换 1 张卡</td>
+<td>主卡停录期间另 1 张仍在录，0 段素材丢失</td>
+</tr>
+<tr>
+<td>5</td>
+<td>回放 1 遍同时确认峰值、可懂度、监听 3 项</td>
+<td>3 项各有记录，不只靠浮点兜底</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若以为 32-bit 浮点能救回被风吞掉的对白，回放会证明 0 效果；加防风或把麦移近 1 次重录，不要用浮点当音质保险省掉麦克风距离。</p>
+<p>最终决定：把浮点当电平余量用，同时保留麦克风距离、防风、监听 3 项；缺 1 项就不算有可靠录音。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -147,28 +162,32 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>录一段小声对白，峰值开到 -12 dB。</td>
-<td>故意削波一次，回放看 32-bit 能否救回。</td>
-<td>[ ] 小声对白峰值在 -12 dB 左右，底噪可听</td>
+<td>对白峰值爆到 0 dBFS 以上</td>
+<td>用 32-bit 录，后期把增益拉回可懂区间</td>
+<td>当场降低话放增益重录</td>
+<td>回放拉低增益后削波段仍可懂</td>
 </tr>
 <tr>
-<td>别把 32-bit 当万能保险</td>
-<td>再试风噪，确认它救不回风。别把浮点当保险。</td>
-<td>别把 32-bit 当万能保险</td>
-<td>[ ] 故意削波后 32-bit 能恢复可懂度</td>
+<td>对白被风声盖住</td>
+<td>加防风毛衣或调整麦克风向，靠近声源</td>
+<td>换个背风站位重录</td>
+<td>同一句在防风后对白清晰，浮点不处理也能懂</td>
 </tr>
 <tr>
-<td>32-bit 浮点录音能救回削波</td>
-<td>按顺序做，每一步都留下可复核的记录</td>
-<td>别把 32-bit 当万能保险</td>
-<td>[ ] 风噪测试证明浮点救不回被风吞掉的对白</td>
+<td>小声对白底噪明显</td>
+<td>拉近麦克风、提高话放增益，别指望浮点压噪</td>
+<td>换底噪更低的话放</td>
+<td>峰值仍在 −12 dB 左右但底噪明显降低</td>
+</tr>
+<tr>
+<td>单机进相机且声音可控</td>
+<td>直接用相机输入，省掉同步步骤</td>
+<td>只在关键对白上加独立录音机</td>
+<td>内录与相机素材对得上，没有额外同步误差</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别把 32-bit 当万能保险；风噪和位置错误，它一样救不回来。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -179,39 +198,52 @@
 </thead>
 <tbody>
 <tr>
-<td>别把 32-bit 当万能保险；风噪和位置错误，它一样救不回来</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>以为 32-bit 能救，结果削波段仍破音</td>
+<td>把浮点当万能保险，忽略话放已经硬削</td>
+<td>回放拉低增益核对可懂度，必要时当场降增益重录</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>录进来的对白全是风声</td>
+<td>没戴防风、麦克风迎风，位置错误</td>
+<td>加防风并调向、靠近声源重录，浮点救不了风噪</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>小声对白被底噪盖住</td>
+<td>麦太远、话放增益没给够</td>
+<td>拉近麦克风并提高增益，别指望浮点压噪</td>
+</tr>
+<tr>
+<td>换卡时停录丢了一段</td>
+<td>没有双卡备份，换卡动作打断录制</td>
+<td>开双卡同时录，或用外接电源连续录</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
-<p><a href="../../assets/templates/field-recorder-record.zh.md" download>下载录音机：32-bit 浮点工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">为什么浮点救不了风</h2>
+<p>削波是信号超过记录上限——32-bit 浮点把上限抬得极高，超峰的部分还在，后期拉低增益就能还原。风噪不是削波，是被迈克尔直接灌进来的宽带噪声，它和对白叠在一起，浮点分不开哪部分是噪声。所以能救的是「电平问题」，救不了的是「声学问题」——麦距、防风、位置属于后者。把这条分清楚，就不会用设备规格去掩盖现场监听和摆位的缺失。</p>
+<h2 id="section-9">什么时候不用独立录音机</h2>
+<p>单机直进相机、声音可控、又不需要多轨时，独立录音机只多出一道同步工序。先解决麦克风距离和相机话放，往往比加一台设备更有效。判断标准只有一个——这一场因为加录音机、对时码、合轨而多花的时间和出错机会，比它给的声音余量更值钱吗？如果是，就用相机内录把流程简化。</p>
+<h2 id="section-10">验收</h2>
 <ul>
-<li>[ ] 小声对白峰值在 -12 dB 左右，底噪可听</li>
+<li>[ ] 小声对白峰值在 −12 dB 左右，底噪可闻但不盖过对白</li>
 <li>[ ] 故意削波后 32-bit 能恢复可懂度</li>
 <li>[ ] 风噪测试证明浮点救不回被风吞掉的对白</li>
-<li>[ ] 来源边界与适用条件已写明</li>
+<li>[ ] 麦克风距离、防风与监听都已到位</li>
+<li>[ ] 已判断这一场是否需要独立录音机（同步成本）</li>
 </ul>
-<ul><li>小声对白峰值在 -12 dB 左右，底噪可听。</li><li>故意削波后 32-bit 能恢复可懂度。</li><li>风噪测试证明浮点救不回被风吞掉的对白。</li></ul>
-
+<h2 id="section-11">可复用产出</h2>
+<p><a href="../../assets/templates/field-recorder-record.zh.md" download>下载录音机：32-bit 浮点工作记录模板（Markdown）</a></p>
+<p>模板含条件表、削波与风噪测试记录、失败归因与验收栏；只记录可观察事实，不用规格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>削波、风噪、底噪与同步是四类独立判断，本页分别给出方法，不把浮点的结论套用到声学问题。</li>
+<li>环境与话放会改变临界值；最终以目标项目上的回放和交付标准验收。</li>
+</ul>
 <blockquote>
 <p>意图分工：本页负责「录音机：32-bit 浮点」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/lav-hidden/">领夹藏麦：衣领、头发、胶带</a> 建立总判断，再回到本页。</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-
 <!-- INTENT_SCOPE --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
@@ -225,13 +257,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 4 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「录音机：32-bit 浮点」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
+<p>上游读 <a href="https://tvcn.org/article/tool-card-audio-kit/">录音入门组合</a>，下游读 <a href="https://shoot.tvcn.org/article/dual-system-sound/">双系统录音：合板不靠猜</a>，横向读 <a href="https://tools.tvcn.org/article/timecode/">时间码：多机同步</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列麦克风、录音机与小声/削波/风噪各一次；只讨论「录音机：32-bit 浮点」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 −12 dB 与 0 dBFS 为判据示例，不是测量结果。</p></aside>
 <div class="related"><a href="/article/first-shoot-day/">第一次开机，先把这 6 件事写下来 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/fluid-head/">液压云台：三脚架怎么跟 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/lav-system/">← 上一篇</a>
+    <a href="../../article/field-monitor/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/headphone-monitor/">下一篇 →</a>
+    <a href="../../article/first-shoot-day/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

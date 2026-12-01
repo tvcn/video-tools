@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>Use case</td>
-<td>Fits list on this page: see the original list</td>
-<td>Do not apply when the scene does not match</td>
+<td>Flicker and CCT</td>
+<td>Start with the answer: flicker, tint shift, power</td>
+<td>Enough watts but banding at 1/50s</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Test protocol and check table</td>
-<td>Conclusions may fail when conditions change</td>
+<td>Battery and control</td>
+<td>Check table: runtime, DMX/wireless, dimming curve</td>
+<td>Battery drain shifts colour or loses wireless control</td>
 </tr>
 <tr>
-<td>Budget and supply</td>
-<td>Price bands, invoice and warranty</td>
-<td>Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.</td>
+<td>Supply and support</td>
+<td>Firmware, invoice, warranty, spares</td>
+<td>Grey-channel firmware/warranty vary; sample is not retail</td>
+</tr>
+<tr>
+<td>Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.</p>
 <h2 id="section-4">Worked example</h2>
 <p>Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.</p>
 <div class="table-scroll"><table class="data-table">
@@ -143,19 +147,24 @@
 </thead>
 <tbody>
 <tr>
-<td>It does not fit after purchase</td>
-<td>Scene and test conditions were not aligned</td>
-<td>Re-select the category, then return to the check table</td>
+<td>Horizontal banding appears under a fast shutter</td>
+<td>The light flickers; rated brightness does not reveal it</td>
+<td>Shoot at 1/50–1/125 step by step; if banding shows, use a flicker-free light</td>
 </tr>
 <tr>
-<td>Field result disagrees with the spec</td>
-<td>Only the rated spec was read, with no same-condition test</td>
-<td>Repeat the test protocol on this page</td>
+<td>Colour shifts when the light is dimmed</td>
+<td>The dimming circuit biases colour at low output</td>
+<td>Compare 100% to 50%; if it shifts, avoid that range or change the light</td>
 </tr>
 <tr>
-<td>Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.</td>
-<td>Price, stock or firmware version changed</td>
-<td>Record quote date, serial number and warranty; change supplier if needed</td>
+<td>Battery dies after thirty minutes at full power</td>
+<td>Runtime cannot sustain full output</td>
+<td>Test thirty minutes at full power; if it drops, use a bigger or spare battery</td>
+</tr>
+<tr>
+<td>DMX/wireless control lags</td>
+<td>The control link was never measured and cannot keep up</td>
+<td>Test response on a console; if it lags, change the control setup</td>
 </tr>
 </tbody>
 </table></div>
@@ -163,7 +172,7 @@
 <p><a href="../../../assets/templates/buy-light-led-record.en.md" download>Download the Buying LED Lights: Output, Flicker, and Power check record (Markdown)</a></p>
 <p>The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.</p>
 <h2 id="section-7">First decision: which link is missing</h2>
-<p>Confirm mains frequency and camera shutter. LED flicker is not “broken”; refresh and shutter mismatch. Test color shift while dimming, and test full-power battery runtime, not low-power claims.</p>
+<p>Confirm mains frequency and camera shutter. LED flicker is not "broken"; refresh and shutter mismatch. Test color shift while dimming, and test full-power battery runtime, not low-power claims.</p>
 <p><strong>Fits:</strong></p>
 <ul><li>Indoor interview/product, dimming</li><li>Small crew, battery power</li><li>Wireless/DMX control</li></ul>
 <p><strong>Does not fit:</strong></p>
@@ -184,7 +193,7 @@
 <ul><li>No flicker at common shutters.</li><li>Dimming holds color.</li><li>Output works through diffusion.</li><li>Full-power runtime is known.</li><li>DMX/wireless control works.</li><li>Modifiers are included.</li></ul>
 
 <blockquote>
-<p>Intent split: this page covers the practical details of “Buying LED Lights: Output, Flicker, and Power”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "Buying LED Lights: Output, Flicker, and Power"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE --><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
     
@@ -198,21 +207,22 @@
       <div><b>Limits</b><p>No controlled lab; sample, firmware, and region are limited. Re-test before buying.</p></div>
     </div>
   </aside>
-    <p class="intent-scope">Intent split: this page covers the practical details of “Buying LED Lights: Output, Flicker, and Power”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.</p>
+    <p class="intent-scope">Intent split: this page covers the practical details of "Buying LED Lights: Output, Flicker, and Power"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://context.tvcn.org/en/article/news-video/">News Video: Scene, Secondhand Source, Verification</a> upstream, <a href="https://shoot.tvcn.org/en/article/led-volume/">LED Volume: Track First, Light Second</a> downstream and <a href="https://tools.tvcn.org/en/article/buy-monitor/">Buying a Monitor: Brightness, Gamut, and Latency</a> sideways.</p>
 <h2 id="section-13">References and further reading</h2>
 <ul>
-<li>[S31] <a href="https://www.arri.com/en/cine-systems">ARRI: Cine Systems</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S31] <a href="https://www.arri.com/en/cine-systems">ARRI: Cine Systems</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="../../../en/article/buy-monitor/">Buying a Monitor: Brightness, Gamut, and Latency <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/buy-monitor-hdr/">Buying an HDR Monitor: Peak Nits Is Not Everything <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-audio-field"><span class="mono">PREVIOUS</span>Field Recorder: Channels, 32-bit Float, and Timecode</a><a href="/article/buy-monitor-hdr"><span class="mono">NEXT</span>Buying an HDR Monitor: Peak Nits Is Not Everything</a></nav>
   </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/buy-audio-field/">← Previous</a>
+    <a href="../../../en/article/buy-light-kit/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/buy-monitor-hdr/">Next →</a>
+    <a href="../../../en/article/buy-monitor/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -2,6 +2,12 @@
 
 Use: record the primary mic, movement tests, level format, room tone, backup and final decision for each scene. Copy one per scene and add a row whenever placement, wardrobe, equipment or format changes instead of overwriting earlier conditions. Blank fields are for on-set entry; the template contains no measurements.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place B's lavalier outside the collar and aim the boom at the mouth from about 50 cm | Place B's lavalier outside the collar and aim the boom at the mouth from about 50 cm | Speech is clear, but sleeve adjustment creates scraping |
+
 ## Scene and equipment
 
 | Item | Entry |

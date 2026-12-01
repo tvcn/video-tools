@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Turn off ambient light and use only the key. Check that nose and chin shadows fall the… | Turn off ambient light and use only the key. Check that nose and chin shadows fall the… | The light sits at 45 degrees, one meter away, with position logged |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

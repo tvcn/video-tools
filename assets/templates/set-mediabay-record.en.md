@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set a table with card reader, SSD, laptop, and labels | Set a table with card reader, SSD, laptop, and labels | An on-set table has reader, SSD, laptop, and labels. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -51,35 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>NAS：团队共享</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>NAS：团队共享</h1><p class="article-deck">NAS 让全组共享素材，但必须先定命名、权限和回收站规则；否则共享等于互相覆盖。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>NAS：团队共享</h1><p class="article-deck">NAS 让全组共享素材，但必须先定命名、权限和回收站规则；否则共享等于互相覆盖。</p><div class="article-meta"><span>7 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么 NAS 不是备份</a></li><li><a href="#section-9">什么时候不用 NAS</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>只有一个人、一个项目时，NAS 的功耗和管理成本高于直接 SSD。不要为了“团队感”提前上复杂存储。</p>
+<article class="article-body"><p>只有一个人、一个项目时，NAS 的功耗和管理成本高于直接 SSD。不要为了「团队感」提前上复杂存储。本页把「共享是否安全」拆成权限、冲突和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
-<figure class="article-diagram" data-media-id="nas-core" data-image-nature="editorial-illustration">
-  <img src="../../assets/notes/nas.svg" width="1280" height="700" alt="NAS：团队共享 工作图：结论、步骤与验收">
-  <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+<figure data-media-id="nas-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/nas.svg" alt="NAS：团队共享的结构示意图。">
+  <figcaption>看“两人同写同一文件是否冲突”和“拔掉电源还有没有离线副本”两处，判断这台 NAS 能不能承担团队共享。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="storage-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/storage.svg" width="1280" height="720" alt="NAS：团队共享与素材管理：当天备份，命名可查的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/storage/">素材管理：当天备份，命名可查</a>：看“素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡”，再回本页核“NAS 让全组共享素材，但必须先定命名、权限和回收站规则”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：按顺序做，每一步都留下可复核的记录</p>
-<p>结论：NAS 让全组共享素材，但必须先定命名、权限和回收站规则；否则共享等于互相覆盖。</p>
-<p><strong>执行步骤</strong></p>
-<ol>
-<li>先建用户组和只读权限</li>
-<li>开回收站</li>
-<li>两人同时写同一文件，测试冲突提示</li>
-</ol>
-<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
-<p><strong>选型先看什么</strong></p>
-<ul><li><strong>盘位与冗余：</strong>至少双盘位并做镜像；单盘 NAS 不是备份，只是网络硬盘。</li><li><strong>网络：</strong>千兆只够小团队；多机位剪辑要看 2.5G/10G 网卡、交换机和线材。</li><li><strong>恢复：</strong>确认坏盘后能重建、能读旧盘；没有恢复演练的 RAID 只是心理安慰。</li></ul>
-
-<p><strong>NAS 是协作盘，不是唯一备份</strong></p>
-<p>NAS 解决共享和版本，不解决火灾、误删和勒索软件。团队用 NAS 时，至少再加一块离线盘和一份异地副本。</p>
-<ol><li>权限按项目分：剪辑可读写，客户只读；离职人员当天移除。</li><li>开启快照，保留 7–30 天；删除前先看快照，不要直接清空回收站。</li><li>网络至少 2.5GbE 才适合多轨剪辑；千兆只够代理。</li></ol>
-<p>验收：随机抽一个上周版本，能从快照恢复；拔掉 NAS 电源，确认还有离线副本可打开。两项都过，才叫备份。</p>
-
+<p>任务：建用户组和只读权限、开回收站与快照、让两人同时写同一文件测冲突，最后拔掉电源验证还有离线副本。</p>
+<p>结论：NAS 让全组共享素材，但必须先定命名、权限和回收站规则——否则共享等于互相覆盖。NAS 解决的是共享和版本，不是备份：火灾、误删、勒索软件它都挡不住。至少再加一块离线盘和一份异地副本，抽一个旧版本能从快照恢复，才配叫备份。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -91,55 +82,80 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：先建用户组和只读权限，开回收站；两人同时写同一文件，测试冲突提示</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>权限与命名规则</td>
+<td>按项目建用户组：剪辑可读写、客户只读，离职当天移除</td>
+<td>全组读写权限，两人同改一个文件就没了版本</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：先建用户组和只读权限</td>
-<td>别给全组读写权限；两个人同时改一个文件，版本就没了</td>
+<td>回收站与快照</td>
+<td>回收站开启、快照保留 7–30 天</td>
+<td>直接清空回收站、删前不看快照，误删就找不回</td>
+</tr>
+<tr>
+<td>盘位、冗余与网络</td>
+<td>至少双盘镜像；多轨剪辑要 2.5GbE 以上</td>
+<td>单盘 NAS 不是备份；千兆只够代理，多机位剪辑会卡</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不含具体型号价格、固件兼容与个体品控</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>先建用户组和只读权限，开回收站；两人同时写同一文件，测试冲突提示。</p>
-
-<ol><li>先建用户组和只读权限。</li><li>开回收站。</li><li>两人同时写同一文件，测试冲突提示。</li></ol>
-
+<p>按顺序，每步留下可复核记录：</p>
+<ol>
+<li>按项目建用户组，剪辑读写、客户只读，离职人员当天移除。</li>
+<li>开回收站和快照（保留 7–30 天）；删文件前先看快照，不直接清空回收站。</li>
+<li>让两人同时写同一个文件，看是否出现冲突提示或文件锁定。</li>
+<li>随机抽一个上周版本，从快照恢复一次；拔掉 NAS 电源，确认还有离线副本能打开。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：NAS 让全组共享素材</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。3 人项目组（2 剪辑 1 客户）、1 台双盘镜像 NAS、7–30 天快照和 1 块离线盘；让 2 人同时写 1 个文件，拔电 1 次验证离线副本。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>先建用户组和只读权限</td>
-<td>[ ] 用户组和只读权限已配置，不是全员可写</td>
+<td>建 3 个账号：2 剪辑读写、1 客户只读，留 1 份权限表</td>
+<td>3 个角色分工可见，客户 0 处写权限</td>
 </tr>
 <tr>
 <td>2</td>
-<td>开回收站</td>
-<td>[ ] 回收站开启，删除的文件能找回</td>
+<td>开回收站和 30 天快照，删 1 个测试文件再找回</td>
+<td>1 个文件从回收站恢复，30 天快照已启用</td>
 </tr>
 <tr>
 <td>3</td>
-<td>两人同时写同一文件，测试冲突提示</td>
-<td>[ ] 两人同写测试出现冲突提示或锁定</td>
+<td>让 2 人同时写 1 个文件，看 1 次冲突提示</td>
+<td>出现 1 条冲突提示或文件锁定，0 次静默覆盖</td>
+</tr>
+<tr>
+<td>4</td>
+<td>从 7 天前的快照恢复 1 个旧版本</td>
+<td>1 个旧版本能打开，内容与记录一致</td>
+</tr>
+<tr>
+<td>5</td>
+<td>拔掉 NAS 电源 1 次，打开离线盘上的素材</td>
+<td>1 份离线副本可读，0 处依赖 NAS</td>
+</tr>
+<tr>
+<td>6</td>
+<td>检查 2 块盘镜像并做 1 次坏盘重建演练</td>
+<td>2 块盘镜像正常，1 次重建成功</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若 2 人同写 1 个文件却没有冲突提示，说明全组都是写权限；收回多余账号的写权限并重测 1 次，不要等“下次再说”。</p>
+<p>最终决定：权限、回收站、冲突、快照、离线副本 5 项都过，这台 NAS 才作为协作盘；任一项不过先修那一项再让全组上线。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -152,28 +168,32 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>先建用户组和只读权限。</td>
-<td>两人同时写同一文件，测试冲突提示。</td>
-<td>[ ] 用户组和只读权限已配置，不是全员可写</td>
+<td>两人同时改一个文件，版本互相覆盖</td>
+<td>按角色设读写权限，只给需要的人写权限</td>
+<td>改用有锁定的协作工具</td>
+<td>两人同写测试出现冲突提示，没有静默覆盖</td>
 </tr>
 <tr>
-<td>别给全组读写权限；两个人同时改一个文件，版本就没了。</td>
-<td>先建用户组和只读权限，开回收站</td>
-<td>别给全组读写权限；两个人同时改一个文件，版本就没了。</td>
-<td>[ ] 回收站开启，删除的文件能找回</td>
+<td>误删的文件找不回来</td>
+<td>开回收站和 7–30 天快照，删前先看快照</td>
+<td>从离线副本补回</td>
+<td>随机删一个文件能从回收站或快照恢复</td>
 </tr>
 <tr>
-<td>NAS 让全组共享素材</td>
-<td>按顺序做，每一步都留下可复核的记录</td>
-<td>别给全组读写权限；两个人同时改一个文件，版本就没了。</td>
-<td>[ ] 两人同写测试出现冲突提示或锁定</td>
+<td>多机位剪辑在 NAS 上卡顿</td>
+<td>上 2.5G/10G 网卡、交换机与线材</td>
+<td>千兆只放代理，原片放本地</td>
+<td>同一条多轨时间线回放不卡</td>
+</tr>
+<tr>
+<td>只有一台 NAS，没有独立备份</td>
+<td>加一块离线盘和一份异地副本</td>
+<td>至少做双盘镜像</td>
+<td>拔掉 NAS 电源后仍有副本能打开</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别给全组读写权限；两个人同时改一个文件，版本就没了。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -184,39 +204,52 @@
 </thead>
 <tbody>
 <tr>
-<td>别给全组读写权限；两个人同时改一个文件，版本就没了</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>两人改同一文件，一个人的修改没了</td>
+<td>全组读写，缺少权限与冲突机制</td>
+<td>按角色收回写权限，开启冲突提示或锁定</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>文件误删，回收站也空了</td>
+<td>没开快照，或直接清空了回收站</td>
+<td>开 7–30 天快照，删前先查快照</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>坏了一块盘，RAID 却没能恢复</td>
+<td>没做过重建演练，把 RAID 当备份</td>
+<td>定期演练坏盘重建，并保留离线副本</td>
+</tr>
+<tr>
+<td>NAS 一断电，全部素材都没了</td>
+<td>把协作盘当唯一存储</td>
+<td>加离线盘和异地副本，断电后验证可打开</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
-<p><a href="../../assets/templates/nas-record.zh.md" download>下载NAS：团队共享工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">为什么 NAS 不是备份</h2>
+<p>共享和备份是两件事：NAS 让多人同时访问同一份文件、留住版本，但火灾、误删和勒索软件会同时毁掉 NAS 上的所有副本，包括 RAID 里的镜像。备份要求的是「另一份、另一地」——一块拔掉电源的离线盘、一份异地副本，再加上能实际恢复的快照。判断方法很直接：拔掉 NAS 电源，你还能不能打开素材？能，才叫有备份；不能，那只是把鸡蛋放在了一个更贵的篮子里。</p>
+<h2 id="section-9">什么时候不用 NAS</h2>
+<p>一个人、一个项目、素材量不大时，NAS 的功耗、管理和故障维护成本高于直接挂一块 SSD。别人要素材，拷一份硬盘或用网盘就够了。判断标准只有一个——这一场多人协作省下的时间，比配 NAS、管权限、做备份的时间更值钱吗？如果不值，就用 SSD 把流程保持简单。</p>
+<h2 id="section-10">验收</h2>
 <ul>
 <li>[ ] 用户组和只读权限已配置，不是全员可写</li>
 <li>[ ] 回收站开启，删除的文件能找回</li>
 <li>[ ] 两人同写测试出现冲突提示或锁定</li>
-<li>[ ] 来源边界与适用条件已写明</li>
+<li>[ ] 随机一个上周版本能从快照恢复</li>
+<li>[ ] 拔掉 NAS 电源后仍有离线副本可打开</li>
 </ul>
-<ul><li>用户组和只读权限已配置，不是全员可写。</li><li>回收站开启，删除的文件能找回。</li><li>两人同写测试出现冲突提示或锁定。</li></ul>
-
+<h2 id="section-11">可复用产出</h2>
+<p><a href="../../assets/templates/nas-record.zh.md" download>下载NAS：团队共享工作记录模板（Markdown）</a></p>
+<p>模板含权限表、冲突与恢复测试记录、失败归因与验收栏；只记录可观察事实，不用规格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>权限、恢复与备份是三类独立判断，本页分别给出方法，不把其中一项的结论套用到另一项。</li>
+<li>团队规模与网络条件会改变临界值；最终以目标项目上的实际协作与恢复演练验收。</li>
+</ul>
 <blockquote>
 <p>意图分工：本页负责「NAS：团队共享」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a> 建立总判断，再回到本页。</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-
 <!-- INTENT_SCOPE --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
@@ -230,13 +263,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 6 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「NAS：团队共享」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<p>上游读 <a href="https://context.tvcn.org/article/data-security/">素材安全：客户隐私与泄露</a>，下游读 <a href="https://post.tvcn.org/article/project-structure/">项目结构：文件夹比软件重要</a>，横向读 <a href="https://tools.tvcn.org/article/nle-compare/">剪辑软件怎么选：项目先定</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列 NAS 配置、用户组与一次恢复演练；只讨论「NAS：团队共享」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 7–30 天与 2.5GbE 为判据示例，不是测量结果。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/nd-calculate/">ND 计算：大光圈白天怎么曝光 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/nd-calculator/">ND 计算器：换滤镜不靠猜 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/ssd-raid/">← 上一篇</a>
+    <a href="../../article/mirrorless-video/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/lto-archive/">下一篇 →</a>
+    <a href="../../article/nd-calculate/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

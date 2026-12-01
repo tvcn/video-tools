@@ -1,5 +1,11 @@
 # Aspect-Conversion and Safe-Composition Record
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Source ratio = 3840 ÷ 2160 | Source ratio = 3840 ÷ 2160 | ≈ 1.7778, or 16:9 |
+
 ## Project and version
 
 | Item | Entry |

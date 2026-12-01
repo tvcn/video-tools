@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Change one variable at a time; lock everything else | Change one variable at a time; lock everything else | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

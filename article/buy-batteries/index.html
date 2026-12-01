@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>使用场景</td>
-<td>本页适合清单：见原文</td>
-<td>场景不匹配时不要套用</td>
+<td>一天拍摄用电量</td>
+<td>本页适合清单：机身、监视器、灯的真实耗电</td>
+<td>只看标称容量，不算一天换电次数</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>本页测试口径与检查表</td>
-<td>条件变化时结论可能失效</td>
+<td>副厂通信</td>
+<td>本页检查表：电量显示、剩余时间、掉电曲线</td>
+<td>副厂不显示电量或突然掉电，耽误拍摄</td>
 </tr>
 <tr>
-<td>预算与供货</td>
-<td>价格带、发票与保修</td>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+<td>安全与供货</td>
+<td>发票、保修、鼓包退换记录</td>
+<td>低价渠道无保修；样片电池不代表量产批次</td>
+</tr>
+<tr>
+<td>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p>
 <h2 id="section-4">完整例子</h2>
 <p>条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
 <div class="table-scroll"><table class="data-table">
@@ -131,6 +135,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：容量实测达称 80%，5 项检查全部通过才进入采购；只看价格或 1 项参数不算完成。</p>
 <p>最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。</p>
 <h2 id="section-5">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
@@ -143,19 +148,24 @@
 </thead>
 <tbody>
 <tr>
-<td>买回来才发现不适用</td>
-<td>场景与检查条件没有先对齐</td>
-<td>先按适用条件重选品类，再回到检查表</td>
+<td>机内电量跳变、到 20% 突然关机</td>
+<td>副厂电池通信协议不匹配，或电芯一致性差</td>
+<td>换原厂/认证电池，满电连录到关机复测续航</td>
 </tr>
 <tr>
-<td>现场表现与参数不一致</td>
-<td>只看标称参数，没有做同条件试拍</td>
-<td>用本页测试口径复做一次</td>
+<td>低温下续航腰斩、电压骤跌</td>
+<td>锂电在低温内阻升高，标称容量不成立</td>
+<td>保暖贴身备用，按 2.5 倍日耗多备电池</td>
 </tr>
 <tr>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
-<td>价格、供货或版本变化</td>
-<td>记录报价日期、序列号与保修，必要时换渠道</td>
+<td>电池外壳鼓包、充电异常发烫</td>
+<td>电芯老化或劣质 BMS，属安全风险</td>
+<td>立即停用并按有害垃圾处理，不继续充放</td>
+</tr>
+<tr>
+<td>便宜副厂标称容量高却录不满</td>
+<td>只看了 Wh 数字，没实测负载下的有效容量</td>
+<td>满电连录到关机，实测不足标称 80% 就换</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,6 +206,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/case-sports-composite/">运动案例：不可重拍时刻、长焦与安全边界</a>，下游读 <a href="https://shoot.tvcn.org/article/set-safety/">现场安全：电线、高处、道路</a>，横向读 <a href="https://tools.tvcn.org/article/buy-camera-cine/">购买电影机：别把“能拍”当成“能交”</a>。</p>
 <h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S23] <a href="https://www.smpte.org/standards">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -204,9 +215,9 @@
 <div class="related"><a href="/article/buy-camera-budget/">购买相机：先定预算，再定机身 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/buy-camera-cine/">购买电影机：别把“能拍”当成“能交” <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-used-gear"><span class="mono">上一篇</span>购买二手器材：快门、传感器与维修</a><a href="/article/buy-post-software"><span class="mono">下一篇</span>后期软件与交付：先定流程，再买工具</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/buy-used-gear/">← 上一篇</a>
+    <a href="../../article/buy-audio-first/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/buy-post-software/">下一篇 →</a>
+    <a href="../../article/buy-camera-budget/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

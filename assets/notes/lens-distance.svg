@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">焦距与机位距离：主体大小相近，透视关系不同</title>
+  <desc id="desc">左侧为全画幅 50mm、机位 3 米的较远观看位置，右侧为 30mm、机位 1.8 米的近观看位置。两组水平覆盖都约为 2.16 米，但脸部比例和背景尺度不同。底部给出先走位再选焦距的决策。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101e30"/><stop offset="1" stop-color="#07111e"/></linearGradient>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#263d52"/><stop offset="1" stop-color="#132639"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#69c9cf"/></marker>
+    <style>
+      text{font-family:"Segoe UI","Microsoft YaHei",sans-serif;fill:#edf5fa}
+      .kicker{font-size:15px;letter-spacing:3px;fill:#69c9cf;font-weight:700}
+      .title{font-size:36px;font-weight:700}
+      .sub{font-size:17px;fill:#aac0d0}
+      .label{font-size:18px;font-weight:700}
+      .small{font-size:15px;fill:#adc2d1}
+      .gold{fill:#f2b65d;font-weight:700}
+      .cyan{fill:#69c9cf;font-weight:700}
+      .panel{fill:#14283c;stroke:#385269;stroke-width:1.5}
+      .line{stroke:#6f8799;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="42" y="34" width="6" height="82" rx="3" fill="#f2b65d"/>
+  <text x="68" y="59" class="kicker">TVCN / 拍摄方法 / 原创示意</text>
+  <text x="68" y="105" class="title">焦距与距离：先选观众位置，再完成取景</text>
+  <text x="68" y="138" class="sub">共同条件：全画幅 36 mm 宽 / 16:9 / 无额外裁切 / 同一人物。</text>
+
+  <rect x="76" y="184" width="544" height="398" rx="16" class="panel"/>
+  <rect x="652" y="184" width="552" height="398" rx="16" class="panel"/>
+  <text x="104" y="222" class="cyan">较远观看：保持、克制</text>
+  <text x="680" y="222" class="gold">较近观看：坐进桌边</text>
+  <text x="104" y="254" font-size="26" font-weight="700">50mm / 3.0 m</text>
+  <text x="680" y="254" font-size="26" font-weight="700">30mm / 1.8 m</text>
+
+  <rect x="104" y="278" width="488" height="196" rx="10" fill="url(#room)" stroke="#587185"/>
+  <rect x="466" y="302" width="94" height="112" rx="5" fill="#0c1b2a" stroke="#69c9cf"/>
+  <path d="M513 302V414 M466 358H560" stroke="#69c9cf" stroke-opacity=".6"/>
+  <circle cx="334" cy="352" r="35" fill="#e5bea0"/>
+  <path d="M308 338 Q334 310 361 339 L356 354 Q334 342 310 358 Z" fill="#172638"/>
+  <path d="M303 410 Q334 386 365 410 L378 454 H290 Z" fill="#69c9cf"/>
+  <path d="M144 398H206" class="line" marker-end="url(#arrow)"/>
+  <rect x="118" y="374" width="44" height="30" rx="5" fill="#f2b65d"/>
+  <circle cx="166" cy="389" r="8" fill="#0b1928"/>
+  <text x="126" y="450" class="small">摄影机</text>
+  <path d="M192 420H306" class="line" stroke-dasharray="6 7"/>
+  <text x="230" y="444" class="small">3.0 m</text>
+  <text x="422" y="490" class="cyan">脸部比例较平和</text>
+
+  <rect x="680" y="278" width="496" height="196" rx="10" fill="url(#room)" stroke="#587185"/>
+  <rect x="1078" y="286" width="64" height="148" rx="5" fill="#0c1b2a" stroke="#f2b65d"/>
+  <path d="M1110 286V434 M1078 360H1142" stroke="#f2b65d" stroke-opacity=".6"/>
+  <circle cx="933" cy="352" r="47" fill="#e5bea0"/>
+  <path d="M901 332 Q933 297 968 333 L961 355 Q933 339 905 361 Z" fill="#172638"/>
+  <path d="M895 420 Q933 389 971 420 L988 470 H878 Z" fill="#f2b65d"/>
+  <path d="M722 398H784" class="line" marker-end="url(#arrow)"/>
+  <rect x="696" y="374" width="44" height="30" rx="5" fill="#f2b65d"/>
+  <circle cx="744" cy="389" r="8" fill="#0b1928"/>
+  <text x="704" y="450" class="small">摄影机</text>
+  <path d="M770 420H877" class="line" stroke-dasharray="6 7"/>
+  <text x="805" y="444" class="small">1.8 m</text>
+  <text x="852" y="490" class="gold">透视与背景比例更强</text>
+
+  <rect x="104" y="500" width="488" height="58" rx="9" fill="#0b1928"/>
+  <text x="124" y="525" class="small">水平覆盖 ≈ 3.0 × 36 ÷ 50</text>
+  <text x="124" y="548" class="cyan">约 2.16 m</text>
+  <rect x="680" y="500" width="496" height="58" rx="9" fill="#0b1928"/>
+  <text x="700" y="525" class="small">水平覆盖 ≈ 1.8 × 36 ÷ 30</text>
+  <text x="700" y="548" class="gold">约 2.16 m</text>
+
+  <rect x="76" y="610" width="1128" height="80" rx="12" fill="#193149" stroke="#456278"/>
+  <text x="98" y="642" class="gold">决策</text>
+  <text x="98" y="672" font-size="18">主体大小可以相近，透视关系不同：先走位，再用焦距补齐画幅。</text>
+  <text x="1180" y="650" text-anchor="end" class="cyan">距离 → 焦距 → 实拍</text>
+</svg>

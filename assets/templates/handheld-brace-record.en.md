@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Feet shoulder-width, knees soft. When moving, step first and let the body follow; do not… | Feet shoulder-width, knees soft. When moving, step first and let the body follow; do not… | Chest, elbow, and left hand all make contact. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

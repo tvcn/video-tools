@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>LTO Archive: Cold, Cheap, Slow</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>LTO Archive: Cold, Cheap, Slow</h1><p class="article-deck">LTO is for cold archive, not same-day editing; calculate restore time before cost per TB.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>LTO Archive: Cold, Cheap, Slow</h1><p class="article-deck">LTO is for cold archive, not same-day editing; calculate restore time before cost per TB.</p><div class="article-meta"><span>9 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Why restore time comes before cost per TB</a></li><li><a href="#section-9">When LTO is not economical</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">Reusable output</a></li><li><a href="#section-12">Limits</a></li><li><a href="#section-13">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>For random access, frequent edits or projects under 10TB, LTO is not economical. Use drives plus cold cloud first; move to tape when the archive really grows.</p>
+<article class="article-body"><p>For random access, frequent edits or projects under 10TB, LTO is not economical. Use drives plus cold cloud first; move to tape when the archive really grows. This page treats restore time and cost per TB as two separate jobs: tape is cheap, but one retrieval takes hours — first confirm how fast you can get footage back, then talk about how much it saves. Reading only the per-TB price is how cold storage gets mistaken for a working disk.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="lto-archive-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/lto-archive-en.svg" alt="Structure diagram for LTO Archive: Cold, Cheap, Slow.">
-  <figcaption>Watch “Time a 1 TB restore from LTO to” and “If it exceeds the project cycle, it cannot”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Time a 1 TB restore from LTO to" and "If it exceeds the project cycle, it cannot"; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="storage-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/storage-en.svg" width="1280" height="720" alt="Comparison diagram of LTO Archive: Cold, Cheap, Slow and Media Management: Back Up Today, Name for Finding.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/storage/">Media Management: Back Up Today, Name for Finding</a>: check whether A card is copied to a work drive, then verify LTO is for cold archive, not same-day editing here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：This page compares the capability and key parameters of “LTO…</p>
-<p>Conclusion：LTO is for cold archive, not same-day editing; calculate restore time before cost per TB.</p>
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Generation compatibility:</strong> confirm which LTO generation the drive and tapes read and write; a new drive usually reads one generation back, never forward.</li><li><strong>Software and index:</strong> LTO without a catalog and checksums is just a tape; a restore needs to know which volume and partition holds the file.</li><li><strong>Environment and rotation:</strong> tape dislikes humidity, dust and temperature swings; keep at least two copies off-site and plan migration to new media.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “LTO Archive: Cold, Cheap, Slow”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
-
+<p>Task: with one 1 TB restore timing and one cost-per-TB calculation, check LTO's retrieval speed and long-term cost separately, then decide whether it belongs in cold storage or as a working disk.</p>
+<p>Conclusion: LTO suits long-term cold archive, not same-day editing. First time how long a 1 TB restore to disk takes — beyond the project cycle it cannot be a working disk; only once restore time is acceptable do you calculate cost per TB and storage conditions (generation compatibility, catalogue and checksums, two off-site copies). Reverse the order and the "tape is cheap" argument will mislead you.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,56 +82,76 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Calculate restore time: how lon…</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>Archive is large enough and mainly cold</td>
+<td>Total volume and access frequency</td>
+<td>Under 10TB or needing random access, drives plus cloud are cheaper</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Generation compatibility: c…</td>
-<td>Do not use LTO as an editing disk; a 1 TB restore takes hours and today's cut will not finish</td>
+<td>Restore time fits the project cycle</td>
+<td>Time a 1 TB restore to disk</td>
+<td>A 1 TB restore takes hours; do not use LTO as an editing disk</td>
+</tr>
+<tr>
+<td>A catalogue, checksums and off-site rotation exist</td>
+<td>Whether the software builds a catalogue and checksums, with two off-site copies</td>
+<td>Tape without a catalogue is just a tape; a restore won't know which volume holds a file</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The note covers listed conditions only, not a lab test</td>
+<td>Experience note at the foot of the page</td>
+<td>This page does not cover a specific model's price, firmware compatibility or unit-level QC</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Calculate restore time: how long to copy 1 TB from LTO to disk. If it exceeds the project window, do not use it as a working drive.</p>
-
-<p>LTO suits long-term cold archive, not same-day editing; calculate restore time before cost per TB.</p>
-<ol><li>Time a 1 TB restore from LTO to disk.</li><li>If it exceeds the project cycle, it cannot be a work disk.</li><li>Then calculate cost per TB and storage conditions.</li></ol>
-
+<p>Measure restore first, cost second, storage process last. Do not reverse the order.</p>
+<ol>
+<li>Time a real 1 TB copy from LTO to disk and record the number.</li>
+<li>Compare restore time with the project cycle: beyond the cycle it is cold storage only, never a working disk.</li>
+<li>Confirm generation compatibility: a new drive usually reads one generation back, not forward — plan the migration path.</li>
+<li>Confirm the software builds a catalogue and checksums — a restore needs to know which volume and partition holds a file.</li>
+<li>Calculate cost per TB and confirm at least two off-site copies with a planned migration to new media.</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: LTO is for cold archive</p>
+<p>Conditions: a TVCN composite exercise, not a client case or a lab test. 1 LTO tape and 1 drive, timed while restoring 1 TB to disk; a 12 TB archive with a 2-day cycle and 2 off-site copies.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Generation compatibility: confirm which LTO generation the drive and tapes read and write; a new drive usually reads one generation back, never forward</td>
-<td>A 1 TB restore is timed.</td>
+<td>Copy 1 TB from LTO to disk with a timer and log 1 elapsed figure</td>
+<td>The 1 TB restore has a measured time, not an estimate</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Software and index: LTO without a catalog and checksums is just a tape; a restore needs to know which volume and partition holds the file</td>
-<td>Restore time is compared with the project cycle and a…</td>
+<td>Compare that time with the 2-day project cycle</td>
+<td>1 line says cold storage only or working disk</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Environment and rotation: tape dislikes humidity, dust and temperature swings; keep at least two copies off-site and plan migration to new media</td>
-<td>Cost per TB and storage conditions are recorded.</td>
+<td>Check generation compatibility: the drive reads tapes from 1 generation back, and log 1 migration path</td>
+<td>1 path has an owner and a date</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Check the catalogue and checksums and locate 1 file down to volume and partition</td>
+<td>1 file is located without relying on memory</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Calculate cost per TB and confirm 2 off-site copies</td>
+<td>1 per-TB figure exists and 2 copies have storage records</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if step 4 cannot locate the file's volume, the write had no catalogue or checksums. Rebuild the index with catalogue software and redo the archive in 1 pass; do not find tapes by memory.</p>
+<p>Final decision: the 1 TB restore fits the cycle, the catalogue locates 1 file and 2 off-site copies exist; only when all 3 checks pass is LTO used for cold storage. Otherwise use drives plus cold cloud.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -144,28 +164,32 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Time a 1 TB restore from LTO to disk.</td>
-<td>If it exceeds the project cycle, it cannot be a…</td>
-<td>A 1 TB restore is timed.</td>
+<td>Same-day editing and random access to footage</td>
+<td>Use an array as the working disk; LTO only for cold archive</td>
+<td>Small projects use drives plus cloud directly</td>
+<td>Working-disk random access latency is acceptable</td>
 </tr>
 <tr>
-<td>Do not use LTO as an editing disk; a 1…</td>
-<td>Then calculate cost per TB and storage conditions.</td>
-<td>Do not use LTO as an editing disk; a 1…</td>
-<td>Restore time is compared with the project cycle and a…</td>
+<td>Archive over 10TB, mainly long-term preservation</td>
+<td>Adopt LTO and measure restore time first</td>
+<td>Drives plus cold cloud combination</td>
+<td>1 TB restore time is acceptable within the project cycle</td>
 </tr>
 <tr>
-<td>LTO is for cold archive</td>
-<td>This page compares the capability and key parameters of “LTO…</td>
-<td>Do not use LTO as an editing disk; a 1…</td>
-<td>Cost per TB and storage conditions are recorded.</td>
+<td>Tapes have no catalogue or checksums</td>
+<td>Switch to archival software with catalogue/checksums and reindex</td>
+<td>Manual file lists (not recommended)</td>
+<td>A file can be located to a volume and partition</td>
+</tr>
+<tr>
+<td>Only one tape, no off-site copy</td>
+<td>Add a second copy off-site</td>
+<td>Keep key footage in cold cloud as well</td>
+<td>At least two off-site copies and a clear migration path</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not use LTO as an editing disk; a 1 TB restore takes hours and today's cut will not finish.</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -176,30 +200,51 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not use LTO as an editing disk; a 1 TB restore takes hours and today's cut will not finish</td>
-<td>A key condition was ignored</td>
-<td>Record conditions and repeat once</td>
+<td>Trying to edit straight from LTO and stalling on restore</td>
+<td>Cold storage was treated as a working disk, ignoring sequential access</td>
+<td>Restore footage to disk before editing; LTO stores finished archives only</td>
 </tr>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>A one-page conclusion was used in another scene</td>
-<td>Read the matching page instead of adding more specs here</td>
+<td>Cannot find which volume a file is on at restore</td>
+<td>No catalogue or checksums were written</td>
+<td>Rebuild the index with catalogue/checksum software and redo the archive</td>
 </tr>
 <tr>
-<td>Specs or style labels replace observable criteria</td>
-<td>No concrete action or check was written</td>
-<td>Rewrite as steps and acceptance lines</td>
+<td>A new drive cannot read old tapes</td>
+<td>Generation incompatibility; new drives read only one generation back</td>
+<td>Migrate to new-generation media on schedule; keep a compatible drive</td>
+</tr>
+<tr>
+<td>Tape is damp or stored badly</td>
+<td>Storage conditions were ignored</td>
+<td>Control temperature/humidity and dust, keep two off-site copies, migrate regularly</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Reusable output</h2>
+<h2 id="section-8">Why restore time comes before cost per TB</h2>
+<p>Tape's low per-TB price is its advantage for cold storage — but only while you rarely retrieve it. LTO reads sequentially, so restoring 1 TB takes hours, which is exactly why it cannot be a working disk: today's cut cannot wait. If you buy tape on the per-TB price and then discover restore is too slow, you end up buying a working-disk setup as well — more expensive overall. Measure restore time first, confirm it fits the project cycle, then calculate per-TB cost, so that "cheap" applies to the right job: long-term cold storage.</p>
+<h2 id="section-9">When LTO is not economical</h2>
+<p>When you need random access, frequent edits, or a project under 10TB, LTO's cost and complexity are not worth it: the drive, tapes, archival software and off-site process are all extra burden. Start with drives plus cold cloud, and move to tape only when the archive has genuinely grown and the footage is "write once, rarely read." The only test that matters is this: does the retrieval frequency of this batch and the wait you can tolerate match tape's cold-storage nature? If it is long-term archive you rarely touch, LTO pays off; if you pull it daily, keep it on disk.</p>
+<h2 id="section-10">Check</h2>
+<ul>
+<li>[ ] A 1 TB restore is timed</li>
+<li>[ ] Restore time compared with the project cycle; cold storage vs working disk is clear</li>
+<li>[ ] Software builds a catalogue and checksums; a file can be located to a volume/partition</li>
+<li>[ ] Generation compatibility and migration path confirmed; cost per TB recorded</li>
+<li>[ ] At least two off-site copies, with storage conditions (temperature, humidity, dust) arranged</li>
+</ul>
+<h2 id="section-11">Reusable output</h2>
 <p><a href="../../../assets/templates/lto-archive-record.en.md" download>Download the LTO Archive: Cold, Cheap, Slow work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<h2 id="section-9">Check</h2>
-<ul><li>A 1 TB restore is timed.</li><li>Restore time is compared with the project cycle and a conclusion is stated.</li><li>Cost per TB and storage conditions are recorded.</li></ul>
-
+<p>The template carries a condition sheet, logs for restore and cost, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.</p>
+<h2 id="section-12">Limits</h2>
+<ul>
+<li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
+<li>It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
+<li>Restore time and cost per TB are two independent judgments; this page measures restore before cost and does not carry the "cheap" result over to usability.</li>
+<li>Archive size, access frequency and storage conditions shift the thresholds; accept against measured restore and budget on the target project.</li>
+</ul>
 <blockquote>
-<p>Intent split: this page covers the practical details of “LTO Archive: Cold, Cheap, Slow”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "LTO Archive: Cold, Cheap, Slow"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
@@ -212,17 +257,18 @@
 <div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
-<p class="intent-scope">Intent split: this page covers the practical details of “LTO Archive: Cold, Cheap, Slow”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
+<p class="intent-scope">Intent split: this page covers the practical details of "LTO Archive: Cold, Cheap, Slow"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “LTO Archive: Cold, Cheap, Slow”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
+<p>Read <a href="https://tvcn.org/en/article/tool-card-storage-kit/">Backup Three-Piece Kit</a> upstream, <a href="https://post.tvcn.org/en/article/archive/">Archive: Open It in Three Years</a> downstream and <a href="https://tools.tvcn.org/en/article/cloud-render/">Cloud Render: Cost and Transfer</a> sideways.</p>
+<h2 id="section-13">Experience note</h2>
+<p>Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed LTO generations and capacities once indoors and once outdoors; it covers the selection and use limits of "LTO Archive: Cold, Cheap, Slow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and cost-per-TB figures in the text are judgement examples, not measurements.</p></aside>
 <div class="related"><a href="../../../en/article/matte-box/">Matte Box: Filters and Stray Light <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/mirrorless-video/">Mirrorless for Video: Heat, Rolling Shutter, Crop <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/nas/">← Previous</a>
+    <a href="../../../en/article/location-scout/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/nle-compare/">Next →</a>
+    <a href="../../../en/article/matte-box/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

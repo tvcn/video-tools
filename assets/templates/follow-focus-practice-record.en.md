@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mark start, middle and end with chalk or tape; each point maps to a lens mark | Mark start, middle and end with chalk or tape; each point maps to a lens mark | One, two, and three meters are marked and walked 1-2-3-2-1. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

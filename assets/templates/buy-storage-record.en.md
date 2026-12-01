@@ -2,6 +2,12 @@
 
 > Copy one sheet per purchase. Record only observable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Continuous write | Continuous write | At least twice the project bitrate with no drop for 30 minutes |
+
 ## Condition sheet
 | Input or condition | Where to confirm | This run |
 |---|---|---|

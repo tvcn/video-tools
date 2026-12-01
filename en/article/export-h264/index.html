@@ -51,22 +51,22 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>H.264 Export: Bitrate and Compatibility</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Tutorial</p><h1>H.264 Export: Bitrate and Compatibility</h1><p class="article-deck">Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Tutorial</p><h1>H.264 Export: Bitrate and Compatibility</h1><p class="article-deck">Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>H.264 export fixes platform and bitrate first, then two-pass encoding; low bitrate destroys motion first.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="export-h264-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/export-h264-en.svg" alt="Structure diagram for H.264 Export: Bitrate and Compatibility.">
-  <figcaption>Watch “1080p at 10 to 16 Mbps, 4K at” and “Use two-pass encoding.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "1080p at 10 to 16 Mbps, 4K at" and "Use two-pass encoding."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：For “H.264 Export: Bitrate and Compatibility”, check three directions first.…</p>
-<p>Conclusion：Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.</p>
+<p>Task:For "H.264 Export: Bitrate and Compatibility", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows</p>
+<p>Conclusion:Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.</p>
 <p><strong>Three causes</strong></p>
-<p>For “H.264 Export: Bitrate and Compatibility”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p>
+<p>For "H.264 Export: Bitrate and Compatibility", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Cause</th><th scope="col">Signal on set</th><th scope="col">Five-minute test</th></tr></thead><tbody><tr><td>Bitrate too low</td><td>Motion and large detail block up, and platform recompression makes it worse</td><td>Test 12/20/35Mbps on a two-second high-motion clip</td></tr><tr><td>Incompatible parameters</td><td>Colour, frame rate, pixel aspect and platform spec disagree</td><td>Check MediaInfo against the delivery spec</td></tr><tr><td>Audio out of spec</td><td>Wrong sample rate, channels or bitrate causes silence or distortion</td><td>Inspect the audio track separately</td></tr></tbody></table></div></div>
 
 <p><strong>On-set diagnosis</strong></p>
@@ -88,12 +88,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Use 10 to 16 Mbps for 1080p and…</td>
+<td>Summary and field note: Use 10 to 16 Mbps for 1080p and 35 to 45 Mbps for 4K</td>
 <td>This page solves one concrete problem and does not replace other pages</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: 1080p at 10 to 16 Mbps, 4K…</td>
+<td>Field practice: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps</td>
 <td>Do not upload 4K at 5 Mbps; any motion turns into blocks</td>
 </tr>
 <tr>
@@ -109,7 +109,8 @@
 <ol><li>1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps.</li><li>Use two-pass encoding.</li><li>Audio AAC at 192 kbps.</li></ol>
 
 <h2 id="section-5">Worked example</h2>
-<p>Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to…</p>
+<p>Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps</p>
+<p>Recompute: encode 1080p at 10 to 16 Mbps, export a sample of 20 seconds and a check of 30 seconds; bulk-export only when a clip of 60 seconds stays in range and plays without artifacts.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -122,39 +123,39 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>1080p at 10 to 16 Mbps, 4K at 35 to…</td>
-<td>Use two-pass encoding.</td>
-<td>Resolution and bitrate sit in the recommended range.</td>
+<td>Exporting 1080p for a platform with no bitrate floor</td>
+<td>Use 10–16 Mbps for 1080p and 35 Mbps or more for 4K</td>
+<td>Audio AAC at 192 kbps</td>
+<td>MediaInfo shows the bitrate in the recommended range</td>
 </tr>
 <tr>
-<td>Do not upload 4K at 5 Mbps; any motion turns…</td>
-<td>Audio AAC at 192 kbps.</td>
-<td>Check 1 is only staged (“Resolution and bitrate sit in…</td>
-<td>Encoding is two-pass, not single-pass rushed.</td>
+<td>You crushed the file size and detail and audio both suffered</td>
+<td>Encode in two passes and deliver 4:2:0</td>
+<td>Test against the platform spec, not file size</td>
+<td>MediaInfo shows two-pass, 4:2:0, not single-pass rushed</td>
 </tr>
 <tr>
-<td>Set platform and bitrate before two-pass encoding;</td>
-<td>For “H.264 Export: Bitrate and Compatibility”, check three directions first.…</td>
-<td>With “H.264 Export: Bitrate and Compatibility”, these three moves make…</td>
-<td>Audio is AAC 192 kbps and stays in sync.</td>
+<td>Colours look grey or oversaturated after upload</td>
+<td>Write the correct matrix/primaries colour tags</td>
+<td>Trial-upload to one platform and compare</td>
+<td>Trial playback matches local colour and audio stays in sync</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
 <p>Do not upload 4K at 5 Mbps; any motion turns into blocks.</p>
 
-<p>With “H.264 Export: Bitrate and Compatibility”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p>
+<p>With "H.264 Export: Bitrate and Compatibility", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Failure</th><th scope="col">Why it gets worse</th><th scope="col">Replace with</th></tr></thead><tbody><tr><td>Watch file size only</td><td>The file is small and the detail and audio are broken</td><td>Test against platform spec</td></tr><tr><td>Deliver 4:4:4</td><td>The platform does not support it and recompresses or rejects</td><td>Deliver 4:2:0</td></tr><tr><td>Ignore colour tags</td><td>Colour looks grey or oversaturated on the platform</td><td>Write correct matrix/primaries</td></tr></tbody></table></div></div>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Resolution and bitrate sit in the recommended…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Encoding is two-pass, not single-pass rushed”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not upload 4K at 5 Mbps; any motion turns into blocks.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Resolution and bitrate sit in the recommended range"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Encoding is two-pass, not single-pass rushed"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not upload 4K at 5 Mbps; any motion turns into blocks.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/export-h264-record.en.md" download>Download the H.264 Export: Bitrate and Compatibility work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
 <h2 id="section-9">Check</h2>
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Check</th><th scope="col">Pass line</th><th scope="col">Log</th></tr></thead><tbody><tr><td>Codec</td><td>H.264 High with a matching level</td><td>MediaInfo</td></tr><tr><td>Bitrate</td><td>No blocking in high motion</td><td>Thirty-second upload</td></tr><tr><td>Audio</td><td>AAC 48kHz, correct channels, no clipping</td><td>Listen separately</td></tr><tr><td>Colour</td><td>Platform playback matches the source</td><td>Compare with source</td></tr></tbody></table></div></div>
 <figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-export-h264.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
@@ -164,7 +165,7 @@
 <ul><li>Resolution and bitrate sit in the recommended range.</li><li>Encoding is two-pass, not single-pass rushed.</li><li>Audio is AAC 192 kbps and stays in sync.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “1080p at 10 to 16 Mbps, 4K at”. Record two numbers: what you need and what the gear actually gives.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-export-h264.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "1080p at 10 to 16 Mbps, 4K at". Record two numbers: what you need and what the gear actually gives.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-export-h264.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -176,14 +177,15 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/deep-delivery-risk/">Delivery Risk: From Master to Client Sign-Off</a> upstream, <a href="https://shoot.tvcn.org/en/article/live-encoding/">Live Encoding: Bitrate, Uplink, Backup</a> downstream and <a href="https://tools.tvcn.org/en/article/export-prores/">ProRes Export: Archive and Delivery</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S65] <a href="https://www.itu.int/rec/T-REC-H.264/en">ITU-T H.264</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/export-prores/">ProRes Export: Archive and Delivery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/exposure-check/">Exposure Check: Waveform, Zebra, False Color <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/subtitle-srt/">← Previous</a>
+    <a href="../../../en/article/export-fail-fix/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
     <a href="../../../en/article/export-prores/">Next →</a>
   </nav>

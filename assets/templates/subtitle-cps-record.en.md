@@ -1,5 +1,11 @@
 # Subtitle CPS and Specification Verification Record
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Count every character using the punctuation-inclusive rule | Count every character using the punctuation-inclusive rule | 24 characters |
+
 ## Project and version
 
 | Item | Entry |

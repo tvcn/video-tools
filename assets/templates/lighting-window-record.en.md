@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| White is the general choice; silver is harder and useful for an eye light without adding… | White is the general choice; silver is harder and useful for an eye light without adding… | The reflector sits on the shadow side, one meter away at about 45 degrees |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

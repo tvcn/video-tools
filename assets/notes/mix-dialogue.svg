@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">对白预混：清晰、动态、掩蔽与设备</title>
+  <desc id="desc">上方从参考台词开始，经过可懂度、自然动态和掩蔽处理；下方用耳机、手机、笔记本三种设备对同一版本交叉试听。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c31"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b45"/><stop offset="1" stop-color="#132238"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6ee7c8"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="60" r="170" fill="#1d3b52" opacity="0.35"/>
+  <text x="64" y="60" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">AUDIO / DIALOGUE PREMIX</text>
+  <text x="64" y="110" fill="#f4f8ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">对白预混：清晰不等于拉平</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">每加一层都开关 A/B；设备冲突回到对白与掩蔽。</text>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <g><rect x="64" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="88" y="220" fill="#f4c76a" font-size="15" font-weight="700">01 / REFERENCE</text><text x="88" y="264" fill="#f4f8ff" font-size="27" font-weight="700">参考台词</text><text x="88" y="304" fill="#b9c8db" font-size="18">距离自然、句柄完整</text><text x="88" y="338" fill="#b9c8db" font-size="17">不选最响或最轻</text><text x="88" y="362" fill="#6ee7c8" font-size="16">关字幕听两遍</text></g>
+    <line x1="332" y1="286" x2="350" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="352" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="376" y="220" fill="#f4c76a" font-size="15" font-weight="700">02 / CLARITY</text><text x="376" y="264" fill="#f4f8ff" font-size="27" font-weight="700">可懂度</text><text x="376" y="304" fill="#b9c8db" font-size="18">先换源，再局部处理</text><text x="376" y="338" fill="#b9c8db" font-size="17">字头、否定词、尾音</text><text x="376" y="362" fill="#6ee7c8" font-size="16">不靠字幕补缺字</text></g>
+    <line x1="620" y1="286" x2="638" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="640" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="664" y="220" fill="#f4c76a" font-size="15" font-weight="700">03 / DYNAMICS</text><text x="664" y="264" fill="#f4f8ff" font-size="27" font-weight="700">自然动态</text><text x="664" y="304" fill="#b9c8db" font-size="18">只修失控跳变</text><text x="664" y="338" fill="#b9c8db" font-size="17">保留耳语、强调、呼吸</text><text x="664" y="362" fill="#6ee7c8" font-size="16">处理可绕过比较</text></g>
+    <line x1="908" y1="286" x2="926" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="928" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="952" y="220" fill="#f4c76a" font-size="15" font-weight="700">04 / MASKING</text><text x="952" y="264" fill="#f4f8ff" font-size="27" font-weight="700">处理掩蔽</text><text x="952" y="304" fill="#b9c8db" font-size="18">先改音乐或环境</text><text x="952" y="338" fill="#b9c8db" font-size="17">定位被盖住的字头</text><text x="952" y="362" fill="#6ee7c8" font-size="16">不先推对白</text></g>
+    <rect x="64" y="420" width="1152" height="204" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="460" fill="#f4c76a" font-size="21" font-weight="700">同一预混文件，三条播放路径交叉试听</text>
+    <g><rect x="92" y="486" width="336" height="108" rx="14" fill="#1d3049"/><text x="116" y="522" fill="#6ee7c8" font-size="20" font-weight="700">耳机</text><text x="116" y="556" fill="#b9c8db" font-size="17">查齿音、爆音与动态</text><text x="116" y="580" fill="#a9bad0" font-size="15">问题：刺耳 / 发闷</text></g>
+    <g><rect x="460" y="486" width="336" height="108" rx="14" fill="#1d3049"/><text x="484" y="522" fill="#6ee7c8" font-size="20" font-weight="700">手机</text><text x="484" y="556" fill="#b9c8db" font-size="17">查中频掩蔽与漏词</text><text x="484" y="580" fill="#a9bad0" font-size="15">问题：歌词 / 辅音模糊</text></g>
+    <g><rect x="828" y="486" width="360" height="108" rx="14" fill="#1d3049"/><text x="852" y="522" fill="#6ee7c8" font-size="20" font-weight="700">笔记本</text><text x="852" y="556" fill="#b9c8db" font-size="17">查另一播放路径</text><text x="852" y="580" fill="#a9bad0" font-size="15">记录冲突，不做“投票”</text></g>
+  </g>
+  <line x1="64" y1="662" x2="1216" y2="662" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创流程图 · 试听参数不是通用标准</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / MIX DIALOGUE</text>
+</svg>

@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>音频接口：输入与增益</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>音频接口：输入与增益</h1><p class="article-deck">音频接口先看输入数量、增益范围和底噪；接口再贵，增益不够也录不了小声。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>音频接口：输入与增益</h1><p class="article-deck">音频接口先看输入数量、增益范围和底噪；接口再贵，增益不够也录不了小声。</p><div class="article-meta"><span>8 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">三种常见失败</a></li><li><a href="#section-9">为什么增益和底噪要一起看</a></li><li><a href="#section-10">什么时候接口是多余环节</a></li><li><a href="#section-11">验收</a></li><li><a href="#section-12">可复用产出</a></li><li><a href="#section-13">延伸</a></li><li><a href="#section-14">边界</a></li><li><a href="#section-15">参考与延伸阅读</a></li></ol></nav>
 
-<article class="article-body"><p>只需一支领夹进相机时，接口盒是多余环节；先解决麦距和增益。不要用设备数量替代录音基本功。</p>
+<article class="article-body"><p>只需一支领夹进相机时，接口盒是多余环节；先解决麦距和增益。不要用设备数量替代录音基本功。本页把「增益够不够」和「底噪能不能接受」当成两件独立的事：增益不够，小声对白推不上去；增益够了但底噪大，推上去全是嘶声。两项要一起看，才知道这支接口能不能录你要的声音。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="audio-interface-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/audio-interface.svg" alt="音频接口：输入与增益的结构示意图。">
   <figcaption>看“接一支动圈麦，增益开到 70%”和“录 30 秒静音，听底噪”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="scope-monitor-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/scope-monitor.svg" width="1280" height="720" alt="音频接口：输入与增益与示波器监视：曝光与色彩的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/scope-monitor/">示波器监视：曝光与色彩</a>：看“左侧波形示波器显示高光平顶，右侧矢量示波器显示颜色偏移”，再回本页核“音频接口先看输入数量、增益范围和底噪”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：本页只比较「音频接口：输入与增益」的能力与关键参数</p>
-<p>结论：音频接口先看输入数量、增益范围和底噪；接口再贵，增益不够也录不了小声。</p>
-<p><strong>选型先看什么</strong></p>
-<ul><li><strong>输入与增益：</strong>确认话放增益是否够推你的麦，底噪在最大增益下是否可接受。</li><li><strong>通道与监听：</strong>需要几路独立输入、是否有直接监听和耳机输出；直播还要看回传。</li><li><strong>连接与供电：</strong>USB 总线供电是否稳定，是否需要独立电源；长线会不会引入噪声。</li></ul>
-
-<p><strong>不解决什么</strong></p>
-<p>本页只比较「音频接口：输入与增益」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p>
-
+<p>任务：用一支动圈麦、一次 30 秒静音录音，分别测出这支接口的底噪和最大增益，再判断它能不能录清你这一场的小声对白。</p>
+<p>结论：音频接口先看输入数量、增益范围和底噪，不看"24-bit/192 kHz"这类标称。先接动圈麦开 70% 增益录 30 秒静音，听底噪；再把增益推到能录清 1 米外小声对白的位置，确认底噪仍可接受。增益够、底噪低两项同时成立，这支接口才值得带；只需一支领夹进相机时，接口盒反而是多余环节。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,55 +82,85 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：接一支动圈麦，增益开到 70%，录 30 秒静音；听底噪，再看…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>有一支需要话放推动的麦（如动圈）</td>
+<td>麦的类型与灵敏度</td>
+<td>只需一支领夹直进相机时，接口是多余环节</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：接一支动圈麦，增益开到 70%</td>
-<td>别只看接口数量；增益不够，小声对白推上去全是底噪</td>
+<td>场景里有小声对白需要推起来</td>
+<td>对白音量与拾音距离</td>
+<td>增益不够时，小声对白推上去全是底噪</td>
+</tr>
+<tr>
+<td>供电与监听链路明确</td>
+<td>USB 供电是否稳定、是否有直接监听与耳机输出</td>
+<td>总线供电带高功耗电容麦会掉线或爆音</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末参考与延伸阅读</td>
+<td>本页只核对术语方法，不替代实测，也不覆盖具体机型参数</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>接一支动圈麦，增益开到 70%，录 30 秒静音；听底噪，再看最大增益是否够。</p>
-
-<ol><li>接一支动圈麦，增益开到 70%。</li><li>录 30 秒静音，听底噪。</li><li>再看最大增益是否够录小声对白。</li></ol>
-
+<p>分两组测，各自判定，别只看接口数量或位数标称。</p>
+<p><strong>第一组：底噪</strong></p>
+<ol>
+<li>接一支动圈麦，增益开到 70%，录 30 秒静音。</li>
+<li>用同一副耳机回放，把底噪描述出来（嘶声、周期性噪声、可接受），而不是只说"还行"。</li>
+</ol>
+<p><strong>第二组：增益与电平</strong></p>
+<ol start="3">
+<li>把增益推到能录清 1 米外小声对白的位置，边推边听底噪。</li>
+<li>看输入电平：确认没有削顶，别把耳机直接监听当录音监听。</li>
+<li>确认供电与监听：高功耗电容麦是否掉线、是否有直接监听与耳机输出。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：音频接口先看输入数量、增益范围和底噪；</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。用 1 支动圈麦、2 组独立测试：70% 增益录 30 秒静音测底噪，增益推到录清 1 米外小声对白测可用性。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>接一支动圈麦，增益开到 70%</td>
-<td>动圈麦在 70% 增益下录了 30 秒静音。</td>
+<td>接 1 支动圈麦，增益开到 70%，录 30 秒静音</td>
+<td>30 秒静音样本存在，可回放 2 遍</td>
 </tr>
 <tr>
 <td>2</td>
-<td>录 30 秒静音，听底噪</td>
-<td>底噪水平能被描述，不是只说“还行”。</td>
+<td>用同 1 副耳机回放 2 遍，描述嘶声、周期噪声、可接受 3 项底噪</td>
+<td>3 项各有具体描述，不用"还行"</td>
 </tr>
 <tr>
 <td>3</td>
-<td>再看最大增益是否够录小声对白</td>
-<td>最大增益能录清小声对白，且底噪可接受。</td>
+<td>把增益推到能录清 1 米外小声对白的 1 个档位</td>
+<td>1 米外对白清晰，底噪可接受</td>
+</tr>
+<tr>
+<td>4</td>
+<td>看 2 个声道的输入电平，找 0 处削顶</td>
+<td>2 个声道无削顶，电平有 1 条记录</td>
+</tr>
+<tr>
+<td>5</td>
+<td>换 1 支高功耗电容麦，录 5 分钟，查掉线与爆音 2 项</td>
+<td>5 分钟内 0 次掉线、0 处爆音</td>
+</tr>
+<tr>
+<td>6</td>
+<td>只需 1 支领夹时直进相机，省掉 1 个环节</td>
+<td>少 1 个环节且录音达标</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若推到 1 米仍全是嘶声，不用降噪插件补；换增益更高、底噪更低的接口，用同 1 段 30 秒静音重测 2 遍。</p>
+<p>最终决定：底噪可接受且增益够录清小声对白 2 项同时成立才带这支接口；只需 1 支领夹直进相机时，省掉接口环节。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -143,40 +173,93 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>接一支动圈麦，增益开到 70%。</td>
-<td>录 30 秒静音，听底噪。</td>
-<td>动圈麦在 70% 增益下录了 30 秒静音。</td>
+<td>小声对白推上去全是嘶声</td>
+<td>换增益更高、底噪更低的接口</td>
+<td>拉近麦距、先解决录音基本功</td>
+<td>推到可用电平时底噪仍可接受</td>
 </tr>
 <tr>
-<td>别只看接口数量；增益不够，小声对白推上去全是底噪。</td>
-<td>再看最大增益是否够录小声对白。</td>
-<td>只看“支持 24-bit / 192 kHz”</td>
-<td>底噪水平能被描述，不是只说“还行”。</td>
+<td>动圈麦接上推不动、电平太低</td>
+<td>换有足够话放增益的接口</td>
+<td>换高灵敏度麦</td>
+<td>动圈麦在可用增益下达标电平</td>
 </tr>
 <tr>
-<td>音频接口先看输入数量、增益范围和底噪；</td>
-<td>本页只比较「音频接口：输入与增益」的能力与关键参数</td>
-<td>把耳机直接监听当成录音监听，没看输入电平</td>
-<td>最大增益能录清小声对白，且底噪可接受。</td>
+<td>高功耗电容麦录到一半掉线或爆音</td>
+<td>用独立供电，不靠 USB 总线</td>
+<td>换低功耗麦</td>
+<td>长时间录制无掉线、无周期性爆音</td>
+</tr>
+<tr>
+<td>只需一支领夹进相机</td>
+<td>不用接口盒，直进相机</td>
+<td>用接口只为监听时再接</td>
+<td>少一个环节且录音达标</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别只看接口数量；增益不够，小声对白推上去全是底噪。</p>
-
-<p>三种常见失败，都是接口参数没有对上现场：</p>
-<ul><li><strong>1.</strong> 只看“支持 24-bit / 192 kHz”，没测最大增益下的底噪；小声对白一推，全是嘶声。</li><li><strong>2.</strong> USB 总线供电带高功耗电容麦，录到一半掉线或出现周期性爆音。</li><li><strong>3.</strong> 把耳机直接监听当成录音监听，没看输入电平；回放才发现左声道已经削顶。</li></ul>
-
-<h2 id="section-8">可复用产出</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>只看"24-bit/192 kHz"，小声对白推上去全是嘶声</td>
+<td>没测最大增益下的底噪，位数标称不等于低噪</td>
+<td>用 30 秒静音测底噪，选底噪低的接口</td>
+</tr>
+<tr>
+<td>USB 总线供电带高功耗电容麦，录到一半掉线</td>
+<td>供电不足，接口参数没对上现场</td>
+<td>用独立供电或换低功耗麦，重录验证</td>
+</tr>
+<tr>
+<td>回放才发现左声道削顶</td>
+<td>把耳机直接监听当录音监听，没看输入电平</td>
+<td>边录边看输入电平，压低增益重录</td>
+</tr>
+<tr>
+<td>增益开很大仍录不清小声对白</td>
+<td>话放增益不够，接口再贵也推不上去</td>
+<td>换增益范围更大的接口，或拉近麦距</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">三种常见失败</h2>
+<ul>
+<li><strong>1.</strong> 只看"支持 24-bit / 192 kHz"，没测最大增益下的底噪；小声对白一推，全是嘶声。</li>
+<li><strong>2.</strong> USB 总线供电带高功耗电容麦，录到一半掉线或出现周期性爆音。</li>
+<li><strong>3.</strong> 把耳机直接监听当成录音监听，没看输入电平；回放才发现左声道已经削顶。</li>
+</ul>
+<h2 id="section-9">为什么增益和底噪要一起看</h2>
+<p>增益决定能不能把小声推到可用电平，底噪决定推上去之后能不能听。只看增益，会把嘶声一起放大；只看底噪，可能增益根本不够推你的麦。两者必须一起测：接上你实际要用的麦，一边推增益一边听 30 秒静音，找到"小声对白清晰且底噪可接受"的那一档。位数标称（24-bit/192 kHz）描述的是采样精度，不保证话放增益或底噪表现，所以不能当选型依据。</p>
+<h2 id="section-10">什么时候接口是多余环节</h2>
+<p>只需一支领夹直进相机时，接口盒增加了一个供电、连接和设置的环节，却没解决麦距和增益这些基本问题。先解决拾音基本功——麦离嘴多远、增益够不够、有没有削顶——再决定要不要接口。判断标准只有一个——这一场需要的独立输入、话放增益和监听，相机直进给得了吗？给得了就省掉接口；给不了再上。</p>
+<h2 id="section-11">验收</h2>
+<ul>
+<li>[ ] 动圈麦在 70% 增益下录了 30 秒静音并回放</li>
+<li>[ ] 底噪被具体描述，不是只说"还行"</li>
+<li>[ ] 最大增益能录清 1 米外小声对白，且底噪可接受</li>
+<li>[ ] 输入电平无削顶，供电无掉线或爆音</li>
+<li>[ ] 已判断这一场是否真的需要接口（还是领夹直进）</li>
+</ul>
+<h2 id="section-12">可复用产出</h2>
 <p><a href="../../assets/templates/audio-interface-record.zh.md" download>下载音频接口：输入与增益工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
-<ul><li>动圈麦在 70% 增益下录了 30 秒静音。</li><li>底噪水平能被描述，不是只说“还行”。</li><li>最大增益能录清小声对白，且底噪可接受。</li></ul>
-
-<h2 id="section-10">延伸</h2>
-<p><strong>10 分钟练习：</strong>接一支动圈麦，增益从 30% 开始，每档录 30 秒静音并记下底噪；再把增益推到能录清 1 米外小声对白的位置。用同一副耳机回放，选出“底噪可接受且不削顶”的最高一档，写进录音备注。</p>
-
+<p>模板含条件表、底噪与增益两组测试的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-13">延伸</h2>
+<p><strong>10 分钟练习：</strong> 接一支动圈麦，增益从 30% 开始，每档录 30 秒静音并记下底噪；再把增益推到能录清 1 米外小声对白的位置。用同一副耳机回放，选出"底噪可接受且不削顶"的最高一档，写进录音备注。</p>
+<h2 id="section-14">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>增益与底噪是两类独立问题，本页分别测试，不把位数标称当成低噪保证。</li>
+<li>麦型、音量与供电条件会改变临界值；最终以目标项目上的回放和输入电平验收。</li>
+</ul>
 <blockquote>
 <p>意图分工：本页负责「音频接口：输入与增益」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/lav-hidden/">领夹藏麦：衣领、头发、胶带</a> 建立总判断，再回到本页。</p>
 </blockquote>
@@ -195,15 +278,16 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-11">参考与延伸阅读</h2>
+<p>上游读 <a href="https://tvcn.org/article/method-audio-hiss/">底噪很大</a>，下游读 <a href="https://post.tvcn.org/article/deep-subtitle-delivery/">字幕交付：SDH、多语、音频描述</a>，横向读 <a href="https://tools.tvcn.org/article/ai-audio-tool/">AI 音频工具：授权与音质</a>。</p>
+<h2 id="section-15">参考与延伸阅读</h2>
 <ul>
 <li>[S23] <a href="https://www.smpte.org/standards">SMPTE：标准入口</a> — 2026-11-26 访问。用于核对「选型先看什么」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 </ul></aside>
 <div class="related"><a href="/article/audio-noise-fix/">底噪排查：从房间开始 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/audio-position/">录音入门：话筒位置比设备贵更重要 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/timecode/">← 上一篇</a>
+    <a href="../../article/aspect-calculator/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/tripod/">下一篇 →</a>
+    <a href="../../article/audio-noise-fix/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

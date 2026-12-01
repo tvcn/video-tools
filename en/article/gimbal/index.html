@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Gimbal: Balance Before Power</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Gimbal: Balance Before Power</h1><p class="article-deck">Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.</p><div class="article-meta"><span>5 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Experience note</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Gimbal: Balance Before Power</h1><p class="article-deck">Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.</p><div class="article-meta"><span>8 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">When not to use a gimbal</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Reusable output</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
 
-<article class="article-body"><p>For locked-off shots, long lenses or repeatable motion, a tripod and slider beat a gimbal. Do not trade “can walk” for “can hold.”</p>
+<article class="article-body"><p>Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain. A gimbal is not there to "cancel out" an unbalanced rig — the harder the motors work, the shakier the image and the faster the battery dies. This page checks "balanced" and "walk" separately, by listening to the motors at power-on and walking ten metres.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="gimbal-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/gimbal-en.svg" alt="Structure diagram for Gimbal: Balance Before Power.">
-  <figcaption>Watch “Balance all three axes and listen for motor” and “Walk a ten-meter straight line.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Balance all three axes and listen for motor" and "Walk a ten-meter straight line."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-camera-maintenance-en.svg" width="1280" height="720" alt="Comparison diagram of Gimbal: Balance Before Power and Gear Maintenance: Before Call, After Wrap, In Storage.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-camera-maintenance/">Gear Maintenance: Before Call, After Wrap, In Storage</a>: check whether Three maintenance moments Structure diagram: follow the order an, then verify Balance the gimbal before powering up here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：This page compares the capability and key parameters of “Gimbal…</p>
-<p>Conclusion：Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.</p>
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Payload and balance:</strong> calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance.</li><li><strong>Axis locks and plate:</strong> three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing.</li><li><strong>Follow and latency:</strong> check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Gimbal: Balance Before Power”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
-
+<p>Task: use a motor-listening check at power-on and a ten-metre walk to judge whether this gimbal is balanced and whether your walk produces a steady frame.</p>
+<p>Conclusion: balance all three axes before powering up. If the motors hum continuously at power-on, they are fighting an imbalance — the image will shake more and the battery will drain; power down and rebalance. Once balanced, walk ten metres in a straight line and play back for vertical bounce. Bounce is a walking problem, not a machine problem; fix the two separately.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,56 +82,74 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Balance all three axes and list…</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>A steady frame while moving</td>
+<td>Whether the scene needs walking shots</td>
+<td>For locked-off shots, long lenses or repeatable motion, use a tripod and slider; do not trade "can walk" for "can hold"</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Payload and balance: calcul…</td>
-<td>Do not let motors correct imbalance; constant effort makes the image shakier</td>
+<td>Whether all three axes are balanced</td>
+<td>Whether motors hum continuously at power-on</td>
+<td>Letting motors correct imbalance makes the image shakier, not steadier</td>
+</tr>
+<tr>
+<td>Walk and centre of gravity</td>
+<td>Ten-metre straight walk, played back for bounce</td>
+<td>Off-centre rig or a hurried gait makes the frame bob with each step</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The note covers listed conditions only, not a lab test</td>
+<td>Experience note at the foot of the page</td>
+<td>This page does not cover a specific model's price, firmware compatibility or unit-level QC</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Balance all three axes and listen for motor noise. Walk ten meters straight and check for vertical bounce.</p>
-
-<p>A gimbal must be balanced before power-on; motors constantly correcting imbalance cause shake and drain battery.</p>
-<ol><li>Balance all three axes and listen for motor noise at power-on.</li><li>Walk a ten-meter straight line.</li><li>Play back and check vertical bounce.</li></ol>
-
+<ol>
+<li>Calculate payload with the full rig — lens, matte box, cables; a payload rating is not a promise of balance — then balance all three axes.</li>
+<li>Power on and listen: a continuous hum means it is not balanced; power down and rebalance until the motors are quiet.</li>
+<li>Walk ten metres in a straight line at even pace and play back for vertical bounce.</li>
+<li>Keep one clip from before balancing and one after, for comparison.</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Balance the gimbal before powering up;</p>
+<p>Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 gimbal with the full camera build; level 3 axes, walk 10 metres in a straight line and play back; fix balance and footwork as 2 separate things.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Payload and balance: calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance</td>
-<td>Three axes balance and motors do not hum constantly at…</td>
+<td>Count 3 items, lens, matte box and cables, into the load and level all 3 axes in 2 passes</td>
+<td>0 axes drift to a side when released</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Axis locks and plate: three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing</td>
-<td>A ten-meter walk shows no vertical bounce.</td>
+<td>Switch on and listen to the motor for 10 seconds once</td>
+<td>0 continuous hum in 10 seconds, only fine corrections</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Follow and latency: check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject</td>
-<td>Footage exists before and after balancing for comparison.</td>
+<td>Walk 10 metres in a straight line at even speed and play back once in 2 passes</td>
+<td>0 vertical bounce in the playback</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Keep 1 clip before and 1 after levelling for comparison</td>
+<td>2 clips can be compared with a visible difference</td>
+</tr>
+<tr>
+<td>5</td>
+<td>If the motor hums, switch off and re-level 3 axes in 2 passes</td>
+<td>After retuning the motor is quiet in 10 seconds and footage is steady again</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if the motor hums continuously after switch-on in step 2, it is still fighting an imbalance; switch off and re-level in 2 passes, do not mistake it for footwork and practise walking for 10 minutes, which makes shake worse and drains the battery.</p>
+<p>Final decision: passes only when the motor is quiet and 10 metres of straight walking shows 0 bounce across 2 passes; otherwise re-level first, then fix footwork, without leaning on post stabilisation.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -144,28 +162,32 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Balance all three axes and listen for motor noise at…</td>
-<td>Walk a ten-meter straight line.</td>
-<td>Three axes balance and motors do not hum constantly at…</td>
+<td>Motors hum and heat up at power-on</td>
+<td>Power down and rebalance all three axes</td>
+<td>Strip the rig down to what balances</td>
+<td>After balancing, motors are quiet and battery drains normally</td>
 </tr>
 <tr>
-<td>Do not let motors correct imbalance; constant effort makes the…</td>
-<td>Play back and check vertical bounce.</td>
-<td>Do not let motors correct imbalance; constant effort makes the…</td>
-<td>A ten-meter walk shows no vertical bounce.</td>
+<td>The frame bounces on the walk</td>
+<td>Slow the gait and absorb with slightly bent knees</td>
+<td>Lower the centre of gravity or find flatter ground</td>
+<td>Ten-metre walk plays back without bounce</td>
 </tr>
 <tr>
-<td>Balance the gimbal before powering up;</td>
-<td>This page compares the capability and key parameters of “Gimbal…</td>
-<td>Do not let motors correct imbalance; constant effort makes the…</td>
-<td>Footage exists before and after balancing for comparison.</td>
+<td>Every lens change means long rebalancing</td>
+<td>Use a rig with axis locks and a repeatable quick-release plate</td>
+<td>Keep one lens setup</td>
+<td>Rebalancing after a swap takes visibly less time and repeats</td>
+</tr>
+<tr>
+<td>The frame chases footsteps or loses the subject</td>
+<td>Adjust follow speed and deadband</td>
+<td>Turn off an over-sensitive follow mode</td>
+<td>At even pace the subject stays steady and footsteps are not tracked</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not let motors correct imbalance; constant effort makes the image shakier.</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -176,30 +198,49 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not let motors correct imbalance; constant effort makes the image shakier</td>
-<td>A key condition was ignored</td>
-<td>Record conditions and repeat once</td>
+<td>Motors hum and the battery drains fast</td>
+<td>Three axes are not balanced; motors fight the weight</td>
+<td>Power down and rebalance using the full rig's centre of gravity</td>
 </tr>
 <tr>
-<td>This page solves one concrete problem and does not replace other pages</td>
-<td>A one-page conclusion was used in another scene</td>
-<td>Read the matching page instead of adding more specs here</td>
+<td>The frame bobs with each step</td>
+<td>Hurried gait or off-centre rig</td>
+<td>Slow down, bend the knees to absorb, verify with a straight walk</td>
 </tr>
 <tr>
-<td>Specs or style labels replace observable criteria</td>
-<td>No concrete action or check was written</td>
-<td>Rewrite as steps and acceptance lines</td>
+<td>Rebalancing is needed after every lens change</td>
+<td>Axis locks and plate do not return repeatably</td>
+<td>Use a lockable rig and keep a fixed lens combination</td>
+</tr>
+<tr>
+<td>The frame chases footsteps or loses the person</td>
+<td>Follow is too sensitive or too slow</td>
+<td>Adjust follow speed and deadband; pick a suitable mode</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">Reusable output</h2>
-<p><a href="../../../assets/templates/gimbal-record.en.md" download>Download the Gimbal: Balance Before Power work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
+<h2 id="section-8">When not to use a gimbal</h2>
+<p>A gimbal is good at steady frames while moving; it is poor at locked-off shots, long lenses and motion that must repeat exactly. A tripod is steadier and draws no power for a fixed shot; at long focal lengths a gimbal's tiny wobble is magnified; for retracing the same path again and again, a slider is far more repeatable than a human hand. Ask whether this scene needs to move: if the camera is locked off or only needs small adjustments, do not bring the gimbal. Do not trade "can walk" for "can hold" — there are many ways to hold steady, and the gimbal is only one of them.</p>
 <h2 id="section-9">Check</h2>
-<ul><li>Three axes balance and motors do not hum constantly at power-on.</li><li>A ten-meter walk shows no vertical bounce.</li><li>Footage exists before and after balancing for comparison.</li></ul>
-
+<ul>
+<li>[ ] Three axes balanced; no continuous motor hum at power-on</li>
+<li>[ ] Ten-metre straight walk shows no vertical bounce</li>
+<li>[ ] One clip exists from before and after balancing, for comparison</li>
+<li>[ ] Payload calculated with the full rig and centre of gravity aligned</li>
+<li>[ ] Decided whether this scene needs a gimbal, or a tripod/slider is more suitable</li>
+</ul>
+<h2 id="section-10">Reusable output</h2>
+<p><a href="../../../assets/templates/gimbal-record.en.md" download>Download the Gimbal: Balance Before Power work record (Markdown)</a></p>
+<p>The template carries payload and centre-of-gravity notes, motor state before and after balancing, a ten-metre playback column and gait notes. Record only observable facts; do not use verdicts like "steady" or "silky" that no one can check.</p>
+<h2 id="section-11">Limits</h2>
+<ul>
+<li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
+<li>It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
+<li>The ten-metre walk and motor hum are judgement examples, not universal standards; use the target rig and ground.</li>
+<li>Payload, lens and gait habits change the balancing technique; accept against playback and delivery standards on set.</li>
+</ul>
 <blockquote>
-<p>Intent split: this page covers the practical details of “Gimbal: Balance Before Power”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "Gimbal: Balance Before Power"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
@@ -212,17 +253,18 @@
 <div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
-<p class="intent-scope">Intent split: this page covers the practical details of “Gimbal: Balance Before Power”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.</p>
+<p class="intent-scope">Intent split: this page covers the practical details of "Gimbal: Balance Before Power"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-10">Experience note</h2>
-<p>Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Gimbal: Balance Before Power”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.</p></aside>
+<p>Read <a href="https://tvcn.org/en/article/tool-card-travel-kit/">Travel Kit</a> upstream, <a href="https://shoot.tvcn.org/en/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> downstream and <a href="https://tools.tvcn.org/en/article/field-monitor/">Field Monitor: Brightness, Scopes, LUT</a> sideways.</p>
+<h2 id="section-12">Experience note</h2>
+<p>Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed gimbal and full rig once indoors and once outdoors; it covers the selection and use limits of "Gimbal: Balance Before Power", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The ten-metre walk and motor hum in the text are judgement examples, not measurements.</p></aside>
 <div class="related"><a href="../../../en/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/handheld-brace/">Handheld Brace: Three Contact Points <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/fluid-head/">← Previous</a>
+    <a href="../../../en/article/fov/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/slider/">Next →</a>
+    <a href="../../../en/article/gimbal-balance/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>现场录音机：通道、32 位浮点与时码</span></div>
-    <header class="article-hero"><p class="eyebrow">工具 / 购买指南</p><h1>现场录音机：通道、32 位浮点与时码</h1><p class="article-deck">现场录音机的核心不是“能录几轨”，而是“断了一个通道还有没有备份、增益错了能不能救、后期能不能对时码”。</p><div class="article-meta"><span>5 分钟阅读 · 进阶</span><span>TVCN 工具组</span><span>最后核对 2026-11-22</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">完整例子</a></li><li><a href="#section-5">失败与修复</a></li><li><a href="#section-6">可复用产出</a></li><li><a href="#section-7">先判断：你缺的是哪一环</a></li><li><a href="#section-8">测试口径：可复现，不写假跑分</a></li><li><a href="#section-9">价格带：先看总拥有成本</a></li><li><a href="#section-10">替代与升级：别在错误的轴上加钱</a></li><li><a href="#section-11">购买执行：带片子去，不带参数去</a></li><li><a href="#section-12">验收</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">工具 / 购买指南</p><h1>现场录音机：通道、32 位浮点与时码</h1><p class="article-deck">现场录音机的核心不是“能录几轨”，而是“断了一个通道还有没有备份、增益错了能不能救、后期能不能对时码”。</p><div class="article-meta"><span>6 分钟阅读 · 进阶</span><span>TVCN 工具组</span><span>最后核对 2026-11-22</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">完整例子</a></li><li><a href="#section-5">失败与修复</a></li><li><a href="#section-6">可复用产出</a></li><li><a href="#section-7">先判断：你缺的是哪一环</a></li><li><a href="#section-8">测试口径：可复现，不写假跑分</a></li><li><a href="#section-9">价格带：先看总拥有成本</a></li><li><a href="#section-10">替代与升级：别在错误的轴上加钱</a></li><li><a href="#section-11">购买执行：带片子去，不带参数去</a></li><li><a href="#section-12">验收</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
     
     
     <article class="article-body"><!-- DIAGRAM_START -->
@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>使用场景</td>
-<td>本页适合清单：见原文</td>
-<td>场景不匹配时不要套用</td>
+<td>现场录音任务</td>
+<td>本页适合清单：多通道、32 位浮点与时码需求</td>
+<td>只写“能录几轨”，没有断通道备份就套用</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>本页测试口径与检查表</td>
-<td>条件变化时结论可能失效</td>
+<td>真实配置</td>
+<td>本页检查表：备份通道、误增益恢复、时码同步</td>
+<td>增益录爆后又没有 32 位浮点记录，无法救回</td>
 </tr>
 <tr>
-<td>预算与供货</td>
-<td>价格带、发票与保修</td>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+<td>交付衔接</td>
+<td>后期时码对齐测试与发票保修</td>
+<td>没有时码或多机位对不上，现场录得再多也要手工对齐</td>
+</tr>
+<tr>
+<td>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p>
 <h2 id="section-4">完整例子</h2>
 <p>条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
 <div class="table-scroll"><table class="data-table">
@@ -131,6 +135,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：相机与录机 30 秒无时码漂移，整日 8 小时可换电；两路增益互不影响的 5 项检查全过才采购。</p>
 <p>最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。</p>
 <h2 id="section-5">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
@@ -143,19 +148,24 @@
 </thead>
 <tbody>
 <tr>
-<td>买回来才发现不适用</td>
-<td>场景与检查条件没有先对齐</td>
-<td>先按适用条件重选品类，再回到检查表</td>
+<td>多机位素材后期对不上</td>
+<td>录机没有时码，或时码线与相机没接稳</td>
+<td>接时码线拍 30 秒验证无漂移，再批量拍</td>
 </tr>
 <tr>
-<td>现场表现与参数不一致</td>
-<td>只看标称参数，没有做同条件试拍</td>
-<td>用本页测试口径复做一次</td>
+<td>某一路声音爆音后整条采访没了</td>
+<td>只有单卡录制、没有安全轨</td>
+<td>开双卡或安全轨，拔一张卡测试是否继续录</td>
 </tr>
 <tr>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
-<td>价格、供货或版本变化</td>
-<td>记录报价日期、序列号与保修，必要时换渠道</td>
+<td>增益调错，小声对白救不回来</td>
+<td>以为是 32-bit 万能，贴麦位置却错了</td>
+<td>低增益+喊话实测能否恢复，并重贴麦克风</td>
+</tr>
+<tr>
+<td>现场录到一半掉电</td>
+<td>电池续航不够全天，或未留换电空档</td>
+<td>按 8 小时可换电测试，备足电池再拍</td>
 </tr>
 </tbody>
 </table></div>
@@ -202,6 +212,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/tool-card-audio-kit/">录音入门组合</a>，下游读 <a href="https://shoot.tvcn.org/article/set-safety/">现场安全：电线、高处、道路</a>，横向读 <a href="https://tools.tvcn.org/article/buy-audio-first/">先买录音：麦克风、底噪与增益</a>。</p>
 <h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S27] <a href="https://www.itu.int/rec/R-REC-BS.1770/en">ITU-R BS.1770：响度与真峰值测量</a> — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -210,9 +221,9 @@
 <div class="related"><a href="/article/buy-audio-first/">先买录音：麦克风、底噪与增益 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/buy-batteries/">购买电池：容量、通信与安全 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-lens-zoom"><span class="mono">上一篇</span>购买变焦：齐焦、呼吸与伺服</a><a href="/article/buy-light-led"><span class="mono">下一篇</span>购买 LED 灯：亮度、频闪与供电</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/buy-lens-zoom/">← 上一篇</a>
+    <a href="../../article/budget-quote/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/buy-light-led/">下一篇 →</a>
+    <a href="../../article/buy-audio-first/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

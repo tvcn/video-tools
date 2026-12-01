@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>Use case</td>
-<td>Fits list on this page: see the original list</td>
-<td>Do not apply when the scene does not match</td>
+<td>Sustained write</td>
+<td>Start with the answer: one grade above camera minimum</td>
+<td>Read speed only; 4K drops frames mid-take</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Test protocol and check table</td>
-<td>Conclusions may fail when conditions change</td>
+<td>Rotation and heat</td>
+<td>Check table: two-card rotation, thermal throttle, capacity math</td>
+<td>One card fills up and throttles below spec</td>
 </tr>
 <tr>
-<td>Budget and supply</td>
-<td>Price bands, invoice and warranty</td>
-<td>Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.</td>
+<td>Authenticity and warranty</td>
+<td>Channel, invoice, retail batch, returns</td>
+<td>Grey-channel card claims VPG60 but retail batch fails</td>
+</tr>
+<tr>
+<td>Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.</p>
 <h2 id="section-4">Worked example</h2>
 <p>Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.</p>
 <div class="table-scroll"><table class="data-table">
@@ -132,6 +136,7 @@
 </tbody>
 </table></div>
 <p>Final decision: purchase only when every item passes. Passing on price or one specification is not enough.</p>
+<p>Recompute: capacity covers 1 to 2 hours for one camera and 30 minutes of continuous recording raises no warning; all 5 checks pass before purchase.</p>
 <h2 id="section-5">Failure and fix</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -143,19 +148,24 @@
 </thead>
 <tbody>
 <tr>
-<td>It does not fit after purchase</td>
-<td>Scene and test conditions were not aligned</td>
-<td>Re-select the category, then return to the check table</td>
+<td>High-bitrate recording drops frames midway</td>
+<td>Sustained write is insufficient; the rated read speed is irrelevant</td>
+<td>Buy a card one VPG grade above the camera's requirement; retest a full card</td>
 </tr>
 <tr>
-<td>Field result disagrees with the spec</td>
-<td>Only the rated spec was read, with no same-condition test</td>
-<td>Repeat the test protocol on this page</td>
+<td>The card warns and gets hot after thirty minutes</td>
+<td>Cooling cannot sustain the target bitrate</td>
+<td>Use a better-cooled card or lower the bitrate; retest for thirty minutes</td>
 </tr>
 <tr>
-<td>Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.</td>
-<td>Price, stock or firmware version changed</td>
-<td>Record quote date, serial number and warranty; change supplier if needed</td>
+<td>Only one card, and recording stops when it fills</td>
+<td>No rotation card or backup was planned</td>
+<td>Keep at least two cards rotating, sized for one to two hours per camera</td>
+</tr>
+<tr>
+<td>Footage is unrecoverable when a card fails</td>
+<td>No recovery service or warranty was checked</td>
+<td>Choose a brand with recovery/warranty, and back up important footage promptly</td>
 </tr>
 </tbody>
 </table></div>
@@ -163,7 +173,7 @@
 <p><a href="../../../assets/templates/buy-storage-cards-record.en.md" download>Download the Buying Camera Cards: VPG, Sustained Write, and Heat check record (Markdown)</a></p>
 <p>The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.</p>
 <h2 id="section-7">First decision: which link is missing</h2>
-<p>Check the camera manual for minimum card class and bitrate; “shoots 8K” is not a standard. CFexpress Type B suits high bitrate. SD UHS-II handles 4K 10-bit but sustained write varies; V90 is steadier than V60, but confirm the camera uses it.</p>
+<p>Check the camera manual for minimum card class and bitrate; "shoots 8K" is not a standard. CFexpress Type B suits high bitrate. SD UHS-II handles 4K 10-bit but sustained write varies; V90 is steadier than V60, but confirm the camera uses it.</p>
 <p><strong>Fits:</strong></p>
 <ul><li>High-bitrate 4K/6K/8K</li><li>Multicam/long takes</li><li>Fast offload</li></ul>
 <p><strong>Does not fit:</strong></p>
@@ -196,18 +206,19 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/deep-client-career/">Client career: career, first client, quote</a> upstream, <a href="https://shoot.tvcn.org/en/article/set-safety/">Set Safety: Cables, Heights, Roads</a> downstream and <a href="https://tools.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> sideways.</p>
 <h2 id="section-13">References and further reading</h2>
 <ul>
-<li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs">Blackmagic: URSA Mini Pro 12K Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Buying steps: bring footage, not spec sheets” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S57] <a href="https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs">Blackmagic: URSA Mini Pro 12K Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Buying steps: bring footage, not spec sheets" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="../../../en/article/buy-timecode/">Buying Timecode: Drift, Sync, and Battery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/buy-tripod/">Buying a Tripod: Payload, Torsion, and Height <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-monitor-hdr"><span class="mono">PREVIOUS</span>Buying an HDR Monitor: Peak Nits Is Not Everything</a><a href="/article/buy-tripod-fluid"><span class="mono">NEXT</span>Buying a Fluid Head: Drag, Counterbalance, and Return</a></nav>
   </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/buy-monitor-hdr/">← Previous</a>
+    <a href="../../../en/article/buy-storage/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/buy-tripod-fluid/">Next →</a>
+    <a href="../../../en/article/buy-timecode/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

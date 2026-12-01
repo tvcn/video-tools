@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Time a 10 GB upload sample | Time a 10 GB upload sample | Real upstream speed, not the plan's claim |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

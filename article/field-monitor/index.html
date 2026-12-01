@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>监视器：亮度、波形、LUT</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>监视器：亮度、波形、LUT</h1><p class="article-deck">现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>监视器：亮度、波形、LUT</h1><p class="article-deck">现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。</p><div class="article-meta"><span>7 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么冲突时信波形</a></li><li><a href="#section-9">什么时候不加监视器</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>如果最终交付只需相机自带屏幕，不要为了“专业感”加监视器。它会增加重量、线缆和供电故障点。</p>
+<article class="article-body"><p>如果最终交付只需相机自带屏幕，不要为了「专业感」加监视器。它会增加重量、线缆和供电故障点。本页把「屏幕看着对不对」换成三件可核对的事：标准亮度、波形、监看 LUT。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="field-monitor-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/field-monitor.svg" alt="监视器：亮度、波形、LUT的结构示意图。">
-  <figcaption>看“户外调到 800 nits，加载 L…”和“拍一张灰卡”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“户外调到 800 nits 能不能看清”和“灰卡波形与肤色是否一致”两处，判断这块屏幕能不能用来做曝光决定。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/buy-monitor-hdr.svg" width="1280" height="720" alt="监视器：亮度、波形、LUT与购买 HDR 监视器：把五种用途分开验收的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-monitor-hdr/">购买 HDR 监视器：把五种用途分开验收</a>：看“峰值亮度高不能代替用途、信号、元数据、校准和预算 五门任一缺失，只记录缺口与复测时间，不按单一大数字下单”，再回本页核“现场监视器先看亮度、波形和 LUT”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：本页只比较「监视器：亮度、波形、LUT」的能力与关键参数</p>
-<p>结论：现场监视器先看亮度、波形和 LUT；屏幕好看不代表素材对。</p>
-<p><strong>选型先看什么</strong></p>
-<ul><li><strong>亮度：</strong>先问户外是否看得清，再看分辨率；500–1000 nit 是分水岭，遮光罩仍要带。</li><li><strong>LUT 与波形：</strong>能否加载监看 LUT、显示波形/斑马/假色；不能只看“色彩漂亮”。</li><li><strong>延迟与供电：</strong>确认 HDMI/SDI 延迟、电池型号和是否支持热插拔；现场断监看比断录更常见。</li></ul>
-
-<p><strong>不解决什么</strong></p>
-<p>本页只比较「监视器：亮度、波形、LUT」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p>
-
+<p>任务：把监视器调到能分清 5% 和 10% 黑，拍一张灰卡，用波形核对肤色，再决定这块屏幕能不能拿来做曝光。</p>
+<p>结论：现场监视器先看亮度、波形和 LUT——屏幕好看不代表素材对。亮度调不准，你在调的是监视器不是画面；没有波形，亮度和色彩都会骗你；监看 LUT 只看风格，曝光一律回到 log 波形。三者冲突时信波形，不信眼睛。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,59 +82,76 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：监视器不是“越亮越好”。先把它调到标准亮度，再看波形和 LUT…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>户外能否看清与标准亮度</td>
+<td>现场调到 500–1000 nit，用内置灰阶看能否分清 5% 与 10% 黑</td>
+<td>阴天室内调舒服的亮度，到户外就作废；遮光罩仍要带</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：户外调到 800 nits，加载 LUT</td>
-<td>别信监视器上的好看画面；没有波形，亮度和色彩都可能骗你</td>
+<td>波形与假色是否可用</td>
+<td>打开波形 / 斑马 / 假色，看中间调读数</td>
+<td>只靠眼睛判断曝光，监视器一亮一暗就会误判</td>
+</tr>
+<tr>
+<td>监看 LUT 与延迟、供电</td>
+<td>能否加载 LUT；HDMI/SDI 延迟、电池型号、能否热插拔</td>
+<td>现场断监看比断录更常见；LUT 不能当曝光依据</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不含具体型号价格、保修与固件兼容</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>监视器不是“越亮越好”。先把它调到标准亮度，再看波形和 LUT；否则你调的是监视器，不是画面。</p>
-<ol><li>亮度：用内置灰阶或遮光罩，把监视器调到能分清 5% 和 10% 黑；不要用“看起来舒服”。</li><li>波形：打开波形看中间调，不要只信监视器；波形与监视器冲突时信波形。</li><li>LUT：现场 LUT 只看风格，不看曝光；曝光用 log 波形判断。</li></ol>
-<p>验收：把同一段素材在监视器和电脑上各看一遍，亮度和肤色不应差一档；差太多，先校监视器。</p>
-
-<p>户外调到 800 nits，加载 LUT；拍一张灰卡，看波形和肤色是否与监视器一致。</p>
-
-<ol><li>户外调到 800 nits，加载 LUT。</li><li>拍一张灰卡。</li><li>看波形和肤色是否与监视器一致。</li></ol>
-
+<p>三步按顺序调，调完再拍：</p>
+<ol>
+<li>亮度：用内置灰阶或遮光罩，把监视器调到能分清 5% 和 10% 黑；不要用「看起来舒服」当标准。</li>
+<li>波形：打开波形看中间调；波形与监视器冲突时，信波形。</li>
+<li>LUT：现场 LUT 只看风格，不看曝光；曝光用 log 波形判断。</li>
+<li>验收：同一段素材在监视器和电脑上各看一遍，亮度和肤色不应差一档；差太多先校监视器。</li>
+</ol>
+<p>户外补一步：调到 800 nits、加载 LUT 后拍一张灰卡，看波形和肤色是否与监视器一致。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：现场监视器先看亮度、波形和 LUT；</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。户外 1 次、灰卡 1 张；把监视器调到能分清 5% 与 10% 黑，用波形核对肤色，三者冲突信波形。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>户外调到 800 nits，加载 LUT</td>
-<td>户外亮度调到 800 nits，屏幕能看清。</td>
+<td>户外把亮度调到 800 nits 并加 1 个遮光罩</td>
+<td>屏幕能看清，5% 与 10% 黑仍可分辨</td>
 </tr>
 <tr>
 <td>2</td>
-<td>拍一张灰卡</td>
-<td>LUT 已加载，灰卡波形有对应读数。</td>
+<td>加载 1 个监看 LUT，拍 1 张灰卡</td>
+<td>灰卡在波形上有对应读数，不是凭眼估</td>
 </tr>
 <tr>
 <td>3</td>
-<td>看波形和肤色是否与监视器一致</td>
-<td>监视器肤色与波形判断一致，没有只凭眼睛。</td>
+<td>对比监视器肤色与波形判断 2 者</td>
+<td>2 者一致，没有只看屏幕就定曝光</td>
+</tr>
+<tr>
+<td>4</td>
+<td>同一段素材在电脑上看 1 遍</td>
+<td>亮度与肤色没差 1 档</td>
+</tr>
+<tr>
+<td>5</td>
+<td>波形与屏幕反复冲突时校 1 次亮度</td>
+<td>校准后冲突消失，不改素材</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若监视器看着合适、波形却显示肤色过 1 档，信波形；重校亮度后再看 1 遍，不要用眼睛覆盖波形去改素材曝光。</p>
+<p>最终决定：这块监视器用来做曝光判断；波形与屏幕冲突时先重新校准亮度，1 档以内才算一致，不改素材。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -147,28 +164,32 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>亮度：用内置灰阶或遮光罩</td>
-<td>波形：打开波形看中间调，不要只信监视器</td>
-<td>户外亮度调到 800 nits，屏幕能看清。</td>
+<td>户外屏幕看不清、细节被太阳吃掉</td>
+<td>调到 500–1000 nit 并加遮光罩</td>
+<td>移到阴影里看，或用相机屏幕辅助</td>
+<td>同一张灰卡在直射光下仍能分清 5%/10% 黑</td>
 </tr>
 <tr>
-<td>别信监视器上的好看画面；没有波形，亮度和色彩都可能骗你。</td>
-<td>LUT：现场 LUT 只看风格，不看曝光</td>
-<td>别信监视器上的好看画面；没有波形，亮度和色彩都可能骗你。</td>
-<td>LUT 已加载，灰卡波形有对应读数。</td>
+<td>监视器画面漂亮但波形显示中间调偏高</td>
+<td>按波形降曝光，不信屏幕</td>
+<td>关掉 LUT 看 log 画面再判断</td>
+<td>波形回到目标区间，肤色在增益范围内</td>
 </tr>
 <tr>
-<td>现场监视器先看亮度、波形和 LUT；</td>
-<td>本页只比较「监视器：亮度、波形、LUT」的能力与关键参数</td>
-<td>别信监视器上的好看画面；没有波形，亮度和色彩都可能骗你。</td>
-<td>监视器肤色与波形判断一致，没有只凭眼睛。</td>
+<td>加载 LUT 后误把风格当曝光</td>
+<td>曝光用 log 波形，LUT 只做风格预览</td>
+<td>拍前先记下无 LUT 的基准读数</td>
+<td>关掉 LUT 前后曝光值不变</td>
+</tr>
+<tr>
+<td>监看比录制更容易断、现场丢画面</td>
+<td>换供电和热插拔可靠的监视器，备好电池</td>
+<td>减掉多余线缆，用相机屏幕兜底</td>
+<td>连续开机一场不断监看，电池能热换</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别信监视器上的好看画面；没有波形，亮度和色彩都可能骗你。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -179,27 +200,49 @@
 </thead>
 <tbody>
 <tr>
-<td>别信监视器上的好看画面；没有波形，亮度和色彩都可能骗你</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>室内调好的亮度到户外全看不清</td>
+<td>亮度没按最亮环境校准，只调了舒服值</td>
+<td>户外重调到能分清 5%/10% 黑，并加遮光罩</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>屏幕看着曝光刚好，素材却过曝</td>
+<td>监视器亮度虚高，把画面"显示"亮了</td>
+<td>打开波形按读数曝光，冲突时信波形</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>加了 LUT 后肤色好看但没法交付</td>
+<td>把监看 LUT 的风格当成了曝光决定</td>
+<td>曝光回 log 波形判断，LUT 只做风格预览</td>
+</tr>
+<tr>
+<td>拍到一半监看黑屏，录制还在继续</td>
+<td>供电或线缆是故障点，监看比录制更容易断</td>
+<td>换电池与线缆，确认热插拔，用相机屏幕兜底</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
+<h2 id="section-8">为什么冲突时信波形</h2>
+<p>监视器是一块会骗你的屏幕：亮度调高，画面显得通透；调低，画面显得厚重。波形读的是信号本身，不随屏幕亮度变化。当屏幕和波形打架，错几乎总在屏幕校准或环境光，而不是素材。先把监视器调到能分清 5% 和 10% 黑，再用灰卡把波形和肤色对上，屏幕才从「好看」变成「可信」。这一步不做，后面所有基于眼睛的曝光决定都是在赌。</p>
+<h2 id="section-9">什么时候不加监视器</h2>
+<p>交付只要相机自带屏幕、又不做精细曝光判断时，加监视器只会多出重量、线缆和供电故障点。现场断监看比断录更常见——多一个设备就多一个要维护的环节。判断标准只有一个——这一场因为扛监视器、接线、换电池而错过的镜头，比它带来的波形和 LUT 更值钱吗？如果是，就用相机屏幕加斑马，把重量省下来。</p>
+<h2 id="section-10">验收</h2>
+<ul>
+<li>[ ] 户外调到 800 nits 屏幕能看清，5% 与 10% 黑可分辨</li>
+<li>[ ] 灰卡在波形上有对应读数，肤色与波形一致</li>
+<li>[ ] 加载 LUT 前后曝光值不变（LUT 只做风格）</li>
+<li>[ ] 同一段素材在监视器与电脑上亮度肤色不差一档</li>
+<li>[ ] 已判断这一场是否值得带监视器（重量与故障点）</li>
+</ul>
+<h2 id="section-11">可复用产出</h2>
 <p><a href="../../assets/templates/field-monitor-record.zh.md" download>下载监视器：亮度、波形、LUT工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
-<ul><li>户外亮度调到 800 nits，屏幕能看清。</li><li>LUT 已加载，灰卡波形有对应读数。</li><li>监视器肤色与波形判断一致，没有只凭眼睛。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
+<p>模板含条件表、亮度/波形/LUT 校准记录、失败归因与验收栏；只记录可观察事实，不用风格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>亮度、波形与 LUT 是三类独立判断，本页分别给出方法，不把其中一项的结论套用到另一项。</li>
+<li>环境光与交付标准会改变临界值；最终以目标项目上的回放和交付标准验收。</li>
+</ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -211,13 +254,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 6 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「监视器：亮度、波形、LUT」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<p>上游读 <a href="https://tvcn.org/article/method-color-cast/">偏色诊断与相邻镜头匹配</a>，下游读 <a href="https://shoot.tvcn.org/article/waveform/">波形图：看曝光，不靠感觉</a>，横向读 <a href="https://tools.tvcn.org/article/led-panel/">LED 面板灯：显色与亮度</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列亮度、灰卡与监看 LUT、户外一次；只讨论「监视器：亮度、波形、LUT」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中亮度、nits 数值均为判据示例，不是测量结果。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="../test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/field-recorder/">录音机：32-bit 浮点 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/first-shoot-day/">第一次开机，先把这 6 件事写下来 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/slider/">← 上一篇</a>
+    <a href="../../article/exposure-check/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/wireless-video/">下一篇 →</a>
+    <a href="../../article/field-recorder/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

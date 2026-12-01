@@ -2,6 +2,12 @@
 
 Use: keep each destination's specification, actual-file inspection, playback checks and recipient receipt in one record. Use one row per destination and one file record per export. Add a retest after each repair instead of overwriting the previous result. Leave unknown cells blank or mark them pending; never present a planned value as a measurement.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Create a row for each destination with required fields, owner and confirmation state | Create a row for each destination with required fields, owner and confirmation state | Client review and website versions remain separate; pending fields block export |
+
 ## Project and file control
 
 | Item | Entry |

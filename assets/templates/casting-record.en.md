@@ -2,6 +2,12 @@
 
 Use: duplicate one record per project and turn the article into an auditable sheet. Write “unconfirmed” for unknown values. Evidence, not intentions, thumbnails or verbal promises, closes an item. Add a new version after repair; do not overwrite the original record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Role A standard: waiting 3, hiding keys 4, stopping departure 4 | Role A standard: waiting 3, hiding keys 4, stopping departure 4 | Observable actions; no "naturally repressed" label |
+
 ## 1. Record object
 
 | Item | Record |

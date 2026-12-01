@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>使用场景</td>
-<td>本页适合清单：见原文</td>
-<td>场景不匹配时不要套用</td>
+<td>持续写入</td>
+<td>本页结论：按相机最小持续写入买高一档</td>
+<td>只看标称读取，4K 录制中途掉帧</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>本页测试口径与检查表</td>
-<td>条件变化时结论可能失效</td>
+<td>轮换与发热</td>
+<td>本页检查表：两张轮换、发热降速、容量换算</td>
+<td>一张卡连拍到满，升温后写入掉到规格以下</td>
 </tr>
 <tr>
-<td>预算与供货</td>
-<td>价格带、发票与保修</td>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+<td>真伪与保修</td>
+<td>渠道、发票、量产批次与退换</td>
+<td>低价渠道卡标称 VPG60，实际量产批次不达标</td>
+</tr>
+<tr>
+<td>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p>
 <h2 id="section-4">完整例子</h2>
 <p>条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
 <div class="table-scroll"><table class="data-table">
@@ -131,6 +135,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：容量够单机位 1–2 小时，30 分钟连续录制不报警；5 项检查全过才进入采购。</p>
 <p>最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。</p>
 <h2 id="section-5">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
@@ -143,19 +148,24 @@
 </thead>
 <tbody>
 <tr>
-<td>买回来才发现不适用</td>
-<td>场景与检查条件没有先对齐</td>
-<td>先按适用条件重选品类，再回到检查表</td>
+<td>高码率录制中途掉帧</td>
+<td>持续写入不够，标称读取速度没意义</td>
+<td>按相机要求买高一档 VPG 卡，满卡录制复测不丢帧</td>
 </tr>
 <tr>
-<td>现场表现与参数不一致</td>
-<td>只看标称参数，没有做同条件试拍</td>
-<td>用本页测试口径复做一次</td>
+<td>连录半小时后卡发烫报警</td>
+<td>卡的散热撑不住目标码率</td>
+<td>换散热更好的卡或降码率，30 分钟复测不烫手</td>
 </tr>
 <tr>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
-<td>价格、供货或版本变化</td>
-<td>记录报价日期、序列号与保修，必要时换渠道</td>
+<td>只有一张卡，卡满就停拍</td>
+<td>没留轮换卡和备份</td>
+<td>至少两张轮换，按单机位 1–2 小时算容量</td>
+</tr>
+<tr>
+<td>卡坏了素材找不回</td>
+<td>没看恢复服务与保修</td>
+<td>选有恢复服务/保修的品牌，重要素材及时备份</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,6 +206,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/deep-client-career/">客户与职业：Career、First Client、Quote</a>，下游读 <a href="https://shoot.tvcn.org/article/set-safety/">现场安全：电线、高处、道路</a>，横向读 <a href="https://tools.tvcn.org/article/buy-storage/">购买项目存储：速度、容量与备份</a>。</p>
 <h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -205,9 +216,9 @@
 <div class="related"><a href="/article/buy-timecode/">购买时码器：漂移、同步与电池 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/buy-tripod/">购买三脚架：承重、扭转与高度 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-monitor-hdr"><span class="mono">上一篇</span>购买 HDR 监视器：峰值亮度不是全部</a><a href="/article/buy-tripod-fluid"><span class="mono">下一篇</span>购买液压云台：阻尼、平衡与回弹</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/buy-monitor-hdr/">← 上一篇</a>
+    <a href="../../article/buy-storage/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/buy-tripod-fluid/">下一篇 →</a>
+    <a href="../../article/buy-timecode/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

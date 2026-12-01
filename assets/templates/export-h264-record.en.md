@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps | once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps | MediaInfo shows the bitrate in the recommended range |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -51,30 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>AI 视频工具：先看可控性</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>AI 视频工具：先看可控性</h1><p class="article-deck">AI 视频工具先看可控性：能不能锁角色、锁镜头、锁时长；只看样片会被骗。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>AI 视频工具：先看可控性</h1><p class="article-deck">AI 视频工具先看可控性：能不能锁角色、锁镜头、锁时长；只看样片会被骗。</p><div class="article-meta"><span>8 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么样片不能当验收标准</a></li><li><a href="#section-9">什么时候不能用生成替代实拍</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>需要真实人物、新闻现场、精确对白或可追责素材时，生成工具不能替代实拍。没有授权链的镜头不进交付。</p>
+<article class="article-body"><p>需要真实人物、新闻现场、精确对白或可追责素材时，生成工具不能替代实拍。没有授权链的镜头不进交付。本页把「能不能生成好看的画面」和「能不能按你的要求稳定复现」当成两件独立的事：样片只证明前者，商单要的是后者。锁角色、锁镜头、锁时长三项都能复现，才谈得上付费。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure class="article-diagram" data-media-id="ai-video-tool-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/ai-video-tool.svg" width="1280" height="700" alt="AI 视频工具：先看可控性 工作图：结论、步骤与验收">
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-ai-toolchain-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-ai-toolchain.svg" width="1280" height="720" alt="AI 视频工具与生成、配音、渲染工具链的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链</a>的生成—配音—渲染链：看同提示的 3 个镜头是否只按可控参数变化，再回本页核角色、镜头与时长三项；靠重抽碰运气不算可控。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：按顺序做，每一步都留下可复核的记录</p>
-<p>结论：AI 视频工具先看可控性：能不能锁角色、锁镜头、锁时长；只看样片会被骗。</p>
-<p><strong>执行步骤</strong></p>
-<ol>
-<li>用同一条提示测三样：角色是否一致、镜头是否可控、时长是否够</li>
-<li>三项都过再付费</li>
-<li>把失败案例一起存下来</li>
-</ol>
-<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
-<p><strong>先看可控性，不看演示</strong></p>
-<ul><li><strong>镜头控制：</strong>能否指定景别、角度、焦段和运动；只能“再来一次”的工具不适合商单。</li><li><strong>一致性：</strong>角色、服装、光线和场景能否跨镜头保持；先测三镜头再批量。</li><li><strong>授权与输出：</strong>商用许可、输出分辨率、水印和元数据；不要等交片才发现限制。</li></ul>
-
+<p>任务：用同一条提示、同一套参数连出三个镜头，分别检查角色是否一致、镜头是否可控、时长是否够用，三项都过再付费。</p>
+<p>结论：AI 视频工具先看可控性——能不能锁角色、锁镜头、锁时长。样片只展示成功，不展示角色漂移和重抽成本；只有当你能在三个镜头里复现同一个角色、指定景别角度运动、拿到可用时长，这套工具才配进交付流程。失败案例要一起存下来，它定义了工具的边界。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -86,29 +82,39 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：用同一条提示测三样：角色是否一致、镜头是否可控、时长是否够；三项都过再付费</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>同一提示能连出三个镜头做对比</td>
+<td>角色、服装、光线、场景是否需要跨镜头一致</td>
+<td>单个好看镜头说明不了稳定性；三镜头才暴露漂移</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：用同一条提示测三样：角色是否一致、镜头是否可控、时长是否够</td>
-<td>别被样片骗；样片只展示成功，不展示角色漂移</td>
+<td>场景是概念/氛围而非真实人物与新闻</td>
+<td>素材是否需要可追责、精确对白</td>
+<td>真实人物、新闻现场、精确对白不能用生成替代实拍</td>
+</tr>
+<tr>
+<td>商用许可与输出限制清晰</td>
+<td>许可、分辨率、水印、元数据、授权链</td>
+<td>别等交片才发现不能商用或没授权链</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不覆盖具体工具的实时价格、模型版本与版权条款</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>用同一条提示测三样：角色是否一致、镜头是否可控、时长是否够；三项都过再付费。</p>
-
-<ol><li>用同一条提示测三样：角色是否一致、镜头是否可控、时长是否够。</li><li>三项都过再付费。</li><li>把失败案例一起存下来。</li></ol>
-
+<p>用同一条提示连测三样，各自判定，不要被单条样片带走。</p>
+<ol>
+<li>写一条包含角色、场景、光线与镜头要求的提示，固定参数连出三个镜头。</li>
+<li>看角色：三镜头里人物长相、服装、光线是否一致；漂移就先锁角色，别急着批量。</li>
+<li>看镜头：能否指定景别、角度、焦段和运动；只能"再来一次"碰运气的工具不适合商单。</li>
+<li>看时长：生成的片段够不够用，能不能按需要的长度延期或续写。</li>
+<li>三项都过再付费；把失败案例（漂移、不可控、时长不够）一起存下来，作为这套工具的边界记录。</li>
+<li>核对商用许可、输出分辨率、水印和元数据，确认授权链完整再进交付。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：AI 视频工具先看可控性：能不能锁角色、锁镜头、锁时长；</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测；同一条人物场景提示，固定参数连出三个镜头。复做时固定参数连出 3 个镜头，再核对 3 项（角色、镜头、时长），漂移要指出是哪一镜，不能靠重抽碰运气。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -120,21 +126,32 @@
 <tbody>
 <tr>
 <td>1</td>
-<td>用同一条提示测三样：角色是否一致、镜头是否可控、时长是否够</td>
-<td>[ ] 同一条提示下角色在三个镜头里保持一致</td>
+<td>固定提示与参数，连出三个镜头</td>
+<td>三个镜头有同样的输入条件，可对比</td>
 </tr>
 <tr>
 <td>2</td>
-<td>三项都过再付费</td>
-<td>[ ] 镜头运动和时长能被具体参数控制</td>
+<td>对比三镜头里的角色</td>
+<td>长相/服装/光线一致，或指出漂移在哪一镜</td>
 </tr>
 <tr>
 <td>3</td>
-<td>把失败案例一起存下来</td>
-<td>[ ] 失败案例有保存，知道边界在哪里</td>
+<td>指定景别角度运动再生成</td>
+<td>镜头是否按参数变化，还是只能重抽碰运气</td>
+</tr>
+<tr>
+<td>4</td>
+<td>检查生成片段时长与续写</td>
+<td>时长是否够用、能否按需要延长</td>
+</tr>
+<tr>
+<td>5</td>
+<td>保存失败案例并核对授权</td>
+<td>边界有记录，授权链与输出限制清楚</td>
 </tr>
 </tbody>
 </table></div>
+<p>最终决定：三项（角色一致、镜头可控、时长够用）都过且授权链完整，才把这套工具纳入交付；否则留在概念探索，不进商单。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -147,28 +164,32 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>用同一条提示测三样：角色是否一致</td>
-<td>三项都过再付费。</td>
-<td>[ ] 同一条提示下角色在三个镜头里保持一致</td>
+<td>三个镜头里角色长相或服装漂移</td>
+<td>锁角色（固定参考/种子/参数）后重出</td>
+<td>减少跨镜头角色暴露，改用不同人物</td>
+<td>同一提示连出三镜，角色一致</td>
 </tr>
 <tr>
-<td>别被样片骗；样片只展示成功，不展示角色漂移。</td>
-<td>把失败案例一起存下来。</td>
-<td>别被样片骗；样片只展示成功，不展示角色漂移。</td>
-<td>[ ] 镜头运动和时长能被具体参数控制</td>
+<td>只会"再来一次"，无法指定景别角度运动</td>
+<td>换可控性更强的工具，或把镜头拆成可控短段</td>
+<td>只在氛围镜头上用它</td>
+<td>指定参数后镜头按参数变化</td>
 </tr>
 <tr>
-<td>AI 视频工具先看可控性：能不能锁角色、锁镜头、锁时长；</td>
-<td>按顺序做，每一步都留下可复核的记录</td>
-<td>别被样片骗；样片只展示成功，不展示角色漂移。</td>
-<td>[ ] 失败案例有保存，知道边界在哪里</td>
+<td>生成片段太短，不够成片</td>
+<td>选支持延长/续写的工具</td>
+<td>把长镜头拆成多个短段拼接</td>
+<td>时长能按需要延长且衔接可用</td>
+</tr>
+<tr>
+<td>需要真实人物、新闻现场或精确对白</td>
+<td>不用生成，改实拍</td>
+<td>生成只做概念/氛围参考</td>
+<td>素材可追责、对白精确，授权链完整</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别被样片骗；样片只展示成功，不展示角色漂移。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -179,34 +200,49 @@
 </thead>
 <tbody>
 <tr>
-<td>别被样片骗；样片只展示成功，不展示角色漂移</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>单条样片惊艳，批量时角色全变样</td>
+<td>样片只展示成功，没测跨镜头一致性</td>
+<td>三镜头连测锁角色，存下漂移案例作边界</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>想要特定景别却只能反复重抽</td>
+<td>工具缺乏镜头控制，靠随机碰运气</td>
+<td>换可控工具，或把需求拆成可控短段</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>交片时发现素材不能商用</td>
+<td>授权与输出限制没在付费前核对</td>
+<td>付费前确认许可、水印、元数据和授权链</td>
+</tr>
+<tr>
+<td>生成画面精美但对白口型对不上</td>
+<td>精确对白超出生成工具的可靠范围</td>
+<td>对白与真实人物改实拍，生成只做氛围</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
-<p><a href="../../assets/templates/ai-video-tool-record.zh.md" download>下载AI 视频工具：先看可控性工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
+<h2 id="section-8">为什么样片不能当验收标准</h2>
+<p>样片是工具方挑出来最好看的成功案例，它证明的是"这个工具能生成出好画面"，而不是"你能稳定地生成你要的画面"。商单需要的是后者：同一个角色在三个镜头里不漂移、指定景别角度时镜头真的按参数变、时长够用且能续写。这些都要用同一条提示连测三个镜头才能暴露，单看样片等于把工具方的选优当成了自己的验收。把失败案例也存下来，是让边界可见——知道它在哪里会失败，才知道什么时候该回到实拍。</p>
+<h2 id="section-9">什么时候不能用生成替代实拍</h2>
+<p>需要真实人物、新闻现场、精确对白或可追责素材时，生成工具不能替代实拍，因为没有授权链的镜头不进交付。这类场景里，生成最多做概念或氛围参考，真正的成片素材必须实拍。判断标准只有一个——这一条镜头如果需要说明"画面里是谁、是不是真的、对白准不准"，你答得上来吗？答不上来，就实拍。</p>
+<h2 id="section-10">验收</h2>
 <ul>
-<li>[ ] 同一条提示下角色在三个镜头里保持一致</li>
-<li>[ ] 镜头运动和时长能被具体参数控制</li>
-<li>[ ] 失败案例有保存，知道边界在哪里</li>
-<li>[ ] 来源边界与适用条件已写明</li>
+<li>[ ] 同一提示连出三镜头，角色长相/服装/光线一致</li>
+<li>[ ] 镜头景别、角度、运动能按参数控制，而非重抽碰运气</li>
+<li>[ ] 生成片段时长够用且能按需要延长</li>
+<li>[ ] 失败案例有保存，工具边界清楚</li>
+<li>[ ] 商用许可、输出分辨率、水印、元数据与授权链完整</li>
 </ul>
-<ul><li>同一条提示下角色在三个镜头里保持一致。</li><li>镜头运动和时长能被具体参数控制。</li><li>失败案例有保存，知道边界在哪里。</li></ul>
-
+<h2 id="section-11">可复用产出</h2>
+<p><a href="../../assets/templates/ai-video-tool-record.zh.md" download>下载AI 视频工具：先看可控性工作记录模板（Markdown）</a></p>
+<p>模板含条件表、三镜头测试的记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一工具。</li>
+<li>不含具体工具的实时价格、模型版本、版权条款与输出限制；这些看官方许可和当前版本说明。</li>
+<li>可控性（角色/镜头/时长）与授权是两类独立判断，本页分别检查，不把样片好看当成可交付。</li>
+<li>模型版本与提示方式会改变表现；最终以目标项目上的三镜头复现和授权核对验收。</li>
+</ul>
 <blockquote>
 <p>意图分工：本页负责「AI 视频工具：先看可控性」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a> 建立总判断，再回到本页。</p>
 </blockquote>
@@ -225,13 +261,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 7 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「AI 视频工具：先看可控性」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
+<p>上游读 <a href="https://context.tvcn.org/article/ai-video-history/">AI 影像前史：从自动处理到可追溯生成</a>，下游读 <a href="https://post.tvcn.org/article/primary-correction/">一级校正：先对齐再谈风格</a>，横向读 <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链：生成、配音、渲染</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列工具类型与提示方式、室内外各一次；只讨论「AI 视频工具：先看可控性」的选型与使用边界，不含外部实验室测试；不适用于未列工具、个体品控、保修/租赁合同与安全认证。文中镜头数与时长均为判据示例，不是测量结果。</p></aside>
 <div class="related"><a href="/article/anamorphic/">变形宽银幕：炫光与畸变 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/animation-software/">动画软件：2D、3D、定格 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/davinci-node/">← 上一篇</a>
+    <a href="../../article/ai-audio-tool/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/ai-audio-tool/">下一篇 →</a>
+    <a href="../../article/anamorphic/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

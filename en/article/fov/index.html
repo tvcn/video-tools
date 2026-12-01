@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
       <div class="breadcrumbs"><a href="../../../">TVCN</a><span>/</span><a href="../../../articles/">All articles</a></div>
-      <header class="article-hero"><p class="eyebrow">CALC / FOV</p><h1>Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle</h1><p class="article-deck">Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; includes a worked case, decision tables and a downloadable field record.</p><div class="article-meta"><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>2026-11-20</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Field-of-view and camera-distance calculator</a></li><li><a href="#section-4">When to use it</a></li><li><a href="#section-5">Formula</a></li><li><a href="#section-6">Conversion example: how far back for a 6m scene</a></li><li><a href="#section-7">Input-output decision table</a></li><li><a href="#section-8">What to change when space is tight</a></li><li><a href="#section-9">Field check: measure the frame with a door</a></li><li><a href="#section-10">Common failures and fixes</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
+      <header class="article-hero"><p class="eyebrow">CALC / FOV</p><h1>Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle</h1><p class="article-deck">Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; includes a worked case, decision tables and a downloadable field record.</p><div class="article-meta"><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>2026-11-20</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Field-of-view and camera-distance calculator</a></li><li><a href="#section-4">When to use it</a></li><li><a href="#section-5">Formula</a></li><li><a href="#section-6">Worked example: how far back for a 6m scene</a></li><li><a href="#section-7">Input-output decision table</a></li><li><a href="#section-8">What to change when space is tight</a></li><li><a href="#section-9">Field check: measure the frame with a door</a></li><li><a href="#section-10">Common failures and fixes</a></li><li><a href="#section-11">Limits</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
       <section class="article-body"><!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure class="fov-diagram" data-media-id="fov-framing-plot" data-image-nature="editorial-illustration">
@@ -62,7 +62,7 @@
 
 <h2 id="section-2">Start with the answer</h2>
 <p>A 35mm lens on a full-frame camera gives a horizontal field of view of about 54.4°. At a camera distance of 3m, it covers about 3.09m horizontally. To fit a 6m-wide doorway, the camera needs to be at least about 5.83m away. A 24mm lens covers about 4.50m at 3m, which is wider but still short of 6m.</p>
-<p>This is not a rule of thumb about whether 35mm is “wide enough.” It is a checkable chain: <strong>sensor width and focal length set the angle; angle and camera distance set the coverage width.</strong></p>
+<p>This is not a rule of thumb about whether 35mm is "wide enough." It is a checkable chain: <strong>sensor width and focal length set the angle; angle and camera distance set the coverage width.</strong></p>
 <section class="calc-widget" data-calculator="fov">
 <h2 id="section-3">Field-of-view and camera-distance calculator</h2>
 <p class="calc-lede">Enter the real frame, focal length, target width and camera distance to get horizontal angle, current coverage and the minimum distance.</p>
@@ -91,7 +91,7 @@
 <tr>
 <td>Actual focal length</td>
 <td>Lens marking or EXIF; read the current zoom value</td>
-<td>Substituting “equivalent focal length” for the real focal length</td>
+<td>Substituting "equivalent focal length" for the real focal length</td>
 </tr>
 <tr>
 <td>Target width</td>
@@ -114,7 +114,7 @@
 <p>Minimum camera distance for the target width:</p>
 <p><strong>d ≥ W ÷ (2 × tan(θ ÷ 2)</strong></p>
 <p>Here w is sensor width and f is actual focal length, in the same unit; θ is horizontal field of view; d is camera distance; C is coverage width; and W is target width. Distance and width use the same unit. The formulas do not include distortion, focus breathing or camera crop.</p>
-<h2 id="section-6">Conversion example: how far back for a 6m scene</h2>
+<h2 id="section-6">Worked example: how far back for a 6m scene</h2>
 <p>Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -152,6 +152,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Recompute: a 35mm lens on a 36mm full frame covers 3.09m at 3m, so a 6m door needs 5.83m of distance plus 5% margin; shoot once to check the frame.</p>
 <p>At 3m, coverage is about 2.91m short of the target. Move back to about 5.83m and add 5%–10% headroom. If moving back would hit a wall or change the blocking, consider a 24mm lens, a vertical frame or a composition that does not require the whole doorway.</p>
 <h2 id="section-7">Input-output decision table</h2>
 <p>All values below assume a nominal 36mm full-frame sensor, a 6m target width and a 3m camera distance.</p>
@@ -272,7 +273,7 @@
 <td>Split an environment wide from a person medium; keep the narrative priority</td>
 </tr>
 <tr>
-<td>The same lens seems to “zoom” after a body change</td>
+<td>The same lens seems to "zoom" after a body change</td>
 <td>Sensor width changed the angle; the lens did not physically zoom</td>
 <td>Recalculate with the actual frame and compare from the same position</td>
 </tr>
@@ -299,13 +300,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/method-no-coverage/">You Have No Coverage</a> upstream, <a href="https://shoot.tvcn.org/en/article/lens-distance/">Focal Length: Decide How Close the Audience Stands</a> downstream and <a href="https://tools.tvcn.org/en/article/speedbooster/">Speed Booster: Wider Angle, Faster Aperture</a> sideways.</p>
 <h2 id="section-12">Experience note</h2>
 <p>Experience note: Values on this page are calculated from standard geometry using nominal sensor widths; they are not measurements of a particular camera or lens. The example assumes no additional crop, a camera facing the target plane squarely and a horizontal target width. Distortion, focus breathing, stabilisation and recording modes can change the photographed result, so verify it on set. This page is not for unspecified formats, extreme close focus or cinema-master decisions.</p><p class="source-list" data-expansion-source>Additional sources：<a href="../test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="../../../en/article/gimbal/">Gimbal: Balance Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/test-protocols/">← Previous</a>
+    <a href="../../../en/article/follow-focus-practice/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/deep-storage-chain/">Next →</a>
+    <a href="../../../en/article/gimbal/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

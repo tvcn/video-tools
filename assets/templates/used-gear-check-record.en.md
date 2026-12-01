@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check shutter count or hours and ask for repair history | Check shutter count or hours and ask for repair history | Shutter count, hours, and repair history are known. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

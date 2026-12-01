@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Audio Interface: Inputs and Gain</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Audio Interface: Inputs and Gain</h1><p class="article-deck">Check inputs, gain range, and noise floor; an expensive interface with low gain cannot record a whisper.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Capability card</p><h1>Audio Interface: Inputs and Gain</h1><p class="article-deck">Check inputs, gain range, and noise floor; an expensive interface with low gain cannot record a whisper.</p><div class="article-meta"><span>10 min read · Field note</span><span>TVCN Tools Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Three common failures</a></li><li><a href="#section-9">Why gain and noise floor must be read together</a></li><li><a href="#section-10">When the interface is an extra link</a></li><li><a href="#section-11">Check</a></li><li><a href="#section-12">Reusable output</a></li><li><a href="#section-13">Extend</a></li><li><a href="#section-14">Limits</a></li><li><a href="#section-15">References and further reading</a></li></ol></nav>
 
-<article class="article-body"><p>If you only need one lav into a camera, an interface is an extra link; solve mic distance and gain first. Do not replace recording basics with more boxes.</p>
+<article class="article-body"><p>If you only need one lav into a camera, an interface is an extra link; solve mic distance and gain first. Do not replace recording basics with more boxes. This page treats "is there enough gain" and "is the noise floor acceptable" as two separate jobs: too little gain and quiet dialogue cannot be raised; enough gain but high noise and raising it produces hiss. Read them together to know whether this interface can record the sound you need.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="audio-interface-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/audio-interface-en.svg" alt="Structure diagram for Audio Interface: Inputs and Gain.">
-  <figcaption>Watch “Connect a dynamic mic and set gain to” and “Record thirty seconds of silence and listen to”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Connect a dynamic mic and set gain to" and "Record thirty seconds of silence and listen to"; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="scope-monitor-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/scope-monitor-en.svg" width="1280" height="720" alt="Comparison diagram of Audio Interface: Inputs and Gain and Scope Monitor: Exposure and Color Together.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/scope-monitor/">Scope Monitor: Exposure and Color Together</a>: check whether A waveform shows a clipped highlight and a vectorscope shows a c, then verify Check inputs, gain range, and noise floor here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：This page compares the capability and key parameters of “Audio…</p>
-<p>Conclusion：Check inputs, gain range, and noise floor; an expensive interface with low gain cannot record a whisper.</p>
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Inputs and gain:</strong> confirm the preamp has enough gain for your mic and the noise floor at maximum is acceptable.</li><li><strong>Channels and monitoring:</strong> how many independent inputs, direct monitoring and headphone output; live work also needs a return.</li><li><strong>Connection and power:</strong> is USB bus power stable, or does it need a supply? Will a long cable add noise?</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Audio Interface: Inputs and Gain”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
-
+<p>Task: with one dynamic mic and one thirty-second silence recording, measure this interface's noise floor and maximum gain separately, then decide whether it can capture the quiet dialogue in this shoot.</p>
+<p>Conclusion: judge an audio interface by input count, gain range and noise floor — not by "24-bit/192 kHz" on the box. Connect a dynamic mic at 70% gain and record thirty seconds of silence to hear the noise floor; then raise gain until quiet dialogue one metre away is clear and confirm the noise is still acceptable. Only when gain is sufficient and the floor is low does the interface earn its place; for a single lav straight into a camera, the interface is an extra link.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,56 +82,85 @@
 </thead>
 <tbody>
 <tr>
-<td>Core use</td>
-<td>Summary and field note: Connect a dynamic mic at 70 per…</td>
-<td>This page solves one concrete problem and does not replace other pages</td>
+<td>A mic that needs a preamp (e.g. dynamic)</td>
+<td>The mic's type and sensitivity</td>
+<td>If one lav goes straight into camera, the interface is an extra link</td>
 </tr>
 <tr>
-<td>Field conditions</td>
-<td>Field practice: Inputs and gain: confirm th…</td>
-<td>Do not count inputs only; without gain, quiet dialogue is all noise floor</td>
+<td>Quiet dialogue needs raising in this scene</td>
+<td>Dialogue level and mic distance</td>
+<td>Without enough gain, quiet dialogue raised becomes all noise floor</td>
+</tr>
+<tr>
+<td>Power and monitoring chain is clear</td>
+<td>Stable USB power, direct monitoring and headphone out</td>
+<td>Bus power with a high-draw condenser causes dropouts or crackle</td>
 </tr>
 <tr>
 <td>Source boundary</td>
-<td>Source block and original links</td>
-<td>The note covers listed conditions only, not a lab test</td>
+<td>References and further reading at the foot</td>
+<td>This page checks terminology only, not a lab test or specific model specs</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">Do this</h2>
-<p>Connect a dynamic mic at 70 percent gain and record thirty seconds of silence. Listen to the noise floor and check the maximum gain.</p>
-
-<p>An audio interface is judged by input count, gain range, and noise floor; a pricey box with too little gain cannot record quiet speech.</p>
-<ol><li>Connect a dynamic mic and set gain to 70 percent.</li><li>Record thirty seconds of silence and listen to the noise floor.</li><li>Check whether maximum gain is enough for quiet dialogue.</li></ol>
-
+<p>Two independent tests with separate verdicts. Do not judge by input count or bit-depth claims.</p>
+<p><strong>Test one: noise floor</strong></p>
+<ol>
+<li>Connect a dynamic mic, set gain to 70% and record thirty seconds of silence.</li>
+<li>Play back on the same headphones and describe the noise (hiss, periodic noise, acceptable) — not just "fine."</li>
+</ol>
+<p><strong>Test two: gain and level</strong></p>
+<ol start="3">
+<li>Raise gain until quiet dialogue one metre away is clear, listening to the noise as you go.</li>
+<li>Watch the input level: confirm no clipping; do not treat headphone monitoring as record monitoring.</li>
+<li>Confirm power and monitoring: does a high-draw condenser drop out, and is there direct monitoring and headphone output?</li>
+</ol>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Check inputs</p>
+<p>Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 dynamic mic and 2 separate tests: record 30 seconds of silence at 70% gain for noise, then raise gain to capture quiet speech at 1 metre for usability.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Inputs and gain: confirm the preamp has enough gain for your mic and the noise floor at maximum is acceptable</td>
-<td>A dynamic mic records thirty seconds of silence at 70…</td>
+<td>Connect 1 dynamic mic, set gain to 70%, record 30 seconds of silence</td>
+<td>The 30-second sample exists and replays in 2 passes</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Channels and monitoring: how many independent inputs, direct monitoring and headphone output; live work also needs a return</td>
-<td>The noise floor is described, not just “fine.”</td>
+<td>Replay in 2 passes on the same headphones; describe 3 noise items, hiss, hum and acceptable</td>
+<td>3 items each get a concrete description, not "fine"</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Connection and power: is USB bus power stable, or does it need a supply? Will a long cable add noise?</td>
-<td>Maximum gain captures quiet dialogue with acceptable noise.</td>
+<td>Raise gain in 1 step until quiet speech at 1 metre is clear</td>
+<td>Speech at 1 metre is clear with acceptable noise</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Watch 2 input channels for 0 clipping points</td>
+<td>2 channels show no clipping and 1 level record</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Swap in 1 high-draw condenser mic, record 5 minutes, check 2 items, dropouts and crackles</td>
+<td>0 dropouts and 0 crackles in 5 minutes</td>
+</tr>
+<tr>
+<td>6</td>
+<td>With just 1 lavalier, go straight into the camera and remove 1 box</td>
+<td>1 less link and the recording still passes</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if quiet speech at 1 metre is still all hiss in step 3, do not patch it with a noise filter; switch to an interface with more gain and lower noise, then rerun the same 30 seconds of silence in 2 passes.</p>
+<p>Final decision: bring the interface only when acceptable noise and enough gain for quiet speech both pass; with just 1 lavalier into the camera, drop the box.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -144,42 +173,95 @@
 </thead>
 <tbody>
 <tr>
-<td>This page solves one concrete problem and does not replace…</td>
-<td>Connect a dynamic mic and set gain to 70 percent.</td>
-<td>Record thirty seconds of silence and listen to the noise…</td>
-<td>A dynamic mic records thirty seconds of silence at 70…</td>
+<td>Quiet dialogue raised becomes all hiss</td>
+<td>Use an interface with more gain and a lower noise floor</td>
+<td>Move the mic closer; fix recording basics first</td>
+<td>Noise stays acceptable at usable level</td>
 </tr>
 <tr>
-<td>Do not count inputs only; without gain, quiet dialogue is…</td>
-<td>Check whether maximum gain is enough for quiet dialogue.</td>
-<td>Trusting “24-bit / 192 kHz” without measuring the noise floor…</td>
-<td>The noise floor is described, not just “fine.”</td>
+<td>Dynamic mic will not reach level</td>
+<td>Use an interface with enough preamp gain</td>
+<td>Use a more sensitive mic</td>
+<td>Dynamic mic reaches a workable level</td>
 </tr>
 <tr>
-<td>Check inputs</td>
-<td>This page compares the capability and key parameters of “Audio…</td>
-<td>Treating headphone monitoring as record monitoring and never watching input…</td>
-<td>Maximum gain captures quiet dialogue with acceptable noise.</td>
+<td>High-draw condenser drops out midway</td>
+<td>Use separate power, not USB bus</td>
+<td>Use a lower-draw mic</td>
+<td>Long recording with no dropouts or crackle</td>
+</tr>
+<tr>
+<td>Only one lav into camera needed</td>
+<td>Skip the interface; go straight in</td>
+<td>Add the interface only if you need monitoring</td>
+<td>One fewer link and the recording still passes</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not count inputs only; without gain, quiet dialogue is all noise floor.</p>
-
-<p>Three common failures all come from interface specs that never met the room:</p>
-<ul><li><strong>1.</strong> Trusting “24-bit / 192 kHz” without measuring the noise floor at maximum gain; quiet dialogue turns into hiss.</li><li><strong>2.</strong> Running a high-current condenser mic from USB bus power; the interface drops out or produces periodic crackle halfway through a take.</li><li><strong>3.</strong> Treating headphone monitoring as record monitoring and never watching input level; playback reveals a clipped left channel.</li></ul>
-
-<h2 id="section-8">Reusable output</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Symptom</th>
+<th scope="col">Real cause</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trusting "24-bit/192 kHz"; quiet dialogue turns to hiss</td>
+<td>Noise floor at maximum gain was never measured; bit depth is not low noise</td>
+<td>Measure the floor with thirty seconds of silence; pick a low-noise interface</td>
+</tr>
+<tr>
+<td>USB bus power with a high-draw condenser drops out midway</td>
+<td>Insufficient power; interface specs did not meet the room</td>
+<td>Use separate power or a lower-draw mic; re-record to verify</td>
+</tr>
+<tr>
+<td>Left channel clipped, found only at playback</td>
+<td>Headphone monitoring was mistaken for record monitoring; input level ignored</td>
+<td>Watch input level while recording; lower gain and re-record</td>
+</tr>
+<tr>
+<td>High gain still cannot capture quiet dialogue</td>
+<td>Preamp gain is insufficient; a pricier box will not raise it</td>
+<td>Use an interface with a wider gain range, or move the mic closer</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-8">Three common failures</h2>
+<ul>
+<li><strong>1.</strong> Trusting "24-bit / 192 kHz" without measuring the noise floor at maximum gain; quiet dialogue turns into hiss.</li>
+<li><strong>2.</strong> Running a high-current condenser mic from USB bus power; the interface drops out or produces periodic crackle halfway through a take.</li>
+<li><strong>3.</strong> Treating headphone monitoring as record monitoring and never watching input level; playback reveals a clipped left channel.</li>
+</ul>
+<h2 id="section-9">Why gain and noise floor must be read together</h2>
+<p>Gain decides whether you can raise a quiet sound to a usable level; the noise floor decides whether it is listenable once raised. Look only at gain and you amplify hiss; look only at noise and your mic may never reach level. Test them together: with the mic you will actually use, raise gain while listening to thirty seconds of silence and find the step where "quiet dialogue is clear and noise is acceptable." Bit depth (24-bit/192 kHz) describes sampling precision, not preamp gain or noise behaviour, so it cannot be the selection criterion.</p>
+<h2 id="section-10">When the interface is an extra link</h2>
+<p>When a single lav goes straight into a camera, the interface adds a power, connection and setup link without solving mic distance or gain. Fix recording basics first — how far the mic is from the mouth, whether gain is enough, whether there is clipping — then decide if you need an interface. The only test that matters is this: can the camera direct-in provide the independent inputs, preamp gain and monitoring this shoot needs? If yes, skip the interface; if not, add it.</p>
+<h2 id="section-11">Check</h2>
+<ul>
+<li>[ ] Dynamic mic recorded thirty seconds of silence at 70% gain and played back</li>
+<li>[ ] Noise floor described specifically, not just "fine"</li>
+<li>[ ] Maximum gain captures quiet dialogue one metre away with acceptable noise</li>
+<li>[ ] Input level shows no clipping; power has no dropouts or crackle</li>
+<li>[ ] Decided whether this shoot needs an interface at all (or a lav straight in)</li>
+</ul>
+<h2 id="section-12">Reusable output</h2>
 <p><a href="../../../assets/templates/audio-interface-record.en.md" download>Download the Audio Interface: Inputs and Gain work record (Markdown)</a></p>
-<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<h2 id="section-9">Check</h2>
-<ul><li>A dynamic mic records thirty seconds of silence at 70 percent gain.</li><li>The noise floor is described, not just “fine.”</li><li>Maximum gain captures quiet dialogue with acceptable noise.</li></ul>
-
-<h2 id="section-10">Extend</h2>
-<p><strong>10-minute drill:</strong> connect a dynamic mic, start at 30 percent gain, and record thirty seconds of silence at each step while noting the noise floor. Raise gain until quiet dialogue one metre away is intelligible. With the same headphones, pick the highest step with acceptable noise and no clipping, and write it into the recording note.</p>
-
+<p>The template carries a condition sheet, logs for the noise and gain tests, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.</p>
+<h2 id="section-13">Extend</h2>
+<p><strong>10-minute drill:</strong> connect a dynamic mic, start at 30% gain, and record thirty seconds of silence at each step while noting the noise floor. Raise gain until quiet dialogue one metre away is intelligible. With the same headphones, pick the highest step with acceptable noise and no clipping, and write it into the recording note.</p>
+<h2 id="section-14">Limits</h2>
+<ul>
+<li>This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.</li>
+<li>It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.</li>
+<li>Gain and noise floor are two independent issues; this page tests them separately and does not treat bit depth as a low-noise guarantee.</li>
+<li>Mic type, level and power conditions shift the thresholds; accept against playback and input level on the target project.</li>
+</ul>
 <blockquote>
-<p>Intent split: this page covers the practical details of “Audio Interface: Inputs and Gain”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers the practical details of "Audio Interface: Inputs and Gain"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
@@ -192,19 +274,20 @@
 <div><b>Known failure</b><p>Public case information is incomplete; gear, platform and duration limits change; every project needs its own test.</p></div>
 <div><b>Limit</b><p>Experience-based content; it does not replace a project-specific test. Gear and platform versions change.</p></div>
 </div></aside>
-<p class="intent-scope">Intent split: this page covers the practical details of “Audio Interface: Inputs and Gain”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
+<p class="intent-scope">Intent split: this page covers the practical details of "Audio Interface: Inputs and Gain"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-11">References and further reading</h2>
+<p>Read <a href="https://tvcn.org/en/article/method-audio-hiss/">The Audio Has Hiss</a> upstream, <a href="https://post.tvcn.org/en/article/deep-subtitle-delivery/">Subtitle delivery: SDH, multilingual, audio description</a> downstream and <a href="https://tools.tvcn.org/en/article/ai-audio-tool/">AI Audio Tool: Rights and Quality</a> sideways.</p>
+<h2 id="section-15">References and further reading</h2>
 <ul>
-<li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “What to compare first” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What to compare first" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/audio-noise-fix/">Audio Noise Fix: Start With the Room <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/audio-position/">Audio Basics: Mic Position Beats Price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/timecode/">← Previous</a>
+    <a href="../../../en/article/aspect-calculator/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/tripod/">Next →</a>
+    <a href="../../../en/article/audio-noise-fix/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

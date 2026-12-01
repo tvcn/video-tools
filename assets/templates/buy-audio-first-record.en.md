@@ -2,6 +2,12 @@
 
 > Copy one sheet per purchase. Record only observable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Noise floor | Noise floor | No obvious hiss in a quiet room at 50% gain |
+
 ## Condition sheet
 | Input or condition | Where to confirm | This run |
 |---|---|---|

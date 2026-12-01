@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline | Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline | All cameras share timecode with a clap backup. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

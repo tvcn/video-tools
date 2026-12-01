@@ -2,6 +2,12 @@
 
 > Copy one sheet per purchase. Record only observable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Channel | Channel | Two independent gain channels with no crosstalk |
+
 ## Condition sheet
 | Input or condition | Where to confirm | This run |
 |---|---|---|

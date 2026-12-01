@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Pickup video covers six sides, mount, sensor, shutter, and screen in 4K |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

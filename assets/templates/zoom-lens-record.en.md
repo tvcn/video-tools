@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Backlit window wide open, frame at the edge | Backlit window wide open, frame at the edge | Purple fringing, softness or falloff at the edge, or none |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

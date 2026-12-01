@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot gray first, then the chart. Expose gray to 50–60% on the waveform, not clipped | Shoot gray first, then the chart. Expose gray to 50–60% on the waveform, not clipped | The chart is shot at the start under scene light. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

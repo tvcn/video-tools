@@ -80,7 +80,7 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：当天拷卡到 SSD，再拷到另一块硬盘，最后传 NAS 或云；三…</td>
+<td>摘要与现场说明：当天拷卡到 SSD，再拷到另一块硬盘，最后传 NAS 或云；三份完成再格式化卡</td>
 <td>RAID 不是备份，同步盘也不是备份。误删会同步删除，勒索软件会加密整组。至少保留一份离线、只读或版本化的副本</td>
 </tr>
 <tr>
@@ -103,33 +103,50 @@
 <ol><li>当天拷卡到 SSD。</li><li>再拷到另一块硬盘。</li><li>最后传 NAS 或云，三份完成再格式化卡。</li></ol>
 
 <h2 id="section-5">完整例子</h2>
-<p>条件：3-2-1 备份当天做完：三份、两种介质、一份异地；</p>
+<p>条件：3-2-1 备份当天做完：3 份、2 种介质、1 份异地；每份都要能读——从 3 份各随机抽 1 个文件回放，核对文件名与时长 2 项；只看到"拷贝完成"不算备份。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>当天拷卡到 SSD</td>
-<td>当天完成三份拷贝，文件数一致。</td>
+<td>当天拷卡到 1 块 SSD，核 1 次文件数</td>
+<td>3 份拷贝当天完成，文件数一致</td>
 </tr>
 <tr>
 <td>2</td>
-<td>再拷到另一块硬盘</td>
-<td>使用两种介质，其中一份在异地或云端。</td>
+<td>再拷到 1 块硬盘，确认 2 种介质都可读</td>
+<td>2 种介质各 1 份，其中 1 份在异地或云端</td>
 </tr>
 <tr>
 <td>3</td>
-<td>最后传 NAS 或云，三份完成再格式化卡</td>
-<td>卡格式化发生在三份确认之后。</td>
+<td>传 1 份到 NAS 或云，3 份确认后才格式化卡</td>
+<td>卡在 3 份通过 2 项检查后才格式化</td>
+</tr>
+<tr>
+<td>4</td>
+<td>从 3 份各抽 1 个文件回放，核对 2 项（文件名、时长）</td>
+<td>3 份各 1 个文件都能读，2 项一致</td>
+</tr>
+<tr>
+<td>5</td>
+<td>格式化 1 张卡前确认 3 份都能读</td>
+<td>0 张卡在核验前被格式化</td>
+</tr>
+<tr>
+<td>6</td>
+<td>请 1 人按 3-2-1 复做 10 分钟</td>
+<td>对方 0 个疑问，3 份通过</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 4 步若 1 份抽出的文件回放失败，不把"拷贝完成"当作备份；重拷那 1 个文件，再从 3 份各抽 1 个重验，格式化 1 张卡推迟到 3 份都能读之后。</p>
+<p>最终决定：3 份、2 种介质、1 份异地且各读出 1 个文件，才算备份；RAID 与同步盘计 0 份。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -216,6 +233,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/tool-card-storage-kit/">备份三件套</a>，下游读 <a href="https://post.tvcn.org/article/backup-recovery/">备份恢复：演一次恢复</a>，横向读 <a href="https://tools.tvcn.org/article/deep-backup-321/">3-2-1 备份：从卡到异地</a>。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「三份、两种介质、一份异地，当天做完」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -224,9 +242,9 @@
 </ul></aside>
 <div class="related"><a href="/article/bitrate-calculator/">码率体积计算器：文件多大 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/boom-swing/">吊杆移动：跟着台词走 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/export-prores/">← 上一篇</a>
+    <a href="../../article/audio-position/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/restore-test/">下一篇 →</a>
+    <a href="../../article/bitrate-calculator/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

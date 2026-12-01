@@ -51,26 +51,21 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>无线领夹系统：频段与备份</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>无线领夹系统：频段与备份</h1><p class="article-deck">无线领夹先查频段和干扰，再录一条备用轨；现场没有第二次机会。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>无线领夹系统：频段与备份</h1><p class="article-deck">无线领夹先查频段和干扰，再录一条备用轨；现场没有第二次机会。</p><div class="article-meta"><span>7 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么备份不是多买一套</a></li><li><a href="#section-9">什么时候不用无线领夹</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>强干扰、超远距离或多人同时使用时，无线领夹不是唯一方案；加枪麦、录音机或有线备份，别把一条无线当保险。</p>
+<article class="article-body"><p>强干扰、超远距离或多人同时使用时，无线领夹不是唯一方案；加枪麦、录音机或有线备份，别把一条无线当保险。本页把「无线稳不稳」拆成扫频、藏麦和备份三件可核对的事。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="lav-system-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/lav-system.svg" alt="无线领夹系统：频段与备份的结构示意图。">
-  <figcaption>看“现场扫频 2 分钟，选干净频段”和“发射器藏后腰，线走衣内”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“现场扫频 2 分钟选干净频段”和“主轨之外录一条 32-bit 备份”两处，判断这套无线能不能上现场。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：本页只比较「无线领夹系统：频段与备份」的能力与关键参数</p>
-<p>结论：无线领夹先查频段和干扰，再录一条备用轨；现场没有第二次机会。</p>
-<p><strong>选型先看什么</strong></p>
-<ul><li><strong>频段与功率：</strong>按当地法规选频段；功率不是越大越好，城市里拥挤的频段更容易断。</li><li><strong>备份与监听：</strong>至少双通道或双系统；发射机能录音、接收机能监听，才算有备份。</li><li><strong>电池与接口：</strong>确认电池型号、续航和锁定接口；现场没电或接头松，比音质差更致命。</li></ul>
-
-<p><strong>不解决什么</strong></p>
-<p>本页只比较「无线领夹系统：频段与备份」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p>
-
+<p>任务：现场扫频 2 分钟选干净频段、把发射器藏好、再录一条备用轨，三件都做了才开拍。</p>
+<p>结论：无线领夹先查频段和干扰，再录一条备用轨——现场没有第二次机会。出厂频段直接开录，一次干扰就废掉整条对白；功率不是越大越好，城市里拥挤的频段更容易断。备份不是多一套设备，是发射机能录音、接收机能监听、主轨之外有独立可用的一条。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,55 +77,76 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：现场扫频 2 分钟，选干净频段；发射器藏后腰，录一条 32-b…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>现场频段是否干净</td>
+<td>到场扫频 2 分钟，记录干净频段；按当地法规选频段</td>
+<td>用出厂频段直接开录，一次干扰整条对白就废</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：现场扫频 2 分钟，选干净频段</td>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</td>
+<td>发射器位置与线材</td>
+<td>发射器藏后腰，线走衣内，试走两步看是否露线或摩擦</td>
+<td>功率开大不等于稳；拥挤频段更容易断</td>
+</tr>
+<tr>
+<td>备份与监听</td>
+<td>双通道或双系统；发射机录音、接收机监听、一条 32-bit 备份轨</td>
+<td>电池没电、接头松比音质差更致命</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不含具体型号价格、保修与固件兼容</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>现场扫频 2 分钟，选干净频段；发射器藏后腰，录一条 32-bit 备份。</p>
-
-<ol><li>现场扫频 2 分钟，选干净频段。</li><li>发射器藏后腰，线走衣内。</li><li>录一条 32-bit 备份轨。</li></ol>
+<p>三步按顺序，开拍前完成：</p>
+<ol>
+<li>到场扫频 2 分钟，选一个干净频段并记下来；换场地重扫。</li>
+<li>发射器藏后腰，麦克风线走衣内，试走两步，确认不露线、不摩擦。</li>
+<li>录一条 32-bit 备份轨，确认它能独立于主轨使用；开机前核对电池和锁定接口。</li>
+</ol>
+<figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-lav-system.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
 
 <h2 id="section-5">完整例子</h2>
-<p>条件：无线领夹先查频段和干扰</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。1 次室内走场，到场扫频 2 分钟记 1 个干净频点；发射器藏后腰走 2 步，主轨之外另录 1 条 32-bit 备份，收工回放 2 条轨。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>现场扫频 2 分钟，选干净频段</td>
-<td>现场做了 2 分钟扫频，干净频段有记录。</td>
+<td>到场扫频 2 分钟，选 1 个干净频段并记下频点</td>
+<td>记录里有 1 个频点，不是出厂设置</td>
 </tr>
 <tr>
 <td>2</td>
-<td>发射器藏后腰，线走衣内</td>
-<td>发射器藏在后腰，线没有露在衣外。</td>
+<td>发射器藏后腰、线走衣内固定，走 2 步看 1 次</td>
+<td>2 步内 0 处露线、0 次衣物摩擦声</td>
 </tr>
 <tr>
 <td>3</td>
-<td>录一条 32-bit 备份轨</td>
-<td>主轨之外有一条 32-bit 备份，能独立使用。</td>
+<td>开机前核对电池与锁定接口各 1 次，再开主轨</td>
+<td>2 项都锁定，0 处松动</td>
+</tr>
+<tr>
+<td>4</td>
+<td>发射机另录 1 条 32-bit 备份轨，单独回放 1 遍</td>
+<td>备份能独立于主轨播放 1 遍，不是空文件</td>
+</tr>
+<tr>
+<td>5</td>
+<td>收工回放主轨与备份 2 条，标出 1 处干扰段</td>
+<td>2 条都能听清对白，1 处干扰可从备份补回</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 5 步若主轨的干扰段在备份里也断，说明两路共用 1 块电池或 1 个接收端；换独立电池与独立存储重做 1 条备份，不要把“发射机也在录”当成有备份。</p>
+<p>最终决定：干净频点有记录、走 2 步不露线、主备 2 条都能听清，3 条都过才开拍；扫不出干净频段就改有线或枪麦。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -143,29 +159,32 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>现场扫频 2 分钟，选干净频段。</td>
-<td>发射器藏后腰，线走衣内。</td>
-<td>现场做了 2 分钟扫频，干净频段有记录。</td>
+<td>出厂频段一开录就断、有杂音</td>
+<td>到场扫频 2 分钟，换干净频段</td>
+<td>换到按当地法规允许的另一频段</td>
+<td>换频段后连录 2 分钟无断点</td>
 </tr>
 <tr>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废。</td>
-<td>录一条 32-bit 备份轨。</td>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废。</td>
-<td>发射器藏在后腰，线没有露在衣外。</td>
+<td>画面里露出发射器或线材摩擦</td>
+<td>发射器藏后腰，线走衣内固定</td>
+<td>用领夹夹片或胶带重新固定</td>
+<td>走两步回放，不露线也无摩擦声</td>
 </tr>
 <tr>
-<td>无线领夹先查频段和干扰</td>
-<td>本页只比较「无线领夹系统：频段与备份」的能力与关键参数</td>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废。</td>
-<td>主轨之外有一条 32-bit 备份，能独立使用。</td>
+<td>主轨被干扰毁掉一段</td>
+<td>用发射机录音和 32-bit 备份轨补回</td>
+<td>该段改用枪麦或录音机重录</td>
+<td>备份轨能独立听清，覆盖被毁段落</td>
+</tr>
+<tr>
+<td>强干扰、远距离或多人同时使用</td>
+<td>改用有线、枪麦或录音机，别只靠一条无线</td>
+<td>减少同时工作的无线路数</td>
+<td>关键对白有非无线来源，能独立使用</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别用出厂频段直接开录；现场干扰一撞，整条对白就废。</p>
-<figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-lav-system.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -176,33 +195,52 @@
 </thead>
 <tbody>
 <tr>
-<td>别用出厂频段直接开录；现场干扰一撞，整条对白就废。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>用出厂频段直接开录，整条对白全是干扰声</td>
+<td>没扫频，撞上现场拥挤频段</td>
+<td>到场扫频 2 分钟换干净频段，换场地重扫</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>画面穿帮、导线沙沙响</td>
+<td>发射器外露、线材与衣服摩擦</td>
+<td>藏到后腰、线走衣内并固定，走两步回放确认</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>主轨断了一段，没有可补的素材</td>
+<td>没有备份轨，把一条无线当保险</td>
+<td>开发射机录音与 32-bit 备份，确保能独立使用</td>
+</tr>
+<tr>
+<td>拍到一半无线断电或接头松脱</td>
+<td>电池没换、接口没锁</td>
+<td>开机前核对电池与锁定接口，备好备用电池</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
+<h2 id="section-8">为什么备份不是多买一套</h2>
+<p>无线的失败是突发的：一次干扰、一块没电的电池、一个松掉的接头，都能让整条对白消失，而且现场往往无法重来。备份的意义不是音质更好，而是当主轨失效时有独立可用的一条——发射机本地录音、32-bit 备份轨或一支枪麦都算。把它和"功率更大、频段更多"分开：后者只是降低断的概率，前者才是断了以后还有东西交。判断一套无线能不能上现场，就看这一条独立备份在不在。</p>
+<h2 id="section-9">什么时候不用无线领夹</h2>
+<p>强干扰、超远距离或多人同时说话时，一条无线链路撑不住；加枪麦、录音机或干脆用有线更稳。固定机位的访谈，有线领夹还省掉扫频、换电池和备份的工序。判断标准只有一个——这一场无线带来的走动自由，比它可能丢掉一条对白的风险更值钱吗？如果不值，就用有线或枪麦把风险去掉。</p>
+<h2 id="section-10">验收</h2>
+<ul>
+<li>[ ] 到场做了 2 分钟扫频，干净频段有记录</li>
+<li>[ ] 发射器藏在后腰，线走衣内，走两步不露线不摩擦</li>
+<li>[ ] 主轨之外有一条 32-bit 备份，能独立使用</li>
+<li>[ ] 电池与锁定接口开机前已核对</li>
+<li>[ ] 已判断这一场是否值得用无线（干扰与距离）</li>
+</ul>
+<h2 id="section-11">可复用产出</h2>
 <p><a href="../../assets/templates/lav-system-record.zh.md" download>下载无线领夹系统：频段与备份工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
-<ul><li>现场做了 2 分钟扫频，干净频段有记录。</li><li>发射器藏在后腰，线没有露在衣外。</li><li>主轨之外有一条 32-bit 备份，能独立使用。</li></ul>
-
+<p>模板含条件表、扫频与藏麦记录、失败归因与验收栏；只记录可观察事实，不用规格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一型号。</li>
+<li>不含具体型号的价格、保修、固件兼容与个体品控；这些看官方规格、租赁实测和退货条款。</li>
+<li>扫频、藏麦与备份是三类独立判断，本页分别给出方法，不把其中一项的结论套用到另一项。</li>
+<li>场地干扰与当地法规会改变可用频段；最终以目标现场的实际回放和交付标准验收。</li>
+</ul>
 <blockquote>
 <p>意图分工：本页负责「无线领夹系统：频段与备份」的可执行细节；同集群先读 <a href="https://tools.tvcn.org/article/lav-hidden/">领夹藏麦：衣领、头发、胶带</a> 建立总判断，再回到本页。</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-
 <!-- INTENT_SCOPE --><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/tool-lav-system.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
@@ -216,13 +254,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 4 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「无线领夹系统：频段与备份」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
+<p>上游读 <a href="https://tvcn.org/article/tool-card-storage-kit/">备份三件套</a>，下游读 <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹：藏麦与备份</a>，横向读 <a href="https://tools.tvcn.org/article/wireless-video/">无线图传：延迟与干扰</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列无线系统、一次室内扫频与走场；只讨论「无线领夹系统：频段与备份」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 2 分钟与 32-bit 为判据示例，不是测量结果。</p></aside>
 <div class="related"><a href="/article/led-panel/">LED 面板灯：显色与亮度 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/light-stand/">灯架与沙袋：安全第一 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/shotgun-mic/">← 上一篇</a>
+    <a href="../../article/lav-hidden/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/field-recorder/">下一篇 →</a>
+    <a href="../../article/led-panel/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

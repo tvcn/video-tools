@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| After fitting ND the frame has a colour cast, vignette or long-exposure noise | Treat the number as a starting point; shoot a test clip for cast and vignette | Playback shows acceptable exposure, colour and corners, not just a correct number |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

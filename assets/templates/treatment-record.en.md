@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary | Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary | Each of twelve pages carries one topic without text piles. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

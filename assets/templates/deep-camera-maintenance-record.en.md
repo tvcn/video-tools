@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mount and lens seat: does the lens wobble up and down after mounting? If yes, stop… | Mount and lens seat: does the lens wobble up and down after mounting? If yes, stop… | The ten pre-call checks fit on one sheet and take under five minutes |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

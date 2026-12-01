@@ -2,6 +2,12 @@
 
 Use: copy this record for each shoot day. Record three retained copies, capacity, verification, restore tests and card-format release. Write unconfirmed for unknown items; never use copy progress as verification. Keep the original record and add a row after a fix.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Camera A for one day: 200 × 480 × 60 ÷ 8 ÷ 1000 | Camera A for one day: 200 × 480 × 60 ÷ 8 ÷ 1000 | 720 GB |
+
 ## Project and shoot day
 
 | Item | Entry |

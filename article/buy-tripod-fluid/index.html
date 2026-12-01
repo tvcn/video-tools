@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>使用场景</td>
-<td>本页适合清单：见原文</td>
-<td>场景不匹配时不要套用</td>
+<td>俯仰阻尼</td>
+<td>本页结论：阻尼连续、松手匀速回弹</td>
+<td>只能转，摇到一半就卡顿或回弹</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>本页测试口径与检查表</td>
-<td>条件变化时结论可能失效</td>
+<td>重心平衡</td>
+<td>本页检查表：长焦重心、配重、锁紧</td>
+<td>换长焦后不重新配重，松头就砸下去</td>
 </tr>
 <tr>
-<td>预算与供货</td>
-<td>价格带、发票与保修</td>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+<td>承重与供货</td>
+<td>真实载荷、发票、保修与脚架接口</td>
+<td>标称承重好看但接口不合，整套用不起来</td>
+</tr>
+<tr>
+<td>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p>
 <h2 id="section-4">完整例子</h2>
 <p>条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
 <div class="table-scroll"><table class="data-table">
@@ -131,6 +135,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：松手 3 秒内云台不点头，俯仰 -70° 到 +90° 可用，75mm 与 100mm 接口都能装，5 项全过才采购。</p>
 <p>最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。</p>
 <h2 id="section-5">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
@@ -143,19 +148,24 @@
 </thead>
 <tbody>
 <tr>
-<td>买回来才发现不适用</td>
-<td>场景与检查条件没有先对齐</td>
-<td>先按适用条件重选品类，再回到检查表</td>
+<td>摇移时阻尼忽松忽紧，一顿一顿</td>
+<td>阻尼不连续，只看了能不能转</td>
+<td>全程慢摇复测，有突变就换阻尼连续的云台</td>
 </tr>
 <tr>
-<td>现场表现与参数不一致</td>
-<td>只看标称参数，没有做同条件试拍</td>
-<td>用本页测试口径复做一次</td>
+<td>松手后镜头点头、回弹不匀</td>
+<td>重心没配平，云台弹簧吃不住</td>
+<td>调平到松手 3 秒不下垂，再拍摇移</td>
 </tr>
 <tr>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
-<td>价格、供货或版本变化</td>
-<td>记录报价日期、序列号与保修，必要时换渠道</td>
+<td>俯仰到极限角度卡住</td>
+<td>俯仰范围不够，没测实际角度</td>
+<td>按 -70°~+90° 试拍，够不到就换云台</td>
+</tr>
+<tr>
+<td>云台接口和脚架不匹配</td>
+<td>75/100mm 规格没核对</td>
+<td>拍前确认接口规格，不匹配就换碗口或转接</td>
 </tr>
 </tbody>
 </table></div>
@@ -202,6 +212,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-continuity-break/">穿帮了</a>，下游读 <a href="https://post.tvcn.org/article/primary-correction/">一级校正：曝光与白平衡</a>，横向读 <a href="https://tools.tvcn.org/article/buy-tripod/">购买三脚架：承重、扭转与高度</a>。</p>
 <h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S31] <a href="https://www.arri.com/en/cine-systems">ARRI：电影系统</a> — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -211,9 +222,9 @@
 <div class="related"><a href="/article/buy-used-gear/">购买二手器材：快门、传感器与维修 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/buy-wireless-lav/">购买无线领夹：距离、断点与延迟 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-storage-cards"><span class="mono">上一篇</span>购买存储卡：VPG、持续写入与发热</a><a href="/article/buy-gimbal-first"><span class="mono">下一篇</span>第一台稳定器：承重、调平与跟随</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/buy-storage-cards/">← 上一篇</a>
+    <a href="../../article/buy-tripod/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/buy-gimbal-first/">下一篇 →</a>
+    <a href="../../article/buy-used-gear/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

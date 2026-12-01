@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Fix the prompt and parameters, generate three shots | Fix the prompt and parameters, generate three shots | Three shots with identical inputs, ready to compare |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

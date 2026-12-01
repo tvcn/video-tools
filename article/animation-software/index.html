@@ -51,26 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>动画软件：2D、3D、定格</span></div>
-<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>动画软件：2D、3D、定格</h1><p class="article-deck">动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">经验说明</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">工具 / 能力卡</p><h1>动画软件：2D、3D、定格</h1><p class="article-deck">动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。</p><div class="article-meta"><span>8 分钟阅读 · 现场手册</span><span>TVCN 工具组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">为什么按工序选，不按功能表选</a></li><li><a href="#section-9">什么时候别换软件</a></li><li><a href="#section-10">验收</a></li><li><a href="#section-11">可复用产出</a></li><li><a href="#section-12">边界</a></li><li><a href="#section-13">经验说明</a></li></ol></nav>
 
-<article class="article-body"><p>项目小、团队已熟练时，换软件的成本高于收益。先把现有管线的命名、版本和交接跑通。</p>
+<article class="article-body"><p>动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。选软件最常犯的错，是拿功能列表比数量——2D、3D、定格是三条不同的工序，画笔多不等于能合成，能建模不等于能交接渲染。本页用同一段 5 秒动作在三条流程各做一版，看哪条最快出可看结果，再按你真正的工序短板选。项目小、团队已熟练时，换软件的成本往往高于收益，先把手上管线的命名、版本和交接跑通。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="animation-software-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/animation-software.svg" alt="动画软件：2D、3D、定格的结构示意图。">
-  <figcaption>看“用同一段 5 秒动作，在 2D、3D…”和“看哪条流程最快出可看结果”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“用同一段 5 秒动作，在 2D、3D、定格各做一版”和“看哪条流程最快出可看结果”两处，判断这个参数能不能对应到一个具体的拍摄问题。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/3d-pipeline.svg" width="1280" height="720" alt="动画软件：2D、3D、定格与3D 动画管线：从 blockout 到渲染的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染</a>：看“镜头依次通过 blockout、layout、资产与绑定、animation、灯光与渲染五道门”，再回本页核“动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：本页只比较「动画软件：2D、3D、定格」的能力与关键参数</p>
-<p>结论：动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制；一个软件不可能全包。</p>
-<p><strong>先按管线选，不按功能表选</strong></p>
-<ul><li><strong>2D：</strong>要逐帧、绑定和合成时，选能处理图层与摄影机的工具；只看画笔功能会漏掉合成。</li><li><strong>3D：</strong>要建模、材质、灯光、渲染和缓存；确认资产交接和渲染器，不只看建模。</li><li><strong>定格：</strong>要能导入逐帧、做洋葱皮和对位；后期合成软件不能替代拍摄控制。</li></ul>
-
-<p><strong>不解决什么</strong></p>
-<p>本页只比较「动画软件：2D、3D、定格」的能力与关键参数，不解决具体型号的实时价格、保修、卡口/固件兼容和个体品控；这些要看官方规格页、租赁商实测和退货条款。若问题涉及拍摄方案、预算或现场故障，先回到对应方法页。</p>
-
+<p>任务：用同一段 5 秒动作，在 2D、3D、定格三条流程各做一版，看哪条最快出可看结果，再按工序短板而不是功能数量决定软件。</p>
+<p>结论：按工序选，不按功能表选。2D 的核心是图层、摄影机和合成，3D 的核心是绑定、渲染与资产交接，定格的核心是逐帧导入、洋葱皮和对位——三者各管一段，没有全能软件。团队已熟练、项目又小时，换软件成本高于收益，先跑通现有管线的命名、版本和交接。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -82,55 +82,81 @@
 </thead>
 <tbody>
 <tr>
-<td>核心用途</td>
-<td>摘要与现场说明：用同一段 5 秒动作，在 2D、3D、定格各做一版测试；看哪条…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>明确这次的工序是 2D、3D 还是定格</td>
+<td>这段动画主要靠画、靠建模渲染，还是靠逐帧拍摄</td>
+<td>拿功能表横比，忽略三条工序根本不同</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>现场做法：用同一段 5 秒动作，在 2D、3D、定格各做一版测试</td>
-<td>别找一个全能软件；2D、3D、定格的工序根本不同</td>
+<td>能拿出同一段 5 秒动作做测试</td>
+<td>有没有一段可在三条流程复现的简单动作</td>
+<td>没有同一样本，就无法比"哪条最快出结果"</td>
+</tr>
+<tr>
+<td>现有管线的命名、版本、交接是否通顺</td>
+<td>团队当前流程是否已经跑通</td>
+<td>基础流程没通就换软件，只会把混乱搬到新工具</td>
 </tr>
 <tr>
 <td>来源边界</td>
-<td>文末来源块与原始链接</td>
-<td>经验说明只覆盖所列条件，不替代实测</td>
+<td>文末经验说明</td>
+<td>本页不覆盖具体软件的价格、版本差异与插件兼容</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-4">怎么做</h2>
-<p>用同一段 5 秒动作，在 2D、3D、定格各做一版测试；看哪条流程最快出可看结果。</p>
-
-<ol><li>用同一段 5 秒动作，在 2D、3D、定格各做一版测试。</li><li>看哪条流程最快出可看结果。</li><li>按工序短板选，不按功能列表选。</li></ol>
-
+<p>一个同一样本测试，按工序比。</p>
+<ol>
+<li>选一段 5 秒的简单动作（如一个球弹起、一个人物挥手），作为三条流程的同一样本。</li>
+<li>2D 流程：确认工具能否处理图层、摄影机和合成，做出一版。</li>
+<li>3D 流程：确认绑定、材质、灯光、渲染和缓存，以及资产能否交给渲染器，做出一版。</li>
+<li>定格流程：确认逐帧导入、洋葱皮、对位和拍摄控制，做出一版。</li>
+<li>比较哪条最快出可看结果，并结合团队熟练度与交接成本决定；某一步失败就停在该点，不用后面的解释覆盖它。</li>
+</ol>
 <h2 id="section-5">完整例子</h2>
-<p>条件：动画软件按工序选：2D 看绘图和合成</p>
+<p>条件：TVCN 编写的复合演练，不是客户案例或实测。用同 1 段 5 秒弹跳动作，在 2D、3D、定格 3 条流程各做 1 版；按工序短板而不是功能数量决定。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>用同一段 5 秒动作，在 2D、3D、定格各做一版测试</td>
-<td>同一段 5 秒动作在三种流程里各有一版测试。</td>
+<td>选 1 段 5 秒弹跳动作作样本，3 条流程用同 1 段</td>
+<td>3 版用的是同 1 个动作，可比</td>
 </tr>
 <tr>
 <td>2</td>
-<td>看哪条流程最快出可看结果</td>
-<td>能指出哪条流程最快出可看结果。</td>
+<td>2D 流程做 1 版，查图层、摄影机、合成 3 项，记 1 个耗时</td>
+<td>能说出 2D 版的 1 个耗时和卡住的 1 项</td>
 </tr>
 <tr>
 <td>3</td>
-<td>按工序短板选，不按功能列表选</td>
-<td>选择依据是工序短板，不是功能数量。</td>
+<td>3D 流程做 1 版，查绑定、渲染、资产交接 3 项，记 1 个耗时</td>
+<td>能说出资产能否进渲染器、掉没掉 1 项精度</td>
+</tr>
+<tr>
+<td>4</td>
+<td>定格流程做 1 版，查逐帧导入、洋葱皮、对位 3 项，记 1 个耗时</td>
+<td>能说出拍摄控制顺不顺手、有没有 1 处对不上</td>
+</tr>
+<tr>
+<td>5</td>
+<td>记 3 版各自的耗时与 1 个交接短板</td>
+<td>有 3 个耗时数字可比较，不是"感觉都行"</td>
+</tr>
+<tr>
+<td>6</td>
+<td>按 1 个短板选工具，请 1 人用同 1 段复做 10 分钟</td>
+<td>对方 0 个疑问复现同一选择</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若 3D 资产导不进目标渲染器，停在这项，不要用"建模功能更多"覆盖；换支持该渲染器的工具，用同 1 段 5 秒动作重做交接 1 次。</p>
+<p>最终决定：按工序短板选软件；团队已熟练且项目小时，留在现有管线补 1 个短板，而不是整体换 3 条流程。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -143,28 +169,38 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>用同一段 5 秒动作，在 2D、3D、定格各做一版测试。</td>
-<td>看哪条流程最快出可看结果。</td>
-<td>同一段 5 秒动作在三种流程里各有一版测试。</td>
+<td>做逐帧、绑定与合成的 2D 动画</td>
+<td>选能处理图层与摄影机的工具</td>
+<td>补一个专门的合成软件</td>
+<td>同一动作能否在合成里改而不返工</td>
 </tr>
 <tr>
-<td>别找一个全能软件；2D、3D、定格的工序根本不同。</td>
-<td>按工序短板选，不按功能列表选。</td>
-<td>别找一个全能软件；2D、3D、定格的工序根本不同。</td>
-<td>能指出哪条流程最快出可看结果。</td>
+<td>做建模、材质、灯光与渲染的 3D</td>
+<td>确认绑定、渲染器和资产交接</td>
+<td>换支持目标渲染器的工具</td>
+<td>资产能否导入下一环节且不掉精度</td>
 </tr>
 <tr>
-<td>动画软件按工序选：2D 看绘图和合成</td>
-<td>本页只比较「动画软件：2D、3D、定格」的能力与关键参数</td>
-<td>别找一个全能软件；2D、3D、定格的工序根本不同。</td>
-<td>选择依据是工序短板，不是功能数量。</td>
+<td>做定格、需要逐帧对位</td>
+<td>选能导入逐帧、做洋葱皮和对位的工具</td>
+<td>拍摄控制与后期合成分开</td>
+<td>洋葱皮对位是否可用、拍摄是否顺手</td>
+</tr>
+<tr>
+<td>团队已熟练、项目又小</td>
+<td>留在现有管线，先跑通命名、版本和交接</td>
+<td>只在短板处补一个工具</td>
+<td>交接是否顺畅、不返工</td>
+</tr>
+<tr>
+<td>拿功能数量横比几款软件</td>
+<td>改用同一段 5 秒动作实测三条流程</td>
+<td>按工序短板定，不按列表定</td>
+<td>比较依据是工序速度与交接，不是功能数</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">失败与修复</h2>
-<p>别找一个全能软件；2D、3D、定格的工序根本不同。</p>
-
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -175,27 +211,54 @@
 </thead>
 <tbody>
 <tr>
-<td>别找一个全能软件；2D、3D、定格的工序根本不同</td>
-<td>关键条件被忽略</td>
-<td>记录条件后重做一次</td>
+<td>想找一款全能软件，结果哪样都不精</td>
+<td>2D、3D、定格是三条不同工序</td>
+<td>按这次的工序短板选，别找全能</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>把一页结论用到别的场景</td>
-<td>读对应页，不在本页继续加参数</td>
+<td>只看画笔功能选型，合成做不到</td>
+<td>忽略图层与摄影机这一核心</td>
+<td>换成能处理的工具或补一个合成软件</td>
 </tr>
 <tr>
-<td>只用参数或风格名词解释</td>
-<td>没有可观察的动作或判据</td>
-<td>改写成具体步骤与验收句</td>
+<td>3D 资产导不进渲染器</td>
+<td>只看了建模，没确认资产交接与渲染器</td>
+<td>选支持目标渲染器的工具，先测交接</td>
+</tr>
+<tr>
+<td>定格用后期合成软件替代拍摄控制</td>
+<td>合成软件没有逐帧导入与洋葱皮对位</td>
+<td>用专门的定格工具做拍摄控制</td>
+</tr>
+<tr>
+<td>换了新软件，团队反而更慢</td>
+<td>换工具成本高于收益，旧管线没跑通</td>
+<td>先跑通命名、版本、交接，再谈换软件</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-8">可复用产出</h2>
+<h2 id="section-8">为什么按工序选，不按功能表选</h2>
+<p>功能表把软件切成一堆可勾选的项，看起来谁的功能多谁就好；但动画的真实工作是分工序的：2D 的重点在图层、摄影机和合成，3D 的重点在绑定、渲染和资产交接，定格的重点在逐帧拍摄控制。一条工序的核心能力，在另一条里可能根本不相关——画笔再多也补不了合成，建模再强也保证不了资产能交给渲染器。所以选型要问"这次卡在哪道工序"，而不是"哪款功能多"。用同一段 5 秒动作在三条流程各做一版，是把抽象的功能表变成可比较的工序速度，让选择有依据。</p>
+<h2 id="section-9">什么时候别换软件</h2>
+<p>换软件不是免费的：团队要重新学，命名、版本和交接要重建，旧项目的资产还可能不兼容。项目小、团队已经熟练时，这些成本往往高于新工具带来的收益。判断标准是——现有管线真正卡住的地方在哪？如果只是命名、版本或交接没跑通，先把这些基础流程理顺，很多时候瓶颈就消失了；只有某个工序确实做不了（比如 2D 工具没有合成、3D 工具交接不了渲染器），才值得在那一处补工具或换软件。别为了"功能更多"整体迁移，那是把熟悉的成本换成陌生的成本。</p>
+<h2 id="section-10">验收</h2>
+<ul>
+<li>[ ] 同一段 5 秒动作在 2D、3D、定格三条流程各有一版测试</li>
+<li>[ ] 能指出哪条流程最快出可看结果</li>
+<li>[ ] 选择依据是工序短板，不是功能数量</li>
+<li>[ ] 现有管线的命名、版本、交接已确认通顺</li>
+<li>[ ] 若换软件，明确是哪道工序做不了才换</li>
+</ul>
+<h2 id="section-11">可复用产出</h2>
 <p><a href="../../assets/templates/animation-software-record.zh.md" download>下载动画软件：2D、3D、定格工作记录模板（Markdown）</a></p>
-<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<h2 id="section-9">验收</h2>
-<ul><li>同一段 5 秒动作在三种流程里各有一版测试。</li><li>能指出哪条流程最快出可看结果。</li><li>选择依据是工序短板，不是功能数量。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
+<p>模板含条件表、同一样本的三流程测试记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-12">边界</h2>
+<ul>
+<li>本页来自匿名复合的器材试用与现场回放，不是实验室测试，也不对应单一软件。</li>
+<li>不含具体软件的价格、版本差异、插件兼容与机器性能上限；这些看官方规格与实测。</li>
+<li>5 秒样本与"最快出结果"随项目类型、团队熟练度变化，本页给的是比较方法。</li>
+<li>最终以目标项目上的回放和交付标准验收。</li>
+</ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -207,13 +270,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-10">经验说明</h2>
-<p>经验说明：本页来自 4 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「动画软件：2D、3D、定格」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。</p></aside>
+<p>上游读 <a href="https://context.tvcn.org/article/animation-history/">动画史：从赛璐珞到 3D</a>，下游读 <a href="https://animation.tvcn.org/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染</a>，横向读 <a href="https://tools.tvcn.org/article/nle-compare/">剪辑软件怎么选：项目先定</a>。</p>
+<h2 id="section-13">经验说明</h2>
+<p>经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列三条流程与 5 秒样本、室内外各一次；只讨论「动画软件：2D、3D、定格」的选型与使用边界，不含外部实验室测试；不适用于未列软件、版本差异、插件兼容与机器性能上限。文中 5 秒等数值为判据示例，不是测量要求。</p></aside>
 <div class="related"><a href="/article/aspect-calculator/">画幅比计算器：裁切与安全区 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/audio-interface/">音频接口：输入与增益 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/ai-audio-tool/">← 上一篇</a>
+    <a href="../../article/anamorphic/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/cloud-render/">下一篇 →</a>
+    <a href="../../article/aspect-calculator/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

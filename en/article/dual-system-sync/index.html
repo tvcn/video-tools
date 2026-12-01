@@ -58,15 +58,15 @@
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="dual-system-sync-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/dual-system-sync-en.svg" alt="Structure diagram for Dual-System Sync: Clap and Timecode.">
-  <figcaption>Watch “Clap three times while the recorder runs.” and “Sync by waveform, then by timecode.”; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Clap three times while the recorder runs." and "Sync by waveform, then by timecode."; judge whether the spec maps to one concrete shooting problem. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：For “Dual-System Sync: Clap and Timecode”, check three directions first.…</p>
-<p>Conclusion：Clap first, then timecode; when both match, post does not have to listen to every take.</p>
+<p>Task:For "Dual-System Sync: Clap and Timecode", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows</p>
+<p>Conclusion:Clap first, then timecode; when both match, post does not have to listen to every take.</p>
 <p><strong>Three causes</strong></p>
-<p>For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p>
+<p>For "Dual-System Sync: Clap and Timecode", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Cause</th><th scope="col">Signal on set</th><th scope="col">Five-minute test</th></tr></thead><tbody><tr><td>No clap</td><td>Camera and recorder share no marker, so sync is a guess</td><td>Clap before rolling; capture it in picture and sound</td></tr><tr><td>Timecode not synced</td><td>Wrong jam or frame rate makes drift grow</td><td>Jam once before the shoot</td></tr><tr><td>Wrong sample rate</td><td>48kHz and 44.1kHz mixed together change pitch</td><td>Use 48kHz throughout</td></tr></tbody></table></div></div>
 
 <p><strong>On-set diagnosis</strong></p>
@@ -80,7 +80,7 @@
 <p>No clap means no evidence; no timecode means no certainty.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Dual-System Sync: Clap and Timecode"; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
@@ -94,12 +94,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Clap three times and record it…</td>
-<td>This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216">IETF: RFC 8216 (HLS)</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test</td>
+<td>Summary and field note: Clap three times and record it on the recorder</td>
+<td>This page only covers "Dual-System Sync: Clap and Timecode"; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Clap three times while the…</td>
+<td>Field practice: Clap three times while the recorder runs</td>
 <td>Do not clap only once; if it misses, there is no second reference</td>
 </tr>
 <tr>
@@ -116,6 +116,7 @@
 
 <h2 id="section-5">Worked example</h2>
 <p>Reproduce once with this page's object: Clap three times while the recorder runs.</p>
+<p>Recompute: clap 3 times with the recorder also running, align within a 30-second window, and accept sync only when all 3 claps land within 1 frame in 30 seconds.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -128,21 +129,21 @@
 </thead>
 <tbody>
 <tr>
-<td>This page only covers “Dual-System Sync: Clap and Timecode”; it…</td>
+<td>This page only covers "Dual-System Sync: Clap and Timecode"; it does not replace Export Failure Fix: Codec, Disk, Permission, H</td>
 <td>Clap three times while the recorder runs.</td>
 <td>Sync by waveform, then by timecode.</td>
 <td>Three claps are recorded by both camera and recorder.</td>
 </tr>
 <tr>
-<td>Do not clap only once; if it misses, there is…</td>
+<td>Do not clap only once; if it misses, there is no second reference</td>
 <td>Pass only under one frame of drift.</td>
-<td>Check 1 is only staged (“Three claps are recorded by…</td>
+<td>Check 1 is only staged ("Three claps are recorded by both camera and recorder</td>
 <td>Waveform and timecode alignment are both performed.</td>
 </tr>
 <tr>
 <td>Clap first</td>
-<td>For “Dual-System Sync: Clap and Timecode”, check three directions first.…</td>
-<td>With “Dual-System Sync: Clap and Timecode”, these three moves make…</td>
+<td>For "Dual-System Sync: Clap and Timecode", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows</td>
+<td>With "Dual-System Sync: Clap and Timecode", these three moves make it worse</td>
 <td>The two tracks drift under one frame.</td>
 </tr>
 </tbody>
@@ -150,17 +151,17 @@
 <h2 id="section-7">Failure and fix</h2>
 <p>Do not clap only once; if it misses, there is no second reference.</p>
 
-<p>With “Dual-System Sync: Clap and Timecode”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p>
+<p>With "Dual-System Sync: Clap and Timecode", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Failure</th><th scope="col">Why it gets worse</th><th scope="col">Replace with</th></tr></thead><tbody><tr><td>Align by ear</td><td>Two or three frames off reads as bad lip-sync</td><td>Clap/timecode</td></tr><tr><td>Check only the start</td><td>The head syncs and the tail drifts</td><td>Check the end</td></tr><tr><td>Ignore sample rate</td><td>Pitch rises or falls</td><td>Use 48kHz</td></tr></tbody></table></div></div>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Three claps are recorded by both camera and re…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Waveform and timecode alignment are both perfo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not clap only once; if it misses, there is no second reference.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Three claps are recorded by both camera and recorder"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Waveform and timecode alignment are both performed"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not clap only once; if it misses, there is no second reference.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/dual-system-sync-record.en.md" download>Download the Dual-System Sync: Clap and Timecode work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
 <h2 id="section-9">Check</h2>
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Check</th><th scope="col">Pass line</th><th scope="col">Log</th></tr></thead><tbody><tr><td>Clap</td><td>Every take has a shared marker</td><td>Footage check</td></tr><tr><td>Timecode</td><td>Start/end within one frame</td><td>Timecode readout</td></tr><tr><td>Sample rate</td><td>All 48kHz/24-bit</td><td>MediaInfo</td></tr><tr><td>Full length</td><td>The last section remains in sync</td><td>Play the end</td></tr></tbody></table></div></div>
 
 <p>This page passes on three observable checks, not slogans:</p>
@@ -169,7 +170,7 @@
 <ul><li>Three claps are recorded by both camera and recorder.</li><li>Waveform and timecode alignment are both performed.</li><li>The two tracks drift under one frame.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Clap three times while the recorder runs.”. Record two numbers: what you need and what the gear actually gives.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Clap three times while the recorder runs.". Record two numbers: what you need and what the gear actually gives.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -181,16 +182,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/method-deadline/">There Is No Time</a> upstream, <a href="https://shoot.tvcn.org/en/article/dual-system-sound/">Dual-System Sound: Slate and Timecode</a> downstream and <a href="https://tools.tvcn.org/en/article/sync-multicam/">Multicam Sync: Timecode and Clap</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216">IETF: RFC 8216 (HLS)</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S23] <a href="https://www.smpte.org/standards">SMPTE: Standards</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S67] <a href="https://datatracker.ietf.org/doc/html/rfc8216">IETF: RFC 8216 (HLS)</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/export-fail-fix/">Export Failure Fix: Codec, Disk, Permission <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/export-h264/">H.264 Export: Bitrate and Compatibility <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/dual-system-sound/">Dual-System Sound: Slate and Timecode <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/lav-hidden/">← Previous</a>
+    <a href="../../../en/article/dof-calculator/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/room-tone-record/">Next →</a>
+    <a href="../../../en/article/export-fail-fix/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

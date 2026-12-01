@@ -76,23 +76,27 @@
 </thead>
 <tbody>
 <tr>
-<td>使用场景</td>
-<td>本页适合清单：见原文</td>
-<td>场景不匹配时不要套用</td>
+<td>项目日数据量</td>
+<td>本页结论：先算一个拍摄日的真实数据量</td>
+<td>买大盘却不知道一天要拷几次</td>
 </tr>
 <tr>
-<td>现场条件</td>
-<td>本页测试口径与检查表</td>
-<td>条件变化时结论可能失效</td>
+<td>拷回与备份</td>
+<td>本页检查表：双份拷贝、校验、第二地点</td>
+<td>只有一份项目盘，丢了就全没了</td>
 </tr>
 <tr>
-<td>预算与供货</td>
-<td>价格带、发票与保修</td>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
+<td>归档可找</td>
+<td>命名、目录、发票与保修</td>
+<td>项目结束找不到素材，盘里全是 CAM0001</td>
+</tr>
+<tr>
+<td>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table></div>
-<p>复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。</p>
 <h2 id="section-4">完整例子</h2>
 <p>条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。</p>
 <div class="table-scroll"><table class="data-table">
@@ -131,6 +135,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：持续写入达项目码率 2 倍以上、30 分钟不降速，容量按最坏拍摄日留 2 份；100GB 计时与 3–5 年保修都记录后才采购。</p>
 <p>最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。</p>
 <h2 id="section-5">失败与修复</h2>
 <div class="table-scroll"><table class="data-table">
@@ -143,19 +148,24 @@
 </thead>
 <tbody>
 <tr>
-<td>买回来才发现不适用</td>
-<td>场景与检查条件没有先对齐</td>
-<td>先按适用条件重选品类，再回到检查表</td>
+<td>拷素材时速度远低于标称</td>
+<td>接口实际吞吐不够，只看了盘容量</td>
+<td>实测拷贝速度，不达标就换接口或更快的盘</td>
 </tr>
 <tr>
-<td>现场表现与参数不一致</td>
-<td>只看标称参数，没有做同条件试拍</td>
-<td>用本页测试口径复做一次</td>
+<td>连续拷贝后盘降速发烫</td>
+<td>散热撑不住持续写入</td>
+<td>选连续工作不降速的盘，或加散热/分批拷</td>
 </tr>
 <tr>
-<td>已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。</td>
-<td>价格、供货或版本变化</td>
-<td>记录报价日期、序列号与保修，必要时换渠道</td>
+<td>最坏拍摄日盘不够用</td>
+<td>只按平均日算容量，没留余量</td>
+<td>按最坏日 2 份仍有余量买盘</td>
+</tr>
+<tr>
+<td>项目结束找不到旧素材</td>
+<td>没有归档索引和长期保修</td>
+<td>建目录索引，选 3–5 年保修、可恢复的盘</td>
 </tr>
 </tbody>
 </table></div>
@@ -222,6 +232,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/tool-card-storage-kit/">备份三件套</a>，下游读 <a href="https://shoot.tvcn.org/article/wireless-lav/">无线领夹：藏麦与备份</a>，横向读 <a href="https://tools.tvcn.org/article/buy-batteries/">购买电池：容量、通信与安全</a>。</p>
 <h2 id="section-22">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「决策树：工作盘、备份、归档分开」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -231,9 +242,9 @@
 <div class="related"><a href="/article/buy-storage-cards/">购买存储卡：VPG、持续写入与发热 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/buy-timecode/">购买时码器：漂移、同步与电池 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/buy-light-kit"><span class="mono">上一篇</span>购买灯光套装：先买柔，再买亮</a><a href="/article/buy-monitor"><span class="mono">下一篇</span>购买监视器：亮度、色域与延迟</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/buy-light-kit/">← 上一篇</a>
+    <a href="../../article/buy-post-software/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/buy-monitor/">下一篇 →</a>
+    <a href="../../article/buy-storage-cards/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">
