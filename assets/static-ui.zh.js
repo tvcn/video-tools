@@ -35,14 +35,12 @@ document.addEventListener('keydown',function(e){
   if((e.key==='k'||e.key==='K')&&(e.metaKey||e.ctrlKey)){if(searchBtn){e.preventDefault();location.href=searchBtn.getAttribute('href')}return}
   if(e.key==='/'&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey){if(searchBtn){e.preventDefault();location.href=searchBtn.getAttribute('href')}}
 });
-// Reading 2.0: persistent checklist state scoped to this article URL.
 var checks=Array.prototype.slice.call(document.querySelectorAll('.article-body input[data-check]'));
 if(checks.length){
   var ck='tvcn.checks:'+location.pathname;
   var saved={};try{saved=JSON.parse(localStorage.getItem(ck)||'{}')||{}}catch(e){}
   checks.forEach(function(c,i){if(saved[i])c.checked=true;c.addEventListener('change',function(){saved[i]=c.checked;try{localStorage.setItem(ck,JSON.stringify(saved))}catch(e){}})});
 }
-// Reading 2.0: accessible photo lightbox (Esc / arrows / focus return).
 var figures=Array.prototype.slice.call(document.querySelectorAll('.article-body figure img'));
 if(figures.length&&typeof HTMLDialogElement==='function'){
   var dlg=document.createElement('dialog');dlg.className='lightbox-dialog';dlg.setAttribute('aria-label',L.photo||'Photo viewer');
@@ -60,7 +58,6 @@ if(figures.length&&typeof HTMLDialogElement==='function'){
   dlg.addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();close()}else if(e.key==='ArrowLeft'){show(cur-1)}else if(e.key==='ArrowRight'){show(cur+1)}});
   dlg.addEventListener('cancel',function(e){e.preventDefault();close()});
 }
-// Reading 2.0: copy Markdown template without leaving the page.
 document.querySelectorAll('[data-copy-template]').forEach(function(b){b.addEventListener('click',function(){var href=b.getAttribute('data-copy-template');if(!href)return;var old=b.textContent;b.textContent=L.copied||'✓';fetch(href).then(function(r){return r.text()}).then(function(t){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t);var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}).then(function(){setTimeout(function(){b.textContent=old},1600)}).catch(function(){b.textContent=old})})});
 document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});
 document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});
