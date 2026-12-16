@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Tripod load and wind: whether a 10kg head safely carries a 6kg camera — Tripod load and wind: whether a 10kg head safely carries a 6kg camera">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#1f4e79"/>
+<text x="88" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Tripod load and wind: whether a 10kg h</text>
+<text x="88" y="136" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · Production check diagram</text>
+<line x1="88" y1="154" x2="1192" y2="154" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="176" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="224" r="22" fill="#1f4e79"/>
+<text x="132" y="232" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="176" y="220" font-family="sans-serif" font-size="21" fill="#1c3247">Weigh the full rig: add camera, lens, matte box, monitor, wireless transmitter and plate, then multiply by 1.1</text>
+<text x="176" y="248" font-family="sans-serif" font-size="21" fill="#1c3247"> for cable pull.</text>
+<rect x="88" y="294" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="342" r="22" fill="#1f4e79"/>
+<text x="132" y="350" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="176" y="338" font-family="sans-serif" font-size="21" fill="#1c3247">Check ratings: read the maximum load for the head and the legs separately, take the lower number and confirm a</text>
+<text x="176" y="366" font-family="sans-serif" font-size="21" fill="#1c3247">ny derating at 90-degree tilt.</text>
+<rect x="88" y="412" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="460" r="22" fill="#1f4e79"/>
+<text x="132" y="468" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="176" y="456" font-family="sans-serif" font-size="21" fill="#1c3247">Calculate margin and balance: total weight should stay below 80% of the lower rating; keep the lens center of </text>
+<text x="176" y="484" font-family="sans-serif" font-size="21" fill="#1c3247">gravity near the tilt axis without long overhang.</text>
+<rect x="88" y="530" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="578" r="22" fill="#1f4e79"/>
+<text x="132" y="586" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="176" y="574" font-family="sans-serif" font-size="21" fill="#1c3247">Handle wind: hang one sandbag on the center column in force-3 wind or above, drop the column or spread the leg</text>
+<text x="176" y="602" font-family="sans-serif" font-size="21" fill="#1c3247">s, and lock the head before letting go.</text>
+<text x="88" y="660" font-family="sans-serif" font-size="15" fill="#6b7a89">Check the four steps in order; diagram is illustrative, not a photo.</text>
+</svg>

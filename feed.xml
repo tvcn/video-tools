@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>工具 · TVCN</title>
+  <link href="https://tools.tvcn.org/"/>
+  <link rel="self" type="application/atom+xml" href="https://tools.tvcn.org/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://tools.tvcn.org/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>器材租赁算账：3 天拍摄租还是买的 3 个临界点</title>
+    <link href="https://tools.tvcn.org/article/article-gear-rental-math/"/>
+    <id>https://tools.tvcn.org/article/article-gear-rental-math/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 3 天拍摄、1 台相机和 2 支镜头算清租还是买：先算租金占售价比例，再看使用天数与维护成本。</summary>
+  </entry>
+  <entry>
+    <title>AI 工具链：生成、配音、渲染</title>
+    <link href="https://tools.tvcn.org/article/deep-ai-toolchain/"/>
+    <id>https://tools.tvcn.org/article/deep-ai-toolchain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>AI 工具不是一键出片；生成、配音、渲染和人工复核必须排成一条可追溯的链。</summary>
+  </entry>
+  <entry>
+    <title>3-2-1 备份：从卡到异地</title>
+    <link href="https://tools.tvcn.org/article/deep-backup-321/"/>
+    <id>https://tools.tvcn.org/article/deep-backup-321/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来。</summary>
+  </entry>
+  <entry>
+    <title>机身与镜头：一机三镜的现实组合</title>
+    <link href="https://tools.tvcn.org/article/deep-camera-lens-kit/"/>
+    <id>https://tools.tvcn.org/article/deep-camera-lens-kit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>机身决定下限，镜头决定你能拍到什么；一机三镜比一机十镜更容易拍完。</summary>
+  </entry>
+  <entry>
+    <title>器材维护：开机前、收工后与存放</title>
+    <link href="https://tools.tvcn.org/article/deep-camera-maintenance/"/>
+    <id>https://tools.tvcn.org/article/deep-camera-maintenance/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>器材故障多数不是突然发生，是长期忽略；把检查、清洁、存放和记录做成固定动作，才不靠运气。</summary>
+  </entry>
+  <entry>
+    <title>灯光安全：电、热、坠与承重</title>
+    <link href="https://tools.tvcn.org/article/deep-lighting-safety/"/>
+    <id>https://tools.tvcn.org/article/deep-lighting-safety/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>灯光安全不是一句小心，是算电、算热、算坠、算承重；四件事任何一件超限，灯就不该开。</summary>
+  </entry>
+  <entry>
+    <title>直播链：无线、监看、时码</title>
+    <link href="https://tools.tvcn.org/article/deep-live-stream-chain/"/>
+    <id>https://tools.tvcn.org/article/deep-live-stream-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>直播不是把相机接上电脑；无线、监看、时码和备份任何一环断了，现场就停。</summary>
+  </entry>
+  <entry>
+    <title>现场声音链：从麦克风到备份</title>
+    <link href="https://tools.tvcn.org/article/deep-location-sound-chain/"/>
+    <id>https://tools.tvcn.org/article/deep-location-sound-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>现场声音不是一支麦克风，而是麦克风、无线、录音机、备份和场记的一条链。</summary>
+  </entry>
+  <entry>
+    <title>单灯套装：柔光、反光、色温</title>
+    <link href="https://tools.tvcn.org/article/deep-one-light-kit/"/>
+    <id>https://tools.tvcn.org/article/deep-one-light-kit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>一盏灯够不够，不取决于灯，而取决于柔光面积、反光位置和色温是否统一。</summary>
+  </entry>
+  <entry>
+    <title>后期工作站：NLE、代理、节点</title>
+    <link href="https://tools.tvcn.org/article/deep-post-workstation/"/>
+    <id>https://tools.tvcn.org/article/deep-post-workstation/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>工作站不是配置单，而是 NLE、代理、缓存和节点在同一个项目里不打架。</summary>
+  </entry>
+  <entry>
+    <title>存储链：卡、SSD、NAS 与 LTO</title>
+    <link href="https://tools.tvcn.org/article/deep-storage-chain/"/>
+    <id>https://tools.tvcn.org/article/deep-storage-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>存储不是买一块硬盘，而是从卡到工作盘、备份盘和离线介质的一条链。</summary>
+  </entry>
+  <entry>
+    <title>画幅像素换算：1920×1080 裁 9:16 还剩多少像素</title>
+    <link href="https://tools.tvcn.org/article/tool-aspect-pixel-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-aspect-pixel-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>横屏 1920×1080 直接裁 9:16 只剩 607×1080，损失约 68.4% 宽度；要交竖屏 1080×1920 必须用竖屏重拍或超采，不是放大裁切。</summary>
+  </entry>
+  <entry>
+    <title>音频线材选择：长距离 XLR 与 3.5mm 怎么选</title>
+    <link href="https://tools.tvcn.org/article/tool-audio-cable-xlr/"/>
+    <id>https://tools.tvcn.org/article/tool-audio-cable-xlr/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>音频线按距离和电平选：话筒到录音机 10 米内用平衡 XLR，3.5mm 非平衡线超过 3 米容易吃电流声，转接时用短转接加长 XLR，不整段换头。</summary>
+  </entry>
+  <entry>
+    <title>录音增益分级：把峰值定在 -12dBFS 的 3 步设置</title>
+    <link href="https://tools.tvcn.org/article/tool-audio-gain-staging/"/>
+    <id>https://tools.tvcn.org/article/tool-audio-gain-staging/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>录音增益分 3 步：先把输入衰减打开、让正常说话峰值落在 -12dBFS、环境声落在 -50 到 -40dBFS，检查耳机不失真。</summary>
+  </entry>
+  <entry>
+    <title>电池续航计算：4 块 50Wh 能撑几小时怎么算</title>
+    <link href="https://tools.tvcn.org/article/tool-battery-runtime-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-battery-runtime-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>外拍电池按功率算时长：每块 50Wh 可用 80%，相机加监视器加无线麦总功率 28W，4 块能撑约 5.7 小时，低温再打 8 折。</summary>
+  </entry>
+  <entry>
+    <title>预算削减工具：砍 10% 时先动哪 3 项</title>
+    <link href="https://tools.tvcn.org/article/tool-budget-trim/"/>
+    <id>https://tools.tvcn.org/article/tool-budget-trim/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给 10 万元短片预算砍 10% 用的工具：先从住宿、车辆、器材升级 3 项动刀，保住安全和后期。</summary>
+  </entry>
+  <entry>
+    <title>通告单雨天版：把 2 小时转场真的排进时间表</title>
+    <link href="https://tools.tvcn.org/article/tool-call-sheet-rain-plan/"/>
+    <id>https://tools.tvcn.org/article/tool-call-sheet-rain-plan/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>通告单别只写“雨天另议”：前一天按逐小时降雨概率排 2 个方案，主方案写室外镜头切点，备选方案把室内保底镜头前移 2 小时并换集合地点。</summary>
+  </entry>
+  <entry>
+    <title>小团队报价：3 人 2 天拍摄怎么算不亏的人工成本</title>
+    <link href="https://tools.tvcn.org/article/tool-crew-rate-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-crew-rate-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>报价先算人工全成本：摄影师、灯光、录音 3 人日费率分别 2000/1500/1500 元，2 天人工 10000 元，加器材与税后除以 0.7 预留利润与返工。</summary>
+  </entry>
+  <entry>
+    <title>小团队分工检查工具：4 人拍 1 天各担 3 件事</title>
+    <link href="https://tools.tvcn.org/article/tool-crew-role-check/"/>
+    <id>https://tools.tvcn.org/article/tool-crew-role-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给 4 人小团队拍 1 天用的分工工具：列出每人负责的 3 件事、备份人选和交接时间，避免现场没人做。</summary>
+  </entry>
+  <entry>
+    <title>平台交付规格：竖屏 3 个常见被拒原因与修正</title>
+    <link href="https://tools.tvcn.org/article/tool-delivery-spec-check/"/>
+    <id>https://tools.tvcn.org/article/tool-delivery-spec-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>竖屏视频被平台压缩或拒收，先查 3 项：分辨率不是 1080×1920、码率过高导致二次压缩、音轨不是 AAC 立体声 48kHz；按平台规格导出再上传。</summary>
+  </entry>
+  <entry>
+    <title>对焦距离与景深：85mm f/2 在 3 米处清晰范围有多深</title>
+    <link href="https://tools.tvcn.org/article/tool-focus-distance-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-focus-distance-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>景深可按公式粗算：85mm f/2 对焦 3 米，35mm 全画幅弥散圈 0.03mm 时景深约 0.15 米，前后各约 7–8 厘米，拍人像要控走位。</summary>
+  </entry>
+  <entry>
+    <title>领夹麦隐形检查：3 种衣领的固定位置与摩擦测试</title>
+    <link href="https://tools.tvcn.org/article/tool-lav-visibility-check/"/>
+    <id>https://tools.tvcn.org/article/tool-lav-visibility-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>领夹麦别只看藏得住：衬衫领口、毛衣门襟、T 恤领边 3 种位置各有固定法，录 30 秒转头与走动，摩擦声超过说话声才换位。</summary>
+  </entry>
+  <entry>
+    <title>灯光功率与插座：3 盏 300W 灯 10A 插座够不够</title>
+    <link href="https://tools.tvcn.org/article/tool-light-power-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-light-power-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>外拍接电先算电流：3 盏 300W LED 共 900W，220V 下约 4.1A，10A 插座只用了 41%，但启动峰值与延长线压降要留 20% 余量。</summary>
+  </entry>
+  <entry>
+    <title>灯光距离平方定律：灯退远 1 倍亮度变成多少</title>
+    <link href="https://tools.tvcn.org/article/tool-lighting-distance-squares/"/>
+    <id>https://tools.tvcn.org/article/tool-lighting-distance-squares/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>灯光距离翻倍亮度变成 1/4：1 米处 f/4，2 米处要开大 2 档到 f/2 才一样亮；柔光时距离也改变光的软硬，近 1 米比 2 米更柔。</summary>
+  </entry>
+  <entry>
+    <title>勘景记录工具：1 个场地 6 项 30 分钟查完</title>
+    <link href="https://tools.tvcn.org/article/tool-location-scout-sheet/"/>
+    <id>https://tools.tvcn.org/article/tool-location-scout-sheet/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给勘景用的 1 页工具：30 分钟内记录 1 个场地的光线、电源、噪声、进出、撤场和医院 6 项，并给 1 个直接结论。</summary>
+  </entry>
+  <entry>
+    <title>监看亮度选择：1000nit 还是 2000nit 取决于环境照度</title>
+    <link href="https://tools.tvcn.org/article/tool-monitor-brightness-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-monitor-brightness-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>户外监看按环境照度选亮度：树荫约 1 万 lux 选 1000nit 够用，正午阳光 5 万 lux 以上需 2000nit 并加遮光罩，同时核对电池消耗。</summary>
+  </entry>
+  <entry>
+    <title>ND 减光档位：1/1000 秒想降到 1/50 要几档</title>
+    <link href="https://tools.tvcn.org/article/tool-nd-stops-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-nd-stops-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>ND 档位按每档减半算：1/1000 到 1/50 相差 20 倍，log2(20) ≈ 4.32，选 5 档 ND 后快门变 1/31，再靠 ISO 或光圈微调。</summary>
+  </entry>
+  <entry>
+    <title>拍摄日时间块工具：8 小时拍 6 场的 30 分钟块</title>
+    <link href="https://tools.tvcn.org/article/tool-shoot-day-timer/"/>
+    <id>https://tools.tvcn.org/article/tool-shoot-day-timer/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给拍摄日排时间块用的计算工具：把 8 小时拆成 16 个 30 分钟块，先锁换场、吃饭和 6 场拍摄占用块数。</summary>
+  </entry>
+  <entry>
+    <title>存储卡可录时长：128GB 在 200Mbps 下能录多久</title>
+    <link href="https://tools.tvcn.org/article/tool-storage-time-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-storage-time-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>存储卡时长把 Mbps 换成 MB/s 再除：200Mbps = 25MB/s，128GB 按 119GiB 可用算约 81 分钟；双卡备份时本机卡只算 1 份有效容量。</summary>
+  </entry>
+  <entry>
+    <title>声画偏移计算：24fps 与 23.976fps 差多少帧会飘</title>
+    <link href="https://tools.tvcn.org/article/tool-sync-drift-calc/"/>
+    <id>https://tools.tvcn.org/article/tool-sync-drift-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>双系统录音采样率一致也会飘：24fps 素材按 23.976 解释，每 1000 帧差 1 帧，10 分钟约差 0.6 秒，必须在剪辑时统一帧率。</summary>
+  </entry>
+</feed>

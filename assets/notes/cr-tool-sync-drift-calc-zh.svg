@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="声画偏移计算：24fps 与 23.976fps 差多少帧会飘 — 声画偏移计算：24fps 与 23.976fps 差多少帧会飘">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#1f4e79"/>
+<text x="88" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">声画偏移计算：24fps 与 23.976fps 差多少帧会飘</text>
+<text x="88" y="136" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · 制作检查图</text>
+<line x1="88" y1="154" x2="1192" y2="154" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="176" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="224" r="22" fill="#1f4e79"/>
+<text x="132" y="232" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="176" y="220" font-family="sans-serif" font-size="21" fill="#1c3247">先查项目帧率：在时间线设置里确认序列帧率与相机一致，24 与 23.976 不能混用同一序列。</text>
+<rect x="88" y="294" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="342" r="22" fill="#1f4e79"/>
+<text x="132" y="350" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="176" y="338" font-family="sans-serif" font-size="21" fill="#1c3247">算理论漂移：时长（秒）× 帧率 × 0.001 = 漂移帧数；24fps 10 分钟即 600 × 24 × 0.001 = 14.4 帧。</text>
+<rect x="88" y="412" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="460" r="22" fill="#1f4e79"/>
+<text x="132" y="468" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="176" y="456" font-family="sans-serif" font-size="21" fill="#1c3247">做首尾对拍：在起点和 9 分钟处各拍 1 次合板，回放看波形或口型偏差是否接近计算值。</text>
+<rect x="88" y="530" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="578" r="22" fill="#1f4e79"/>
+<text x="132" y="586" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="176" y="574" font-family="sans-serif" font-size="21" fill="#1c3247">校正或重链：若漂移超过 1 帧半，用剪辑软件按帧率重解释素材，或重新生成正确帧率代理再链接。</text>
+<text x="88" y="660" font-family="sans-serif" font-size="15" fill="#6b7a89">按本页四步顺序检查；图为制作示意，不是实拍。</text>
+</svg>

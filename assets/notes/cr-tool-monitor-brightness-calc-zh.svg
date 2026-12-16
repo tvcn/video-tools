@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="监看亮度选择：1000nit 还是 2000nit 取决于环境照度 — 监看亮度选择：1000nit 还是 2000nit 取决于环境照度">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#1f4e79"/>
+<text x="88" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">监看亮度选择：1000nit 还是 2000nit 取决于环境照度</text>
+<text x="88" y="136" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · 制作检查图</text>
+<line x1="88" y1="154" x2="1192" y2="154" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="176" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="224" r="22" fill="#1f4e79"/>
+<text x="132" y="232" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="176" y="220" font-family="sans-serif" font-size="21" fill="#1c3247">测环境：用手机照度计或现场相机测光读环境照度 lux，分别在阴影、逆光和正午直射 3 处记录。</text>
+<rect x="88" y="294" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="342" r="22" fill="#1f4e79"/>
+<text x="132" y="350" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="176" y="338" font-family="sans-serif" font-size="21" fill="#1c3247">选亮度：照度 1 万 lux 以下选 1000nit，1 万到 5 万 lux 选 1500nit 并加遮光罩，5 万 lux 以上选 2000nit。</text>
+<rect x="88" y="412" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="460" r="22" fill="#1f4e79"/>
+<text x="132" y="468" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="176" y="456" font-family="sans-serif" font-size="21" fill="#1c3247">算电量：查监视器额定功率，2000nit 档若比 1000nit 多 8W，按电池可用 Wh 除总功率重算续航。</text>
+<rect x="88" y="530" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="578" r="22" fill="#1f4e79"/>
+<text x="132" y="586" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="176" y="574" font-family="sans-serif" font-size="21" fill="#1c3247">现场复核：在阳光下站到机器位置看屏幕，确认暗部细节能看见且不过曝，再锁亮度与背光不掉电。</text>
+<text x="88" y="660" font-family="sans-serif" font-size="15" fill="#6b7a89">按本页四步顺序检查；图为制作示意，不是实拍。</text>
+</svg>

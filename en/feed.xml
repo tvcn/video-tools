@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Tools · TVCN</title>
+  <link href="https://tools.tvcn.org/en/"/>
+  <link rel="self" type="application/atom+xml" href="https://tools.tvcn.org/en/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://tools.tvcn.org/en/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>Gear rental math: 3 break-even points for renting versus buying over a 3-day shoot</title>
+    <link href="https://tools.tvcn.org/en/article/article-gear-rental-math/"/>
+    <id>https://tools.tvcn.org/en/article/article-gear-rental-math/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Work out rent versus buy for a three-day shoot with one camera and two lenses: compare rental share of price, usage days and maintenance cost.</summary>
+  </entry>
+  <entry>
+    <title>AI toolchain: generation, voice, render</title>
+    <link href="https://tools.tvcn.org/en/article/deep-ai-toolchain/"/>
+    <id>https://tools.tvcn.org/en/article/deep-ai-toolchain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>AI tools are not one-click films; generation, voice, render and human review need a traceable chain.</summary>
+  </entry>
+  <entry>
+    <title>3-2-1 backup: from card to off-site</title>
+    <link href="https://tools.tvcn.org/en/article/deep-backup-321/"/>
+    <id>https://tools.tvcn.org/en/article/deep-backup-321/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Backup is not one copy; three copies, two media types and one off-site copy bring footage home.</summary>
+  </entry>
+  <entry>
+    <title>Camera and lens kit: one body, three lenses</title>
+    <link href="https://tools.tvcn.org/en/article/deep-camera-lens-kit/"/>
+    <id>https://tools.tvcn.org/en/article/deep-camera-lens-kit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>The body sets the floor; lenses decide what you can capture. One body and three lenses finish more often.</summary>
+  </entry>
+  <entry>
+    <title>Gear Maintenance: Before Call, After Wrap, In Storage</title>
+    <link href="https://tools.tvcn.org/en/article/deep-camera-maintenance/"/>
+    <id>https://tools.tvcn.org/en/article/deep-camera-maintenance/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.</summary>
+  </entry>
+  <entry>
+    <title>Lighting Safety: Power, Heat, Falls, Load</title>
+    <link href="https://tools.tvcn.org/en/article/deep-lighting-safety/"/>
+    <id>https://tools.tvcn.org/en/article/deep-lighting-safety/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Lighting safety is not &quot;be careful&quot;. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.</summary>
+  </entry>
+  <entry>
+    <title>Live chain: wireless, monitoring, timecode</title>
+    <link href="https://tools.tvcn.org/en/article/deep-live-stream-chain/"/>
+    <id>https://tools.tvcn.org/en/article/deep-live-stream-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Live is not camera-to-laptop; wireless, monitoring, timecode and backup are one chain.</summary>
+  </entry>
+  <entry>
+    <title>Location sound chain: mic to backup</title>
+    <link href="https://tools.tvcn.org/en/article/deep-location-sound-chain/"/>
+    <id>https://tools.tvcn.org/en/article/deep-location-sound-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Location sound is not one microphone; it is mic, wireless, recorder, backup and log.</summary>
+  </entry>
+  <entry>
+    <title>One-light kit: softbox, reflector, colour</title>
+    <link href="https://tools.tvcn.org/en/article/deep-one-light-kit/"/>
+    <id>https://tools.tvcn.org/en/article/deep-one-light-kit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>One light is enough only when soft area, bounce position and colour temperature agree.</summary>
+  </entry>
+  <entry>
+    <title>Post workstation: NLE, proxies, nodes</title>
+    <link href="https://tools.tvcn.org/en/article/deep-post-workstation/"/>
+    <id>https://tools.tvcn.org/en/article/deep-post-workstation/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A workstation is not a spec sheet; NLE, proxies, cache and nodes must not fight in one project.</summary>
+  </entry>
+  <entry>
+    <title>Storage chain: card, SSD, NAS and LTO</title>
+    <link href="https://tools.tvcn.org/en/article/deep-storage-chain/"/>
+    <id>https://tools.tvcn.org/en/article/deep-storage-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Storage is not one drive; it is a chain from card to work disk, backup and offline media.</summary>
+  </entry>
+  <entry>
+    <title>Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16</title>
+    <link href="https://tools.tvcn.org/en/article/tool-aspect-pixel-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-aspect-pixel-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Cropping 1,920 by 1,080 directly to 9:16 leaves only 607 by 1,080, losing about 68.4% of width; delivering 1,080 by 1,920 vertical requires vertical capture or a larger sensor crop, not upscaling.</summary>
+  </entry>
+  <entry>
+    <title>Audio cables: choosing XLR versus 3.5mm over distance</title>
+    <link href="https://tools.tvcn.org/en/article/tool-audio-cable-xlr/"/>
+    <id>https://tools.tvcn.org/en/article/tool-audio-cable-xlr/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Choose audio cable by distance and level: balanced XLR up to ten meters from mic to recorder, unbalanced 3.5mm becomes hum-prone past three meters, so use a short adapter into long XLR rather than re-terminating the whole run.</summary>
+  </entry>
+  <entry>
+    <title>Gain staging for location sound: three steps to land peaks at -12dBFS</title>
+    <link href="https://tools.tvcn.org/en/article/tool-audio-gain-staging/"/>
+    <id>https://tools.tvcn.org/en/article/tool-audio-gain-staging/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Set location gain in three steps: engage pad if needed, place normal speech peaks at -12dBFS and room tone between -50 and -40dBFS, then verify on headphones without distortion.</summary>
+  </entry>
+  <entry>
+    <title>Battery runtime math: how many hours four 50Wh packs really power</title>
+    <link href="https://tools.tvcn.org/en/article/tool-battery-runtime-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-battery-runtime-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Estimate battery runtime by power: each 50Wh pack yields 80 percent usable energy; a camera, monitor and wireless receiver drawing 28W total gives about 5.7 hours from four packs, then derate eight percent for cold.</summary>
+  </entry>
+  <entry>
+    <title>Budget trim tool: which 3 lines to cut first when trimming 10%</title>
+    <link href="https://tools.tvcn.org/en/article/tool-budget-trim/"/>
+    <id>https://tools.tvcn.org/en/article/tool-budget-trim/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A tool for cutting 10% from a CNY 100,000 short-film budget: trim accommodation, vehicles and gear upgrades first, protecting safety and post.</summary>
+  </entry>
+  <entry>
+    <title>Rain-day call sheets: placing a real two-hour weather move in the schedule</title>
+    <link href="https://tools.tvcn.org/en/article/tool-call-sheet-rain-plan/"/>
+    <id>https://tools.tvcn.org/en/article/tool-call-sheet-rain-plan/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A call sheet should not say rain to be discussed: the day before, build two plans from hourly rain probability, the main plan timing exterior cuts and the backup moving indoor safety shots two hours earlier with a new meeting point.</summary>
+  </entry>
+  <entry>
+    <title>Small-crew quoting: pricing three people for two shoot days without losing money</title>
+    <link href="https://tools.tvcn.org/en/article/tool-crew-rate-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-crew-rate-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A safe quote starts from fully loaded labour: a camera operator, gaffer and sound recordist at 2,000, 1,500 and 1,500 yuan per day cost 10,000 yuan for two days; add kit and tax, then divide by 0.7 for margin and revision risk.</summary>
+  </entry>
+  <entry>
+    <title>Small-crew role check tool: 4 people, 3 duties each for one day</title>
+    <link href="https://tools.tvcn.org/en/article/tool-crew-role-check/"/>
+    <id>https://tools.tvcn.org/en/article/tool-crew-role-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A role tool for a four-person, one-day shoot: list three duties per person, a backup and handoff times so nothing is left unowned.</summary>
+  </entry>
+  <entry>
+    <title>Platform delivery specs: three common vertical rejection causes and fixes</title>
+    <link href="https://tools.tvcn.org/en/article/tool-delivery-spec-check/"/>
+    <id>https://tools.tvcn.org/en/article/tool-delivery-spec-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>When a vertical upload looks crushed or is rejected, check three things first: resolution not 1,080 by 1,920, bitrate too high triggering recompression and audio not AAC stereo at 48kHz; export to platform spec before uploading.</summary>
+  </entry>
+  <entry>
+    <title>Focus distance and depth of field: how deep 85mm at f/2 is at three meters</title>
+    <link href="https://tools.tvcn.org/en/article/tool-focus-distance-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-focus-distance-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Estimate depth of field with a formula: an 85mm lens at f/2 focused at three meters on full-frame with a 0.03mm circle of confusion has about 0.15 meters total, roughly seven to eight centimeters each way, so portrait blocking must be tight.</summary>
+  </entry>
+  <entry>
+    <title>Lav mic concealment: three collar types and the rub test</title>
+    <link href="https://tools.tvcn.org/en/article/tool-lav-visibility-check/"/>
+    <id>https://tools.tvcn.org/en/article/tool-lav-visibility-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Concealing a lav is not just hiding it: shirt placket, sweater button band and T-shirt collar each need a different mount; record 30 seconds of turning and walking and move the mic if rustle approaches speech level.</summary>
+  </entry>
+  <entry>
+    <title>Light power and circuits: whether one 10A outlet carries three 300W lamps</title>
+    <link href="https://tools.tvcn.org/en/article/tool-light-power-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-light-power-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Check current before plugging lights in: three 300W LEDs draw 900W, about 4.1A at 220V, or 41% of a 10A outlet, yet inrush and extension-cord voltage drop still need a 20% margin.</summary>
+  </entry>
+  <entry>
+    <title>Lighting inverse square: what happens to brightness when a lamp moves twice as far</title>
+    <link href="https://tools.tvcn.org/en/article/tool-lighting-distance-squares/"/>
+    <id>https://tools.tvcn.org/en/article/tool-lighting-distance-squares/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Doubling lamp distance quarters brightness: f/4 at one meter needs f/2 at two meters, two stops more; distance also changes softness, so one meter is softer than two.</summary>
+  </entry>
+  <entry>
+    <title>Location scout tool: 6 checks in 30 minutes per location</title>
+    <link href="https://tools.tvcn.org/en/article/tool-location-scout-sheet/"/>
+    <id>https://tools.tvcn.org/en/article/tool-location-scout-sheet/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A one-page scout tool: in 30 minutes log light, power, noise, access, wrap and hospital for one location, then give a clear verdict.</summary>
+  </entry>
+  <entry>
+    <title>Monitor brightness: choosing 1,000 or 2,000 nits from ambient light</title>
+    <link href="https://tools.tvcn.org/en/article/tool-monitor-brightness-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-monitor-brightness-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Choose monitor brightness from ambient light: about 10,000 lux under shade is fine at 1,000 nits, while 50,000 lux or more at noon needs 2,000 nits plus a hood and a battery budget.</summary>
+  </entry>
+  <entry>
+    <title>ND stops: how many stops take 1/1000 to 1/50</title>
+    <link href="https://tools.tvcn.org/en/article/tool-nd-stops-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-nd-stops-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>ND stops halve light each step: getting from 1/1000 to 1/50 is a 20-fold change, log2(20) is about 4.32, so a 5-stop ND lands at 1/31 and small ISO or iris tweaks finish the match.</summary>
+  </entry>
+  <entry>
+    <title>Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours</title>
+    <link href="https://tools.tvcn.org/en/article/tool-shoot-day-timer/"/>
+    <id>https://tools.tvcn.org/en/article/tool-shoot-day-timer/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A calculator for shoot-day time blocks: split 8 hours into 16 half-hour blocks and lock blocks for moves, meals and six scenes.</summary>
+  </entry>
+  <entry>
+    <title>Card recording time: how long 128GB lasts at 200Mbps</title>
+    <link href="https://tools.tvcn.org/en/article/tool-storage-time-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-storage-time-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Card runtime converts Mbps to MB/s before dividing: 200Mbps is 25MB/s, and 128GB gives about 119GiB usable, roughly 81 minutes; with dual-card backup count only one usable copy.</summary>
+  </entry>
+  <entry>
+    <title>Sync drift math: how many frames 24fps and 23.976fps drift apart</title>
+    <link href="https://tools.tvcn.org/en/article/tool-sync-drift-calc/"/>
+    <id>https://tools.tvcn.org/en/article/tool-sync-drift-calc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Dual-system audio can drift even with matching sample rates: interpreting 24fps footage at 23.976 shifts one frame per 1,000, about 0.6 seconds over ten minutes, so set one frame rate before editing.</summary>
+  </entry>
+</feed>

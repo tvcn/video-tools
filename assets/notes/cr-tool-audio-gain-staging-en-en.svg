@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Gain staging for location sound: three steps to land peaks at -12dBFS — Gain staging for location sound: three steps to land peaks at -12dBFS">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#1f4e79"/>
+<text x="88" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Gain staging for location sound: three</text>
+<text x="88" y="136" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · Production check diagram</text>
+<line x1="88" y1="154" x2="1192" y2="154" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="176" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="224" r="22" fill="#1f4e79"/>
+<text x="132" y="232" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="176" y="220" font-family="sans-serif" font-size="21" fill="#1c3247">Set pad and power: match the mic sensitivity with a -10dB pad or low gain setting, and confirm 48V phantom or </text>
+<text x="176" y="248" font-family="sans-serif" font-size="21" fill="#1c3247">wireless receiver output matches.</text>
+<rect x="88" y="294" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="342" r="22" fill="#1f4e79"/>
+<text x="132" y="350" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="176" y="338" font-family="sans-serif" font-size="21" fill="#1c3247">Normal speech: ask the subject to speak 10 seconds at normal volume and turn input gain until peaks sit near -</text>
+<text x="176" y="366" font-family="sans-serif" font-size="21" fill="#1c3247">12dBFS, below the yellow zone.</text>
+<rect x="88" y="412" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="460" r="22" fill="#1f4e79"/>
+<text x="132" y="468" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="176" y="456" font-family="sans-serif" font-size="21" fill="#1c3247">Check noise and headroom: listen to 10 quiet seconds with noise below -60dBFS and keep the loudest laugh under</text>
+<text x="176" y="484" font-family="sans-serif" font-size="21" fill="#1c3247"> -6dBFS to avoid clipping.</text>
+<rect x="88" y="530" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="578" r="22" fill="#1f4e79"/>
+<text x="132" y="586" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="176" y="574" font-family="sans-serif" font-size="21" fill="#1c3247">Lock gain and replay: switch off auto level, record 30 seconds, monitor on headphones for sibilance and plosiv</text>
+<text x="176" y="602" font-family="sans-serif" font-size="21" fill="#1c3247">es, and log the knob position.</text>
+<text x="88" y="660" font-family="sans-serif" font-size="15" fill="#6b7a89">Check the four steps in order; diagram is illustrative, not a photo.</text>
+</svg>

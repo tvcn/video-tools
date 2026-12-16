@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
+<title>Battery runtime math: how many hours four 50Wh packs really power · TVCN</title>
+<meta name="description" content="Estimate battery runtime by power: each 50Wh pack yields 80 percent usable energy; a camera, monitor and wireless receiver drawing 28W total gives about 5.7 hou">
+
+<meta name="author" content="TVCN Tools Desk">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.tvcn.org/en/article/tool-battery-runtime-calc/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.tvcn.org/article/tool-battery-runtime-calc/">
+<link rel="alternate" hreflang="en" href="https://tools.tvcn.org/en/article/tool-battery-runtime-calc/">
+<link rel="alternate" hreflang="x-default" href="https://tools.tvcn.org/article/tool-battery-runtime-calc/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Battery runtime math: how many hours four 50Wh packs really power · TVCN">
+<meta property="og:description" content="Estimate battery runtime by power: each 50Wh pack yields 80 percent usable energy; a camera, monitor and wireless receiver drawing 28W total gives about 5.7 hou">
+<meta property="og:url" content="https://tools.tvcn.org/en/article/tool-battery-runtime-calc/">
+<meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
+<meta property="og:image:alt" content="Battery runtime math: how many hours four 50Wh packs really power">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Battery runtime math: how many hours four 50Wh packs really power · TVCN">
+<meta name="twitter:description" content="Estimate battery runtime by power: each 50Wh pack yields 80 percent usable energy; a camera, monitor and wireless receiver drawing 28W total gives about 5.7 hou">
+<meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
+<meta name="twitter:image:alt" content="Battery runtime math: how many hours four 50Wh packs really power">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Battery runtime math: how many hours four 50Wh packs really power","description":"Estimate battery runtime by power: each 50Wh pack yields 80 percent usable energy; a camera, monitor and wireless receiver drawing 28W total gives about 5.7 hou","image":[{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/og-cover.jpg","contentUrl":"https://tools.tvcn.org/assets/og-cover.jpg","width":1200,"height":630,"caption":"Battery runtime math: how many hours four 50Wh packs really power","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/en/image-credits/"}],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/tool-battery-runtime-calc/","publisher":{"@type":"Organization","@id":"https://tools.tvcn.org/#organization","name":"TVCN","url":"https://tools.tvcn.org/","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Battery runtime math: how many hours four 50Wh packs really power","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/tool-battery-runtime-calc/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Battery runtime math: how many hours four 50Wh packs really power","item":"https://tools.tvcn.org/en/article/tool-battery-runtime-calc/"}]}]}</script>
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="TVCN English" href="../../../en/feed.xml">
+<link rel="stylesheet" href="../../../assets/tokens.css?v=6863c66c">
+<link rel="stylesheet" href="../../../assets/article.css?v=6863c66c">
+<link rel="stylesheet" href="../../../assets/reading.css?v=6863c66c">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+</head>
+<body class="static-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header">
+  <div class="static-header-inner">
+    <a class="static-brand" href="../../../en/">TVCN<span>Video Production Knowledge</span></a>
+    <nav class="static-nav site-nav" aria-label="Site navigation">
+      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">History</a>
+      <a class="icon-btn search-btn" href="../../../en/search/" aria-label="Search the library">Search</a>
+      <a class="icon-btn lang-btn" href="../../../article/tool-battery-runtime-calc/" hreflang="zh-CN">中文</a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">Theme</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Battery runtime math: how many hours four 50Wh packs really power</span></div>
+<header class="article-hero"><p class="eyebrow">Tools / Tool</p><h1>Battery runtime math: how many hours four 50Wh packs really power</h1><p class="article-deck">Estimate battery runtime by power: each 50Wh pack yields 80 percent usable energy; a camera, monitor and wireless receiver drawing 28W total gives about 5.7 hours from four packs, then derate eight percent for cold.</p><div class="article-meta"><span>Tools · gear · intermediate</span><span>TVCN editors</span><span>Edited 2026-12</span></div></header><nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading controls"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text size">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Hide contents</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance</a></li><li><a href="#section-9">Same-site next reads</a></li></ol></nav>
+
+<article class="article-body"><p>Task: for Battery runtime math: how many hours four 50Wh packs really power, Runtime equals usable energy divided by total load: four 50Wh packs at 80% usable give 160Wh, 160 / 28W is about 5.7 hours, and cold weather applies a 0.8 factor. Read it to run four steps and recompute one numeric example.</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure data-media-id="tool-battery-runtime-calc-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/cr-tool-battery-runtime-calc-en-en.svg" width="1280" height="720" alt="Four-step check diagram for Battery runtime math: how many hours four 50Wh packs really power" loading="lazy" decoding="async">
+  <figcaption>See the runtime formula: four 50Wh packs times 0.8 divided by 28W is about 5.7 hours, times 0.8 in cold. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">Start with the answer</h2>
+<p>Answer: Runtime equals usable energy divided by total load: four 50Wh packs at 80% usable give 160Wh, 160 / 28W is about 5.7 hours, and cold weather applies a 0.8 factor.</p>
+<h2 id="section-3">When to use it</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Condition</th>
+<th scope="col">How to confirm</th>
+<th scope="col">Not suitable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Creators and producers working on Battery runtime math: how many hours four 50Wh packs really power</td>
+<td>Follow the four steps and recompute the worked example</td>
+<td>Legal advice or hardware repair beyond this page</td>
+</tr>
+<tr>
+<td>About 300 seconds with Battery runtime math: how many hours four 50Wh packs really power</td>
+<td>Recalculate inputs, formula and retest from the example</td>
+<td>Projects without baseline inputs or a way to retest</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li>List loads: add nominal watts for camera, monitor, wireless receiver and recorder; if a rating is unclear, multiply measured voltage by current.</li>
+<li>Calculate usable energy: multiply each pack's rated Wh by 0.8 usable, then by the number of packs, leaving a reserve above cutoff.</li>
+<li>Divide for runtime: total usable Wh divided by total watts gives hours; for pack swaps, compute per pack and round up.</li>
+<li>Apply field correction: multiply by 0.8 for cold or heavy codecs, keep a 20% reserve and write the final hours on the call sheet.
+<a href="../../../assets/templates/tool-battery-runtime-calc-record.en.md" download>Download the record template (Markdown)</a></li>
+</ol>
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: four 50Wh packs, 80% usable, camera 15W plus monitor 8W plus wireless receiver 5W. Recalc: total load 15 + 8 + 5 = 28W; usable energy 4 x 50 x 0.8 = 160Wh; runtime 160 / 28 is about 5.71 hours; a 0.8 cold factor gives 4.57 hours and a 20% reserve leaves about 3.66 hours. Retest: one pack running 30 minutes should drop about 8.3% against prediction.</p>
+<h2 id="section-6">Decision table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">First action</th>
+<th scope="col">How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Battery runtime math: how many hours four 50Wh packs really power step 1: List loads: add nominal watts for camera, monitor, wireless receiver a drifts off target</td>
+<td>Stop at step 1, check inputs and logged evidence before continuing</td>
+<td>Redo step 1 and record one recomputable result</td>
+</tr>
+<tr>
+<td>Battery runtime math: how many hours four 50Wh packs really power step 2: Calculate usable energy: multiply each pack's rated Wh by 0.8 usable,  drifts off target</td>
+<td>Stop at step 2, check inputs and logged evidence before continuing</td>
+<td>Redo step 2 and record one recomputable result</td>
+</tr>
+<tr>
+<td>Battery runtime math: how many hours four 50Wh packs really power step 3: Divide for runtime: total usable Wh divided by total watts gives hours drifts off target</td>
+<td>Stop at step 3, check inputs and logged evidence before continuing</td>
+<td>Redo step 3 and record one recomputable result</td>
+</tr>
+<tr>
+<td>Battery runtime math: how many hours four 50Wh packs really power step 4: Apply field correction: multiply by 0.8 for cold or heavy codecs, keep drifts off target</td>
+<td>Stop at step 4, check inputs and logged evidence before continuing</td>
+<td>Redo step 4 and record one recomputable result</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">Failure and fix</h2>
+<ul>
+<li>Symptom: List loads: add nominal watts for camera, monitor, wireless  leaves no checkable record; Cause: Step 1 inputs and criteria were skipped; Fix: Redo step 1 with one input, one calculation and one retest.</li>
+<li>Symptom: Calculate usable energy: multiply each pack's rated Wh by 0. leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.</li>
+<li>Symptom: Divide for runtime: total usable Wh divided by total watts g leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.</li>
+</ul>
+<h2 id="section-8">Acceptance</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 1 done: List loads: add nominal watts for camera, monitor, wireless receiver and recorder; if a rating is unclear, multiply measured voltage by current.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 2 done: Calculate usable energy: multiply each pack's rated Wh by 0.8 usable, then by the number of packs, leaving a reserve above cutoff.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 3 done: Divide for runtime: total usable Wh divided by total watts gives hours; for pack swaps, compute per pack and round up.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 4 done: Apply field correction: multiply by 0.8 for cold or heavy codecs, keep a 20% reserve and write the final hours on the call sheet.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Recompute the worked example once and retest within the stated tolerance</span></label></li>
+</ul>
+<h2 id="section-9">Same-site next reads</h2>
+<p><a href="../tool-light-power-calc/">Light power and circuits: whether one 10A outlet carries three 300W lamps</a> · <a href="../tool-nd-stops-calc/">ND stops: how many stops take 1/1000 to 1/50</a></p>
+<p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">Author and exercise note</p><span class="mono">2026-12-16</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN editors</p></div><div><b>Nature</b><p>TVCN editorial content; experience notes cover only the stated conditions and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and values follow the page source block and original references.</p></div></div></aside>
+<aside class="article-sources" data-source-kind="experience">
+<div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
+<p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Experience note: this is a TVCN teaching exercise. Values, steps and filenames are exercise settings, not field measurements or client results; method limits follow the linked TVCN guides.</p></aside>
+<div class="related"><a href="https://tools.tvcn.org/en/article/call-sheet/">Call Sheet: One Page, One Plan</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://tools.tvcn.org/en/article/budget-map/">Budget: Four Buckets, One Decision</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/tool-audio-gain-staging/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">Report an issue</a>
+    <a href="../../../en/article/tool-budget-trim/">Next →</a>
+  </nav>
+</main>
+<footer class="static-footer">
+  <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
+  <div class="static-footer-inner">
+    <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/image-credits/">Image credits</a> · <a href="https://tvcn.org/en/recent/">Recent</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
+  </div>
+</footer>
+<nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+<script src="../../../assets/static-ui.en.js?v=6863c66c" defer></script>
+</body>
+</html>
