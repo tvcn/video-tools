@@ -14,6 +14,13 @@
     <summary>Work out rent versus buy for a three-day shoot with one camera and two lenses: compare rental share of price, usage days and maintenance cost.</summary>
   </entry>
   <entry>
+    <title>Crew Overtime Calculator: Day Rate, Standard Hours and Late-Night Multiplier</title>
+    <link href="https://tools.tvcn.org/en/article/crew-overtime-calculator/"/>
+    <id>https://tools.tvcn.org/en/article/crew-overtime-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Calculate overtime from base day rate, a 10-hour standard day, 1.5x for added hours and 2x late night; 12 crew with three extra hours at an 800 CNY average day rate costs 4320 CNY.</summary>
+  </entry>
+  <entry>
     <title>AI toolchain: generation, voice, render</title>
     <link href="https://tools.tvcn.org/en/article/deep-ai-toolchain/"/>
     <id>https://tools.tvcn.org/en/article/deep-ai-toolchain/</id>
@@ -82,6 +89,41 @@
     <id>https://tools.tvcn.org/en/article/deep-storage-chain/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>Storage is not one drive; it is a chain from card to work disk, backup and offline media.</summary>
+  </entry>
+  <entry>
+    <title>Location Permit and Road Closure Cost Calculator</title>
+    <link href="https://tools.tvcn.org/en/article/location-permit-calculator/"/>
+    <id>https://tools.tvcn.org/en/article/location-permit-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Sum location permit, property deposit, traffic marshals and public liability insurance; a two-day shoot with 3000 CNY permit, refundable 5000 CNY deposit, 2400 CNY marshals and 1200 CNY insurance ties up 11600 CNY.</summary>
+  </entry>
+  <entry>
+    <title>Platform Loudness and True-Peak Calculator</title>
+    <link href="https://tools.tvcn.org/en/article/loudness-delivery-calculator/"/>
+    <id>https://tools.tvcn.org/en/article/loudness-delivery-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>From a -14 LUFS or -16 LUFS target, a -1 dBTP ceiling and measured values, calculate gain and headroom; a -11.2 LUFS programme needs a 2.8 dB cut to reach -14 LUFS.</summary>
+  </entry>
+  <entry>
+    <title>Proxy Media Size and Storage Calculator: Four Footprints Before Editing</title>
+    <link href="https://tools.tvcn.org/en/article/proxy-media-calculator/"/>
+    <id>https://tools.tvcn.org/en/article/proxy-media-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Estimate drive use from source bitrate, a quarter-size proxy, clip duration and backup copies; two hours of 100 Mbps 4K with quarter proxies and two backups needs about 900 GB.</summary>
+  </entry>
+  <entry>
+    <title>Shoot-Day Cost Calculator: Six Verifiable Line Items</title>
+    <link href="https://tools.tvcn.org/en/article/shoot-day-cost-calculator/"/>
+    <id>https://tools.tvcn.org/en/article/shoot-day-cost-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Turn crew, hourly rate, gear, location, meals and transport into a shoot-day cost with a 15 percent contingency; six crew over 12 hours gives a 12840 CNY baseline.</summary>
+  </entry>
+  <entry>
+    <title>Subtitle Reading Speed and Dwell Time Calculator</title>
+    <link href="https://tools.tvcn.org/en/article/subtitle-reading-calculator/"/>
+    <id>https://tools.tvcn.org/en/article/subtitle-reading-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Use characters per line, characters per second and a 1.2-second minimum dwell to split subtitles; 28 Chinese characters at 6.5 CPS need 4.3 seconds, so two 14-character lines still test the limit.</summary>
   </entry>
   <entry>
     <title>Aspect pixel math: how many pixels remain cropping 1920x1080 to 9:16</title>
@@ -173,47 +215,5 @@
     <id>https://tools.tvcn.org/en/article/tool-lighting-distance-squares/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>Doubling lamp distance quarters brightness: f/4 at one meter needs f/2 at two meters, two stops more; distance also changes softness, so one meter is softer than two.</summary>
-  </entry>
-  <entry>
-    <title>Location scout tool: 6 checks in 30 minutes per location</title>
-    <link href="https://tools.tvcn.org/en/article/tool-location-scout-sheet/"/>
-    <id>https://tools.tvcn.org/en/article/tool-location-scout-sheet/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>A one-page scout tool: in 30 minutes log light, power, noise, access, wrap and hospital for one location, then give a clear verdict.</summary>
-  </entry>
-  <entry>
-    <title>Monitor brightness: choosing 1,000 or 2,000 nits from ambient light</title>
-    <link href="https://tools.tvcn.org/en/article/tool-monitor-brightness-calc/"/>
-    <id>https://tools.tvcn.org/en/article/tool-monitor-brightness-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Choose monitor brightness from ambient light: about 10,000 lux under shade is fine at 1,000 nits, while 50,000 lux or more at noon needs 2,000 nits plus a hood and a battery budget.</summary>
-  </entry>
-  <entry>
-    <title>ND stops: how many stops take 1/1000 to 1/50</title>
-    <link href="https://tools.tvcn.org/en/article/tool-nd-stops-calc/"/>
-    <id>https://tools.tvcn.org/en/article/tool-nd-stops-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>ND stops halve light each step: getting from 1/1000 to 1/50 is a 20-fold change, log2(20) is about 4.32, so a 5-stop ND lands at 1/31 and small ISO or iris tweaks finish the match.</summary>
-  </entry>
-  <entry>
-    <title>Shoot-day time-block tool: 30-minute blocks for 6 scenes in 8 hours</title>
-    <link href="https://tools.tvcn.org/en/article/tool-shoot-day-timer/"/>
-    <id>https://tools.tvcn.org/en/article/tool-shoot-day-timer/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>A calculator for shoot-day time blocks: split 8 hours into 16 half-hour blocks and lock blocks for moves, meals and six scenes.</summary>
-  </entry>
-  <entry>
-    <title>Card recording time: how long 128GB lasts at 200Mbps</title>
-    <link href="https://tools.tvcn.org/en/article/tool-storage-time-calc/"/>
-    <id>https://tools.tvcn.org/en/article/tool-storage-time-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Card runtime converts Mbps to MB/s before dividing: 200Mbps is 25MB/s, and 128GB gives about 119GiB usable, roughly 81 minutes; with dual-card backup count only one usable copy.</summary>
-  </entry>
-  <entry>
-    <title>Sync drift math: how many frames 24fps and 23.976fps drift apart</title>
-    <link href="https://tools.tvcn.org/en/article/tool-sync-drift-calc/"/>
-    <id>https://tools.tvcn.org/en/article/tool-sync-drift-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>Dual-system audio can drift even with matching sample rates: interpreting 24fps footage at 23.976 shifts one frame per 1,000, about 0.6 seconds over ten minutes, so set one frame rate before editing.</summary>
   </entry>
 </feed>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="平台响度与真峰值计算器：先定目标再压限">
+<rect width="1280" height="720" fill="#f6f1e7"/>
+<rect x="0" y="0" width="1280" height="12" fill="#1b1a17"/>
+<text x="56" y="78" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1b1a17">平台响度与真峰值计算器：先定目标再压限</text>
+<text x="56" y="116" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#b04421">开工三步核对</text>
+<rect x="56" y="156" width="372" height="440" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="56" y="156" width="372" height="10" rx="5" fill="#b04421"/>
+<circle cx="108" cy="222" r="26" fill="#b04421"/>
+<text x="108" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">1</text>
+<text x="82" y="290" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">写清任务与限制：不得改变对白清晰度且只</text>
+<text x="82" y="320" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">能做线性增益与轻量限幅</text>
+<text x="82" y="500" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#b04421">判据：综合响度与真峰值偏差 目标 ±1 </text>
+<text x="82" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#b04421">LUFS 且 ≤−1 dBTP</text>
+<rect x="454" y="156" width="372" height="440" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="454" y="156" width="372" height="10" rx="5" fill="#2f6b5e"/>
+<circle cx="506" cy="222" r="26" fill="#2f6b5e"/>
+<text x="506" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">2</text>
+<text x="480" y="290" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">按动作执行并记录：整体响度达标和真峰值</text>
+<text x="480" y="320" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">不超线</text>
+<text x="480" y="500" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f6b5e">判据：先降线性增益 2.8 dB 再做真</text>
+<text x="480" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f6b5e">峰值限幅</text>
+<rect x="852" y="156" width="372" height="440" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="852" y="156" width="372" height="10" rx="5" fill="#8a5a1f"/>
+<circle cx="904" cy="222" r="26" fill="#8a5a1f"/>
+<text x="904" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">3</text>
+<text x="878" y="290" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">按判据验收：综合响度与真峰值偏差 目标</text>
+<text x="878" y="320" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26"> ±1 LUFS 且 ≤−1 dBTP</text>
+<text x="878" y="500" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#8a5a1f">判据：带响度报告的平台交付母版</text>
+<text x="56" y="672" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#6b5e51">TVCN 原创图解 · 对照检查，发现偏差就返工 · CC BY-SA 4.0</text>
+</svg>

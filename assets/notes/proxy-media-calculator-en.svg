@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Proxy Media Size and Storage Calculat…">
+<rect width="1280" height="720" fill="#f6f1e7"/>
+<rect x="0" y="0" width="1280" height="12" fill="#b04421"/>
+<text x="56" y="74" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1b1a17">Proxy Media Size and Storage Calculat…</text>
+<text x="56" y="110" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="18" fill="#6b5e51">Decision map: task → action → acceptance</text>
+<rect x="56" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="56" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="80" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Task and limits</text>
+<circle cx="86" cy="244" r="11" fill="#b04421"/>
+<text x="86" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="108" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">two hours of 4K source with quarter-s</text>
+<text x="108" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">ize proxies</text>
+<circle cx="86" cy="382" r="11" fill="#b04421"/>
+<text x="86" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="108" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">proxy long edge stays at or below 128</text>
+<text x="108" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">0 and original timecode must be prese</text>
+<circle cx="86" cy="520" r="11" fill="#b04421"/>
+<text x="86" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="108" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">calculate total drive use for source,</text>
+<text x="108" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26"> proxies, cache and backups before th</text>
+<path d="M 432 385 L 448 385 M 442 377 L 450 385 L 442 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="454" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="454" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="478" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Key moves</text>
+<circle cx="484" cy="244" r="11" fill="#b04421"/>
+<text x="484" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="506" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Protect: number of source backups and</text>
+<text x="506" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26"> proxy usability</text>
+<circle cx="484" cy="382" r="11" fill="#b04421"/>
+<text x="484" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="506" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Cut: full-resolution transcodes and d</text>
+<text x="506" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">uplicate cache copies</text>
+<circle cx="484" cy="520" r="11" fill="#b04421"/>
+<text x="484" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="506" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Backup: generate proxies only for int</text>
+<text x="506" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">erviews and long takes, with one offl</text>
+<path d="M 830 385 L 846 385 M 840 377 L 848 385 L 840 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="852" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="852" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="876" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Acceptance</text>
+<circle cx="882" cy="244" r="11" fill="#b04421"/>
+<text x="882" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="904" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">free-drive headroom as a share of tot</text>
+<text x="904" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">al need at least 20 percent</text>
+<circle cx="882" cy="382" r="11" fill="#b04421"/>
+<text x="882" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="904" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Deliver: a storage plan table coverin</text>
+<text x="904" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">g source, proxy, cache and backups</text>
+<circle cx="882" cy="520" r="11" fill="#b04421"/>
+<text x="882" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="904" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Risk: proxies and cache filling the s</text>
+<text x="904" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">ystem drive</text>
+<text x="56" y="676" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#6b5e51">Original TVCN diagram · CC BY-SA 4.0 · not a field test</text>
+</svg>

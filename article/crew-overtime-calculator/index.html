@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
+<title>剧组超时与加班费计算器 · TVCN</title>
+<meta name="description" content="按基础日薪、标准工时 10 小时、1.5 倍延时与 2 倍深夜档计算 12 人剧组超时；示例 12 人超时 3 小时，按平均 800 元日薪得到 4320 元加班成本。">
+
+<meta name="author" content="TVCN 工具组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.tvcn.org/article/crew-overtime-calculator/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.tvcn.org/article/crew-overtime-calculator/">
+<link rel="alternate" hreflang="en" href="https://tools.tvcn.org/en/article/crew-overtime-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://tools.tvcn.org/article/crew-overtime-calculator/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="剧组超时与加班费计算器 · TVCN">
+<meta property="og:description" content="按基础日薪、标准工时 10 小时、1.5 倍延时与 2 倍深夜档计算 12 人剧组超时；示例 12 人超时 3 小时，按平均 800 元日薪得到 4320 元加班成本。">
+<meta property="og:url" content="https://tools.tvcn.org/article/crew-overtime-calculator/">
+<meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
+<meta property="og:image:alt" content="剧组超时与加班费计算器">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="剧组超时与加班费计算器 · TVCN">
+<meta name="twitter:description" content="按基础日薪、标准工时 10 小时、1.5 倍延时与 2 倍深夜档计算 12 人剧组超时；示例 12 人超时 3 小时，按平均 800 元日薪得到 4320 元加班成本。">
+<meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
+<meta name="twitter:image:alt" content="剧组超时与加班费计算器">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"剧组超时与加班费计算器","description":"按基础日薪、标准工时 10 小时、1.5 倍延时与 2 倍深夜档计算 12 人剧组超时；示例 12 人超时 3 小时，按平均 800 元日薪得到 4320 元加班成本。","image":[{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/og-cover.jpg","contentUrl":"https://tools.tvcn.org/assets/og-cover.jpg","width":1200,"height":630,"caption":"剧组超时与加班费计算器","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://tools.tvcn.org/article/crew-overtime-calculator/","publisher":{"@type":"Organization","@id":"https://tools.tvcn.org/#organization","name":"TVCN","url":"https://tools.tvcn.org/","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"剧组超时与加班费计算器","author":{"@type":"Organization","name":"TVCN 工具组","url":"https://tools.tvcn.org/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/article/crew-overtime-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":2,"name":"工具","item":"https://tools.tvcn.org/"},{"@type":"ListItem","position":3,"name":"剧组超时与加班费计算器","item":"https://tools.tvcn.org/article/crew-overtime-calculator/"}]}]}</script>
+
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="TVCN 中文" href="../../feed.xml">
+<link rel="stylesheet" href="../../assets/tokens.css?v=326b30d2">
+<link rel="stylesheet" href="../../assets/article.css?v=326b30d2">
+<link rel="stylesheet" href="../../assets/reading.css?v=326b30d2">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+</head>
+<body class="static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header">
+  <div class="static-header-inner">
+    <a class="static-brand" href="../../">TVCN<span>影像制作知识库</span></a>
+    <nav class="static-nav site-nav" aria-label="站点导航">
+      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a>
+      <a class="icon-btn search-btn" href="../../search/" aria-label="搜索全站">搜索</a>
+      <a class="icon-btn lang-btn" href="../../en/article/crew-overtime-calculator/" hreflang="en">EN</a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗">明暗</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://tools.tvcn.org/">工具</a><span>/</span><span>剧组超时与加班费计算器</span></div>
+<header class="article-hero"><p class="eyebrow">工具 / calculator</p><h1>剧组超时与加班费计算器</h1><p class="article-deck">按基础日薪、标准工时 10 小时、1.5 倍延时与 2 倍深夜档计算 12 人剧组超时；示例 12 人超时 3 小时，按平均 800 元日薪得到 4320 元加班成本。</p><div class="article-meta"><span>工具 · field-note · 进阶</span><span><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">先看结论</a></li><li><a href="#section-2">适用条件</a></li><li><a href="#section-3">决策表</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">失败与修复</a></li><li><a href="#section-7">验收清单</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">延伸阅读</a></li><li><a href="#section-10">来源与方法说明</a></li></ol></nav>
+
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<p>超时三小时看似只多一点点，但按十二个人、日薪和深夜倍率算下来，往往足以吃掉整天的机动预算。 现场条件写着：标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息；现有资源约 0 元预算、2 次排期、8 条镜头和 12 个岗位，最终交付是按岗位列出的超时成本表与次日通告。</p>
+<h2 id="section-1">先看结论</h2>
+<p>本页任务：超时三小时看似只多一点点，但按十二个人、日薪和深夜倍率算下来，往往足以吃掉整天的机动预算。 结论：先守住超时上限与关键岗位补休，用“超时成本与封顶预算差额达到≤ 预算的 10%”作为放行线；达不到就按“压到 8 人核心组并把超时控制在 2 小时内”退回并记录，不硬推到按岗位列出的超时成本表与次日通告。</p>
+<figure class="article-diagram" data-media-id="tools-crew-overtime-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/crew-overtime-calculator.svg" width="1280" height="720" alt="剧组超时与加班费计算器决策图：12 人剧组、3 小时超时的加班成本、标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息与超时成本与封顶预算差额≤ 预算的 10%的验收关系" loading="lazy" decoding="async">
+  <figcaption>看三栏从左到右：先核对12 人剧组、3 小时超时的加班成本与标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息，再看关键动作是否对齐超时上限与关键岗位补休，最后对照验收线 超时成本与封顶预算差额 ≤ 预算的 10%；任何一格对不上就返工。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-2">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">条件</th>
+<th scope="col">判定</th>
+<th scope="col">动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12 人剧组、3 小时超时的加班成本，且标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息</td>
+<td>按本页主流程执行</td>
+<td>先保超时上限与关键岗位补休</td>
+</tr>
+<tr>
+<td>预算 0 元或 2 次排期被压缩</td>
+<td>降级为最小可交付版本</td>
+<td>先砍掉可提前收工的次要空镜和重复转场</td>
+</tr>
+<tr>
+<td>拍摄前一晚的通告会不可控，或出现连续超时触发 2 倍深夜档让成本跳升</td>
+<td>停止当前方案</td>
+<td>改用压到 8 人核心组并把超时控制在 2 小时内并复测超时成本与封顶预算差额</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息</td>
+<td>先保超时上限与关键岗位补休</td>
+<td>改用压到 8 人核心组并把超时控制在 2 小时内</td>
+<td>检查超时成本与封顶预算差额是否达到≤ 预算的 10%</td>
+</tr>
+<tr>
+<td>预算 0 元或 2 次排期超限</td>
+<td>砍掉可提前收工的次要空镜和重复转场</td>
+<td>减少 8 条镜头</td>
+<td>核对按岗位列出的超时成本表与次日通告仍完整</td>
+</tr>
+<tr>
+<td>连续超时触发 2 倍深夜档让成本跳升出现</td>
+<td>暂停并复测超时成本与封顶预算差额</td>
+<td>改到拍摄前一晚的通告会重做</td>
+<td>由第二人复述超时成本与封顶预算差额结果</td>
+</tr>
+<tr>
+<td>按岗位列出的超时成本表与次日通告交付前超时成本与封顶预算差额不达标</td>
+<td>回到第 2 步修正</td>
+<td>缩小按岗位列出的超时成本表与次日通告范围</td>
+<td>按验收清单逐条打勾</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>写清任务、在预算会前算出延时与深夜两档加班费用与交付边界：按岗位列出的超时成本表与次日通告。</li>
+<li>按 0 元预算、2 次排期和 8 条镜头列出清单，标出超时上限与关键岗位补休。</li>
+<li>在拍摄前一晚的通告会执行并记录超时成本与封顶预算差额基线，同时准备压到 8 人核心组并把超时控制在 2 小时内作为备份。</li>
+<li>对照 ≤ 预算的 10% 复核超时成本与封顶预算差额，把连续超时触发 2 倍深夜档让成本跳升写进现场风险栏并指定停手条件。</li>
+<li>导出前按验收清单逐项打勾，确认按岗位列出的超时成本表与次日通告版本唯一并归档记录。</li>
+</ol>
+<h2 id="section-5">完整例子</h2>
+<p>条件：12 人剧组、3 小时超时的加班成本，预算 0 元，排期 2 次，镜头 8 条，岗位 12 个；以下是可复算的教学演练。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">演算项</th>
+<th scope="col">设定</th>
+<th scope="col">结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>任务</td>
+<td>在预算会前算出延时与深夜两档加班费用</td>
+<td>交付按岗位列出的超时成本表与次日通告</td>
+</tr>
+<tr>
+<td>约束</td>
+<td>标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息；预算 0 元 / 2 次排期 / 8 条镜头 / 12 个岗位</td>
+<td>按 ≤ 预算的 10% 验收</td>
+</tr>
+<tr>
+<td>风险</td>
+<td>连续超时触发 2 倍深夜档让成本跳升</td>
+<td>改用压到 8 人核心组并把超时控制在 2 小时内并复测超时成本与封顶预算差额</td>
+</tr>
+</tbody>
+</table></div>
+<p>复算：0 元预算、2 次排期、8 条镜头、12 个岗位，验收线为 ≤ 预算的 10%；若任一项偏差超过 10%，回到决策表按同一口径重新代入，不沿用原结论。</p>
+<h2 id="section-6">失败与修复</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">失败现象</th>
+<th scope="col">修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连续超时触发 2 倍深夜档让成本跳升导致超时成本与封顶预算差额偏离≤ 预算的 10%</td>
+<td>修复：暂停并改用压到 8 人核心组并把超时控制在 2 小时内重做，复测超时成本与封顶预算差额</td>
+</tr>
+<tr>
+<td>临时加入可提前收工的次要空镜和重复转场导致 2 次排期超期</td>
+<td>修复：删回可提前收工的次要空镜和重复转场，按超时上限与关键岗位补休重新排序</td>
+</tr>
+<tr>
+<td>按岗位列出的超时成本表与次日通告缺项或版本混用</td>
+<td>修复：按模板字段核对按岗位列出的超时成本表与次日通告并锁定一个版本导出</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>在预算会前算出延时与深夜两档加班费用在按岗位列出的超时成本表与次日通告里能一眼说明</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>标准工时 10 小时且连续工作 6 小时后必须给 30 分钟休息已写入记录，并准备了压到 8 人核心组并把超时控制在 2 小时内</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>超时成本与封顶预算差额达到≤ 预算的 10%，第二个人能复述结果</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>0 元预算与 2 次排期偏差已记录</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>8 条镜头或条目已编号并对齐交付清单</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>连续超时触发 2 倍深夜档让成本跳升出现时知道停在哪一步并会通知谁</span></label></li>
+</ul>
+<h2 id="section-8">可复用产出</h2>
+<p><a href="../../assets/templates/crew-overtime-calculator-record.zh.md" download>下载《剧组超时与加班费计算器》工作记录模板（Markdown）</a></p>
+<p>模板包含任务卡、决策记录、失败修复、验收勾选与复算栏，字段与本页演练一一对应。</p>
+<figure data-media-id="tools-crew-overtime-calculator-deep-check" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/crew-overtime-calculator-check.svg" width="1280" height="720" alt="剧组超时与加班费计算器 开工前三步核对示意图" loading="lazy" decoding="async">
+  <figcaption>对照这张三步核对图：看第 1 步的限制是否写清、第 2 步动作是否对齐超时上限与关键岗位补休，以及第 3 步的超时成本与封顶预算差额是否达到≤ 预算的 10%；发现延迟或错位就先停下重做。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-audio-mixers-musicvox" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixers-musicvox-400.webp 640w, /assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixers-musicvox-800.webp" alt="剧组超时与加班费计算器 相关场景与器材的图库示意照片（非本页实测）" width="1280" height="773" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：剧组超时与加班费计算器。 <span class="media-credit">摄影：AKX_ from Finland · CC BY 2.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：AKX_ from Finland · CC BY 2.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC-BY-2.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-9">延伸阅读</h2>
+<p>延伸阅读：<a href="https://story.tvcn.org/article/directing-nonactors/">拍不演戏的人：别让他演，给他一件事做</a>；<a href="https://post.tvcn.org/article/mix-dialogue/">对白混音：先清晰，再控制动态与掩蔽</a>；<a href="https://tvcn.org/article/case-sports-composite/">运动案例：不可重拍时刻、长焦与安全边界</a>。跨层对照上游概念、下游执行与横向工具，读完后回到本页验收清单核对。</p><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-12-17</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-tools">TVCN 工具组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<h2 id="section-10">来源与方法说明</h2>
+<ul>
+<li>[S100] <a href="https://www.afi.com/">American Film Institute：AFI 电影教育</a>。官方入口登记于 2026-12-16。用于核对电影教育项目与影片档案入口；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261212202513/https://www.afi.com/">存档快照</a></li>
+<li>[S101] <a href="https://www.bfi.org.uk/bfi-film-academy">BFI：BFI Film Academy</a>。官方入口登记于 2026-12-16。用于核对青年影像项目与制作学习路径；不替代现场测试，具体规格与条款以官网现行版本为准。 · 无公开快照（2026-12-16 查询）</li>
+<li>[S105] <a href="https://www.bafta.org/">BAFTA：BAFTA 官网</a>。官方入口登记于 2026-12-16。用于核对英国电影与电视教育项目；不替代现场测试，具体规格与条款以官网现行版本为准。 · <a href="https://web.archive.org/web/20261213174135/https://www.bafta.org/">存档快照</a></li>
+</ul>
+<p>方法说明：本页的数值、步骤与文件名是 TVCN 教学演练设定，不声称外部实测或客户项目结果；来源用于核对术语、规范与方法边界。</p></aside>
+<div class="related"><a href="https://story.tvcn.org/article/directing-nonactors/">拍不演戏的人：别让他演，给他一件事做</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://post.tvcn.org/article/mix-dialogue/">对白混音：先清晰，再控制动态与掩蔽</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://tvcn.org/article/case-sports-composite/">运动案例：不可重拍时刻、长焦与安全边界</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/budget-calculator/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/dof-calculator/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer">
+  <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+  <div class="static-footer-inner">
+    <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/image-credits/">图片来源</a> · <a href="https://tvcn.org/recent/">最近更新</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
+  </div>
+</footer>
+<nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=326b30d2" defer></script>
+</body>
+</html>

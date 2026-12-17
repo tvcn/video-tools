@@ -14,6 +14,13 @@
     <summary>用 3 天拍摄、1 台相机和 2 支镜头算清租还是买：先算租金占售价比例，再看使用天数与维护成本。</summary>
   </entry>
   <entry>
+    <title>剧组超时与加班费计算器</title>
+    <link href="https://tools.tvcn.org/article/crew-overtime-calculator/"/>
+    <id>https://tools.tvcn.org/article/crew-overtime-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>按基础日薪、标准工时 10 小时、1.5 倍延时与 2 倍深夜档计算 12 人剧组超时；示例 12 人超时 3 小时，按平均 800 元日薪得到 4320 元加班成本。</summary>
+  </entry>
+  <entry>
     <title>AI 工具链：生成、配音、渲染</title>
     <link href="https://tools.tvcn.org/article/deep-ai-toolchain/"/>
     <id>https://tools.tvcn.org/article/deep-ai-toolchain/</id>
@@ -82,6 +89,41 @@
     <id>https://tools.tvcn.org/article/deep-storage-chain/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>存储不是买一块硬盘，而是从卡到工作盘、备份盘和离线介质的一条链。</summary>
+  </entry>
+  <entry>
+    <title>场地许可与封路成本计算器</title>
+    <link href="https://tools.tvcn.org/article/location-permit-calculator/"/>
+    <id>https://tools.tvcn.org/article/location-permit-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>汇总场地方许可、物业押金、交通疏导与公众责任险 4 项费用，示例 2 天拍摄：许可 3000 元、押金 5000 元可退、疏导 2400 元、保险 1200 元，现金占用 11600 元。</summary>
+  </entry>
+  <entry>
+    <title>平台响度与真峰值计算器：先定目标再压限</title>
+    <link href="https://tools.tvcn.org/article/loudness-delivery-calculator/"/>
+    <id>https://tools.tvcn.org/article/loudness-delivery-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>按 −14 LUFS 或 −16 LUFS 目标、真峰值 −1 dBTP 与实测差值计算增益和压缩余量；示例节目 −11.2 LUFS 需衰减 2.8 dB 才能进入 −14 LUFS。</summary>
+  </entry>
+  <entry>
+    <title>代理素材体积与硬盘计算器：剪前先算清 4 项占用</title>
+    <link href="https://tools.tvcn.org/article/proxy-media-calculator/"/>
+    <id>https://tools.tvcn.org/article/proxy-media-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>按源素材码率、代理比例 1/4、镜头时长与备份份数估算硬盘占用；示例 2 小时 4K 素材、100 Mbps 原片做 1/4 代理并留 2 份备份，需预留约 900 GB。</summary>
+  </entry>
+  <entry>
+    <title>单日拍摄成本计算器：把报价拆成可核对的 6 项</title>
+    <link href="https://tools.tvcn.org/article/shoot-day-cost-calculator/"/>
+    <id>https://tools.tvcn.org/article/shoot-day-cost-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用人数、时薪、器材、场地、餐饮与交通六项算出单日拍摄成本，并自动加上 15% 的不可预见费；输入 6 人、12 小时示例得到 12840 元基准。</summary>
+  </entry>
+  <entry>
+    <title>字幕阅读速度与停留时间计算器</title>
+    <link href="https://tools.tvcn.org/article/subtitle-reading-calculator/"/>
+    <id>https://tools.tvcn.org/article/subtitle-reading-calculator/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用每行字符数、每秒字符数 CPS 与最短停留 1.2 秒计算字幕切分；示例 28 字对白按 6.5 CPS 需 4.3 秒，拆成两行 14 字各 2.2 秒仍低于 3 秒需重写。</summary>
   </entry>
   <entry>
     <title>画幅像素换算：1920×1080 裁 9:16 还剩多少像素</title>
@@ -173,47 +215,5 @@
     <id>https://tools.tvcn.org/article/tool-lighting-distance-squares/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>灯光距离翻倍亮度变成 1/4：1 米处 f/4，2 米处要开大 2 档到 f/2 才一样亮；柔光时距离也改变光的软硬，近 1 米比 2 米更柔。</summary>
-  </entry>
-  <entry>
-    <title>勘景记录工具：1 个场地 6 项 30 分钟查完</title>
-    <link href="https://tools.tvcn.org/article/tool-location-scout-sheet/"/>
-    <id>https://tools.tvcn.org/article/tool-location-scout-sheet/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>给勘景用的 1 页工具：30 分钟内记录 1 个场地的光线、电源、噪声、进出、撤场和医院 6 项，并给 1 个直接结论。</summary>
-  </entry>
-  <entry>
-    <title>监看亮度选择：1000nit 还是 2000nit 取决于环境照度</title>
-    <link href="https://tools.tvcn.org/article/tool-monitor-brightness-calc/"/>
-    <id>https://tools.tvcn.org/article/tool-monitor-brightness-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>户外监看按环境照度选亮度：树荫约 1 万 lux 选 1000nit 够用，正午阳光 5 万 lux 以上需 2000nit 并加遮光罩，同时核对电池消耗。</summary>
-  </entry>
-  <entry>
-    <title>ND 减光档位：1/1000 秒想降到 1/50 要几档</title>
-    <link href="https://tools.tvcn.org/article/tool-nd-stops-calc/"/>
-    <id>https://tools.tvcn.org/article/tool-nd-stops-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>ND 档位按每档减半算：1/1000 到 1/50 相差 20 倍，log2(20) ≈ 4.32，选 5 档 ND 后快门变 1/31，再靠 ISO 或光圈微调。</summary>
-  </entry>
-  <entry>
-    <title>拍摄日时间块工具：8 小时拍 6 场的 30 分钟块</title>
-    <link href="https://tools.tvcn.org/article/tool-shoot-day-timer/"/>
-    <id>https://tools.tvcn.org/article/tool-shoot-day-timer/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>给拍摄日排时间块用的计算工具：把 8 小时拆成 16 个 30 分钟块，先锁换场、吃饭和 6 场拍摄占用块数。</summary>
-  </entry>
-  <entry>
-    <title>存储卡可录时长：128GB 在 200Mbps 下能录多久</title>
-    <link href="https://tools.tvcn.org/article/tool-storage-time-calc/"/>
-    <id>https://tools.tvcn.org/article/tool-storage-time-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>存储卡时长把 Mbps 换成 MB/s 再除：200Mbps = 25MB/s，128GB 按 119GiB 可用算约 81 分钟；双卡备份时本机卡只算 1 份有效容量。</summary>
-  </entry>
-  <entry>
-    <title>声画偏移计算：24fps 与 23.976fps 差多少帧会飘</title>
-    <link href="https://tools.tvcn.org/article/tool-sync-drift-calc/"/>
-    <id>https://tools.tvcn.org/article/tool-sync-drift-calc/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>双系统录音采样率一致也会飘：24fps 素材按 23.976 解释，每 1000 帧差 1 帧，10 分钟约差 0.6 秒，必须在剪辑时统一帧率。</summary>
   </entry>
 </feed>

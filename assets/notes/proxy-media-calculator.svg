@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="代理素材体积与硬盘计算器：剪前先算清 4 项占用">
+<rect width="1280" height="720" fill="#f6f1e7"/>
+<rect x="0" y="0" width="1280" height="12" fill="#b04421"/>
+<text x="56" y="74" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1b1a17">代理素材体积与硬盘计算器：剪前先算清 4 项占用</text>
+<text x="56" y="110" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="18" fill="#6b5e51">决策图：任务 → 动作 → 验收</text>
+<rect x="56" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="56" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="80" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">任务与约束</text>
+<circle cx="86" cy="244" r="11" fill="#b04421"/>
+<text x="86" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="108" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">2 小时 4K 原片与 1/4 比例代理素</text>
+<text x="108" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">材</text>
+<circle cx="86" cy="382" r="11" fill="#b04421"/>
+<text x="86" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="108" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">代理长边不超过 1280 且必须保留原始时</text>
+<text x="108" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">间码</text>
+<circle cx="86" cy="520" r="11" fill="#b04421"/>
+<text x="86" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="108" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">在开机前算清原片、代理、缓存与备份的总硬盘</text>
+<text x="108" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">占用</text>
+<path d="M 432 385 L 448 385 M 442 377 L 450 385 L 442 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="454" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="454" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="478" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">关键动作</text>
+<circle cx="484" cy="244" r="11" fill="#b04421"/>
+<text x="484" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="506" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">先保：原片备份份数与代理可用性</text>
+<circle cx="484" cy="360" r="11" fill="#b04421"/>
+<text x="484" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="506" y="366" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">砍掉：全分辨率转码和重复缓存副本</text>
+<circle cx="484" cy="476" r="11" fill="#b04421"/>
+<text x="484" y="481" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="506" y="482" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">备份：只给访谈与长镜头生成代理并外接单盘冷</text>
+<text x="506" y="508" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">备</text>
+<path d="M 830 385 L 846 385 M 840 377 L 848 385 L 840 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="852" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="852" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="876" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">验收判据</text>
+<circle cx="882" cy="244" r="11" fill="#b04421"/>
+<text x="882" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="904" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">可用硬盘余量占总需求比例 ≥20%</text>
+<circle cx="882" cy="360" r="11" fill="#b04421"/>
+<text x="882" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="904" y="366" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">交付：一张含原片、代理、缓存和备份的硬盘规</text>
+<text x="904" y="392" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">划表</text>
+<circle cx="882" cy="498" r="11" fill="#b04421"/>
+<text x="882" y="503" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="904" y="504" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">风险：代理与缓存放在同一系统盘导致空间耗尽</text>
+<text x="56" y="676" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#6b5e51">TVCN 原创图解 · CC BY-SA 4.0 · 不是现场实测</text>
+</svg>

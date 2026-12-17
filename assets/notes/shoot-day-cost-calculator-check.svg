@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="单日拍摄成本计算器：把报价拆成可核对的 6 项">
+<rect width="1280" height="720" fill="#f6f1e7"/>
+<rect x="0" y="0" width="1280" height="12" fill="#1b1a17"/>
+<text x="56" y="78" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1b1a17">单日拍摄成本计算器：把报价拆成可核对的 6 项</text>
+<text x="56" y="116" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="20" fill="#b04421">开工三步核对</text>
+<rect x="56" y="156" width="372" height="440" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="56" y="156" width="372" height="10" rx="5" fill="#b04421"/>
+<circle cx="108" cy="222" r="26" fill="#b04421"/>
+<text x="108" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">1</text>
+<text x="82" y="290" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">写清任务与限制：客户要求封顶总价且当天</text>
+<text x="82" y="320" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">不能追加器材</text>
+<text x="82" y="500" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#b04421">判据：报价与六项明细差额 ≤0 元</text>
+<rect x="454" y="156" width="372" height="440" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="454" y="156" width="372" height="10" rx="5" fill="#2f6b5e"/>
+<circle cx="506" cy="222" r="26" fill="#2f6b5e"/>
+<text x="506" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">2</text>
+<text x="480" y="290" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">按动作执行并记录：人力超时与器材租金透</text>
+<text x="480" y="320" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">明列出</text>
+<text x="480" y="500" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#2f6b5e">判据：缩减到 4 人核心组并合并器材包</text>
+<rect x="852" y="156" width="372" height="440" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="852" y="156" width="372" height="10" rx="5" fill="#8a5a1f"/>
+<circle cx="904" cy="222" r="26" fill="#8a5a1f"/>
+<text x="904" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">3</text>
+<text x="878" y="290" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">按判据验收：报价与六项明细差额 ≤0 </text>
+<text x="878" y="320" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="19" fill="#2d2a26">元</text>
+<text x="878" y="500" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="17" font-weight="700" fill="#8a5a1f">判据：一张可打印的单日拍摄成本表</text>
+<text x="56" y="672" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#6b5e51">TVCN 原创图解 · 对照检查，发现偏差就返工 · CC BY-SA 4.0</text>
+</svg>

@@ -32,11 +32,12 @@
 <meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
 <meta name="twitter:image:alt" content="Sync drift math: how many frames 24fps and 23.976fps drift apart">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Sync drift math: how many frames 24fps and 23.976fps drift apart","description":"Dual-system audio can drift even with matching sample rates: interpreting 24fps footage at 23.976 shifts one frame per 1,000, about 0.6 seconds over ten minutes","image":[{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/og-cover.jpg","contentUrl":"https://tools.tvcn.org/assets/og-cover.jpg","width":1200,"height":630,"caption":"Sync drift math: how many frames 24fps and 23.976fps drift apart","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/en/image-credits/"}],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/tool-sync-drift-calc/","publisher":{"@type":"Organization","@id":"https://tools.tvcn.org/#organization","name":"TVCN","url":"https://tools.tvcn.org/","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Sync drift math: how many frames 24fps and 23.976fps drift apart","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/tool-sync-drift-calc/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Sync drift math: how many frames 24fps and 23.976fps drift apart","item":"https://tools.tvcn.org/en/article/tool-sync-drift-calc/"}]}]}</script>
+
 <link rel="manifest" href="../../../manifest.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="TVCN English" href="../../../en/feed.xml">
-<link rel="stylesheet" href="../../../assets/tokens.css?v=6863c66c">
-<link rel="stylesheet" href="../../../assets/article.css?v=6863c66c">
-<link rel="stylesheet" href="../../../assets/reading.css?v=6863c66c">
+<link rel="stylesheet" href="../../../assets/tokens.css?v=326b30d2">
+<link rel="stylesheet" href="../../../assets/article.css?v=326b30d2">
+<link rel="stylesheet" href="../../../assets/reading.css?v=326b30d2">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
 <body class="static-page">
@@ -56,9 +57,10 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Sync drift math: how many frames 24fps and 23.976fps drift apart</span></div>
-<header class="article-hero"><p class="eyebrow">Tools / Tool</p><h1>Sync drift math: how many frames 24fps and 23.976fps drift apart</h1><p class="article-deck">Dual-system audio can drift even with matching sample rates: interpreting 24fps footage at 23.976 shifts one frame per 1,000, about 0.6 seconds over ten minutes, so set one frame rate before editing.</p><div class="article-meta"><span>Tools · gear · intermediate</span><span>TVCN editors</span><span>Edited 2026-12</span></div></header><nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading controls"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text size">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Hide contents</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance</a></li><li><a href="#section-9">Same-site next reads</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Tools / Tool</p><h1>Sync drift math: how many frames 24fps and 23.976fps drift apart</h1><p class="article-deck">Dual-system audio can drift even with matching sample rates: interpreting 24fps footage at 23.976 shifts one frame per 1,000, about 0.6 seconds over ten minutes, so set one frame rate before editing.</p><div class="article-meta"><span>Tools · gear · intermediate</span><span>TVCN editors</span><span>Edited 2026-12</span></div></header><nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading controls"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text size">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Hide contents</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Deep read: limits and re-check</a></li><li><a href="#section-9">Acceptance</a></li><li><a href="#section-10">Same-site next reads</a></li></ol></nav>
 
-<article class="article-body"><p>Task: for Sync drift math: how many frames 24fps and 23.976fps drift apart, The 24 versus 23.976 frame-rate gap is 0.1%, one frame per 1,000; ten minutes at 24fps is 14,400 frames, drifting about 14.4 frames or 0.6 seconds. Read it to run four steps and recompute one numeric example.</p>
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<p>Task: for Sync drift math: how many frames 24fps and 23.976fps drift apart, The 24 versus 23.976 frame-rate gap is 0.1%, one frame per 1,000; ten minutes at 24fps is 14,400 frames, drifting about 14.4 frames or 0.6 seconds. Read it to run four steps and recompute one numeric example.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="tool-sync-drift-calc-core" data-image-nature="editorial-illustration">
@@ -66,6 +68,10 @@
   <figcaption>See drift math: 24fps in a 23.976 timeline drifts 14.4 frames, about 0.6 seconds, over ten minutes. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<figure data-media-id="tools-tool-sync-drift-calc-deep-check" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/tools-tool-sync-drift-calc-check-en-en.svg" width="1280" height="720" alt="Sync drift math: how many frames 24fps and 23.976fps drift a three-step field check diagram" loading="lazy" decoding="async">
+  <figcaption>Compare these three checks before starting: Check project frame rate; Compute expected drift. If any item is off, redo it before moving on. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 
 <h2 id="section-2">Start with the answer</h2>
 <p>Answer: The 24 versus 23.976 frame-rate gap is 0.1%, one frame per 1,000; ten minutes at 24fps is 14,400 frames, drifting about 14.4 frames or 0.6 seconds.</p>
@@ -139,7 +145,11 @@
 <li>Symptom: Compute expected drift: duration in seconds x frame rate x 0 leaves no checkable record; Cause: Step 2 inputs and criteria were skipped; Fix: Redo step 2 with one input, one calculation and one retest.</li>
 <li>Symptom: Clap-check head and tail: clap once at the start and again n leaves no checkable record; Cause: Step 3 inputs and criteria were skipped; Fix: Redo step 3 with one input, one calculation and one retest.</li>
 </ul>
-<h2 id="section-8">Acceptance</h2>
+<h2 id="section-8">Deep read: limits and re-check</h2>
+<p>Before using the steps above in the field, confirm they still hold. Go through the conditions section item by item; if duration, crew size, gear specification or material count changes, put the new values back into the worked example and recalculate instead of reusing the old verdict.</p>
+<p>The first decision-table row describes "Sync drift math: how many frames 24fps and 23.976fps drift apart step 1: Check project frame rate: confirm the sequence frame rate matches the drifts off target", with "Stop at step 1, check inputs and logged evidence before continuing" as the first action and "Redo step 1 and record one recomputable result" as the check. If what you observe differs from that row, stop at the check and record the gap in the template before continuing.</p>
+<p>The typical failure on this page is "Skipping the input and scope check in step one and going straight to execution". Treat it as a pre-start check rather than a post-delivery repair. For acceptance, start with "Step 1 done: Check project frame rate: confirm the sequence frame rate matches the camera; never mix 24 and 23.976 in one sequence." and note the date, conditions and observed result while running "Check project frame rate: confirm the sequence frame rate matches the camera; never mix 24 and 23.976 in one sequence.". If any of the three items does not match, return to step one and write down why.</p>
+<h2 id="section-9">Acceptance</h2>
 <ul>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 1 done: Check project frame rate: confirm the sequence frame rate matches the camera; never mix 24 and 23.976 in one sequence.</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 2 done: Compute expected drift: duration in seconds x frame rate x 0.001 gives drifted frames; ten minutes at 24fps is 600 x 24 x 0.001 = 14.4 frames.</span></label></li>
@@ -147,9 +157,13 @@
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Step 4 done: Correct or relink: if drift exceeds one and a half frames, reinterpret footage at the correct frame rate or regenerate matching proxies and relink.</span></label></li>
 <li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Recompute the worked example once and retest within the stated tolerance</span></label></li>
 </ul>
-<h2 id="section-9">Same-site next reads</h2>
+<h2 id="section-10">Same-site next reads</h2>
 <p><a href="../tool-monitor-brightness-calc/">Monitor brightness: choosing 1,000 or 2,000 nits from ambient light</a> · <a href="../tool-crew-rate-calc/">Small-crew quoting: pricing three people for two shoot days without losing money</a></p>
-<p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p>Further reading: <a href="https://tools.tvcn.org/en/article/call-sheet/">Call sheet</a> · <a href="https://tools.tvcn.org/en/article/budget-map/">Budget map</a></p>
+<figure class="article-photo" data-media-id="photo-tools-sennheiser-evolution-wireless-handheld-microphon" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-sennheiser-evolution-wireless-handheld-microphon-400.webp 640w, /assets/media/derived/photo-tools-sennheiser-evolution-wireless-handheld-microphon-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-sennheiser-evolution-wireless-handheld-microphon-800.webp" alt="Licensed stock context photo related to Sync drift math: how many frames 24fps and 23.976fps drift apart (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Sync drift math: how many frames 24fps and 23.976fps drift apart. <span class="media-credit">Photo: A S M Jobaer · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span> <span class="fig-nature">Licensed photograph for scene context, not a test performed here.</span><span class="media-credit">Photo: A S M Jobaer · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>Image note.</strong> This page may contain licensed photographs for scene context and original explanatory diagrams. Photographs are not evidence of a test performed here, and diagrams are not measured results. Credits and licenses appear in the captions.</p></article>
 <aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">Author and exercise note</p><span class="mono">2026-12-16</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN editors</p></div><div><b>Nature</b><p>TVCN editorial content; experience notes cover only the stated conditions and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and values follow the page source block and original references.</p></div></div></aside>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
@@ -159,6 +173,7 @@
 </div><nav class="article-pager" aria-label="Article navigation">
     <a href="../../../en/article/tool-storage-time-calc/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <button type="button" class="copy-link" data-copy-cite>Copy citation</button>
     <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">Report an issue</a>
     <a href="../../../en/article/tool-tripod-load-calc/">Next →</a>
   </nav>
@@ -172,6 +187,6 @@
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
-<script src="../../../assets/static-ui.en.js?v=6863c66c" defer></script>
+<script src="../../../assets/static-ui.en.js?v=326b30d2" defer></script>
 </body>
 </html>

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
+<title>Platform Loudness and True-Peak Calculator · TVCN</title>
+<meta name="description" content="From a -14 LUFS or -16 LUFS target, a -1 dBTP ceiling and measured values, calculate gain and headroom; a -11.2 LUFS programme needs a 2.8 dB cut to reach -14 L">
+
+<meta name="author" content="TVCN Tools Desk">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://tools.tvcn.org/en/article/loudness-delivery-calculator/">
+<link rel="alternate" hreflang="zh-CN" href="https://tools.tvcn.org/article/loudness-delivery-calculator/">
+<link rel="alternate" hreflang="en" href="https://tools.tvcn.org/en/article/loudness-delivery-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://tools.tvcn.org/article/loudness-delivery-calculator/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Platform Loudness and True-Peak Calculator · TVCN">
+<meta property="og:description" content="From a -14 LUFS or -16 LUFS target, a -1 dBTP ceiling and measured values, calculate gain and headroom; a -11.2 LUFS programme needs a 2.8 dB cut to reach -14 L">
+<meta property="og:url" content="https://tools.tvcn.org/en/article/loudness-delivery-calculator/">
+<meta property="og:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
+<meta property="og:image:alt" content="Platform Loudness and True-Peak Calculator">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Platform Loudness and True-Peak Calculator · TVCN">
+<meta name="twitter:description" content="From a -14 LUFS or -16 LUFS target, a -1 dBTP ceiling and measured values, calculate gain and headroom; a -11.2 LUFS programme needs a 2.8 dB cut to reach -14 L">
+<meta name="twitter:image" content="https://tools.tvcn.org/assets/og-cover.jpg">
+<meta name="twitter:image:alt" content="Platform Loudness and True-Peak Calculator">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Platform Loudness and True-Peak Calculator","description":"From a -14 LUFS or -16 LUFS target, a -1 dBTP ceiling and measured values, calculate gain and headroom; a -11.2 LUFS programme needs a 2.8 dB cut to reach -14 L","image":[{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/og-cover.jpg","contentUrl":"https://tools.tvcn.org/assets/og-cover.jpg","width":1200,"height":630,"caption":"Platform Loudness and True-Peak Calculator","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/en/image-credits/"}],"inLanguage":"en","url":"https://tools.tvcn.org/en/article/loudness-delivery-calculator/","publisher":{"@type":"Organization","@id":"https://tools.tvcn.org/#organization","name":"TVCN","url":"https://tools.tvcn.org/","logo":{"@type":"ImageObject","url":"https://tools.tvcn.org/assets/icon-512.png"}},"headline":"Platform Loudness and True-Peak Calculator","author":{"@type":"Organization","name":"TVCN Tools Desk","url":"https://tools.tvcn.org/en/about/#desk-tools"},"mainEntityOfPage":"https://tools.tvcn.org/en/article/loudness-delivery-calculator/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Platform Loudness and True-Peak Calculator","item":"https://tools.tvcn.org/en/article/loudness-delivery-calculator/"}]}]}</script>
+
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="TVCN English" href="../../../en/feed.xml">
+<link rel="stylesheet" href="../../../assets/tokens.css?v=326b30d2">
+<link rel="stylesheet" href="../../../assets/article.css?v=326b30d2">
+<link rel="stylesheet" href="../../../assets/reading.css?v=326b30d2">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+</head>
+<body class="static-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header">
+  <div class="static-header-inner">
+    <a class="static-brand" href="../../../en/">TVCN<span>Video Production Knowledge</span></a>
+    <nav class="static-nav site-nav" aria-label="Site navigation">
+      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">History</a>
+      <a class="icon-btn search-btn" href="../../../en/search/" aria-label="Search the library">Search</a>
+      <a class="icon-btn lang-btn" href="../../../article/loudness-delivery-calculator/" hreflang="zh-CN">中文</a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">Theme</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://tools.tvcn.org/">Tools</a><span>/</span><span>Platform Loudness and True-Peak Calculator</span></div>
+<header class="article-hero"><p class="eyebrow">Tools / calculator</p><h1>Platform Loudness and True-Peak Calculator</h1><p class="article-deck">From a -14 LUFS or -16 LUFS target, a -1 dBTP ceiling and measured values, calculate gain and headroom; a -11.2 LUFS programme needs a 2.8 dB cut to reach -14 LUFS.</p><div class="article-meta"><span>Tools · field-note · beginner</span><span><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></span><span>Edited 2026-12</span></div></header><nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading controls"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text size">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Hide contents</button></div></div><ol><li><a href="#section-1">Conclusion</a></li><li><a href="#section-2">Scope and limits</a></li><li><a href="#section-3">Decision table</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Failures and fixes</a></li><li><a href="#section-7">Acceptance checklist</a></li><li><a href="#section-8">Reusable template</a></li><li><a href="#section-9">Further reading</a></li><li><a href="#section-10">Sources and method</a></li></ol></nav>
+
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<p>The most common delivery rejection is loudness rather than picture, so target, measurement and gain offset must be calculated together. The field conditions are: dialogue clarity cannot change and only linear gain plus light limiting are allowed. Available resources are about 0 CNY, 1 schedule slots, 8 shots and 2 crew positions, with a platform master with a loudness report as the final deliverable.</p>
+<h2 id="section-1">Conclusion</h2>
+<p>Task on this page: The most common delivery rejection is loudness rather than picture, so target, measurement and gain offset must be calculated together. Verdict: protect meeting integrated loudness and staying below true-peak ceiling first and use integrated loudness and true-peak offset reaching target within 1 LUFS and peak at or below -1 dBTP as the release line; when it fails, fall back to apply 2.8 dB linear reduction first, then true-peak limiting and log the gap instead of forcing a platform master with a loudness report.</p>
+<figure class="article-diagram" data-media-id="tools-loudness-delivery-calculator-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/loudness-delivery-calculator-en.svg" width="1280" height="720" alt="Decision map for Platform Loudness and True-Peak Calculator: a 60-second cut measuring -11.2 LUFS and -0.3 dBTP, dialogue clarity cannot change and only linear gain plus light limiting are allowed and the integrated loudness and true-peak offset acceptance line target within 1 LUFS and peak at or below -1 dBTP" loading="lazy" decoding="async">
+  <figcaption>Read the three columns from left to right: check a 60-second cut measuring -11.2 LUFS and -0.3 dBTP and the limit dialogue clarity cannot change and only linear gain plus light limiting are allowed, compare whether the key moves align with meeting integrated loudness and staying below true-peak ceiling, then check integrated loudness and true-peak offset at target within 1 LUFS and peak at or below -1 dBTP; redo any box that does not match. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-2">Scope and limits</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Condition</th>
+<th scope="col">Verdict</th>
+<th scope="col">Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a 60-second cut measuring -11.2 LUFS and -0.3 dBTP with dialogue clarity cannot change and only linear gain plus light limiting are allowed</td>
+<td>Run the main workflow on this page</td>
+<td>Protect meeting integrated loudness and staying below true-peak ceiling</td>
+</tr>
+<tr>
+<td>Budget 0 CNY or 1 schedule slots compressed</td>
+<td>Downgrade to the minimum deliverable</td>
+<td>Cut heavy compression and loudness-war boosts</td>
+</tr>
+<tr>
+<td>the mastering check in the mixing room becomes uncontrollable or watching RMS instead of LUFS and triggering platform attenuation appears</td>
+<td>Stop the current plan</td>
+<td>Switch to apply 2.8 dB linear reduction first, then true-peak limiting and retest integrated loudness and true-peak offset</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Decision table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Situation</th>
+<th scope="col">Priority action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dialogue clarity cannot change and only linear gain plus light limiting are allowed</td>
+<td>Protect meeting integrated loudness and staying below true-peak ceiling</td>
+<td>Switch to apply 2.8 dB linear reduction first, then true-peak limiting</td>
+<td>Check whether integrated loudness and true-peak offset meets target within 1 LUFS and peak at or below -1 dBTP</td>
+</tr>
+<tr>
+<td>Budget 0 CNY or 1 schedule slots overrun</td>
+<td>Cut heavy compression and loudness-war boosts</td>
+<td>Reduce to 8 shots</td>
+<td>Confirm a platform master with a loudness report is still complete</td>
+</tr>
+<tr>
+<td>watching RMS instead of LUFS and triggering platform attenuation appears</td>
+<td>Pause and retest integrated loudness and true-peak offset</td>
+<td>Redo at the mastering check in the mixing room</td>
+<td>Have a second person restate integrated loudness and true-peak offset</td>
+</tr>
+<tr>
+<td>integrated loudness and true-peak offset fails before delivering a platform master with a loudness report</td>
+<td>Return to step 2 and fix</td>
+<td>Shrink the scope of a platform master with a loudness report</td>
+<td>Tick the acceptance checklist item by item</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li>State the task, bring programme loudness to the platform target while keeping at least 1 dB true-peak headroom and delivery boundary: a platform master with a loudness report.</li>
+<li>List the plan against 0 CNY, 1 schedule slots and 8 shots, marking meeting integrated loudness and staying below true-peak ceiling.</li>
+<li>Work at the mastering check in the mixing room and record a baseline for integrated loudness and true-peak offset while preparing apply 2.8 dB linear reduction first, then true-peak limiting as backup.</li>
+<li>Check integrated loudness and true-peak offset against target within 1 LUFS and peak at or below -1 dBTP, log watching RMS instead of LUFS and triggering platform attenuation in the risk column and name the stop condition.</li>
+<li>Before export, tick every acceptance item, confirm one version of a platform master with a loudness report and archive the record.</li>
+</ol>
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: a 60-second cut measuring -11.2 LUFS and -0.3 dBTP, budget 0 CNY, 1 schedule slots, 8 shots and 2 crew positions; this is a recomputable teaching exercise.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Item</th>
+<th scope="col">Setting</th>
+<th scope="col">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Task</td>
+<td>bring programme loudness to the platform target while keeping at least 1 dB true-peak headroom</td>
+<td>Deliver a platform master with a loudness report</td>
+</tr>
+<tr>
+<td>Limit</td>
+<td>dialogue clarity cannot change and only linear gain plus light limiting are allowed; 0 CNY / 1 schedule slots / 8 shots / 2 positions</td>
+<td>Accept at target within 1 LUFS and peak at or below -1 dBTP</td>
+</tr>
+<tr>
+<td>Risk</td>
+<td>watching RMS instead of LUFS and triggering platform attenuation</td>
+<td>Switch to apply 2.8 dB linear reduction first, then true-peak limiting and retest integrated loudness and true-peak offset</td>
+</tr>
+</tbody>
+</table></div>
+<p>Recalculate: 8 shots, 1 checks, 2 positions, a target within 1 LUFS and peak at or below -1 dBTP acceptance line and a 10 percent tolerance; if any value drifts past 10 percent, re-enter the decision table instead of keeping the old verdict.</p>
+<h2 id="section-6">Failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">Failure</th>
+<th scope="col">Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>watching RMS instead of LUFS and triggering platform attenuation pushing integrated loudness and true-peak offset away from target within 1 LUFS and peak at or below -1 dBTP</td>
+<td>Fix: pause, redo with apply 2.8 dB linear reduction first, then true-peak limiting and retest integrated loudness and true-peak offset</td>
+</tr>
+<tr>
+<td>Adding heavy compression and loudness-war boosts late pushes 1 schedule slots over</td>
+<td>Fix: remove heavy compression and loudness-war boosts and reorder around meeting integrated loudness and staying below true-peak ceiling</td>
+</tr>
+<tr>
+<td>a platform master with a loudness report is missing items or mixes versions</td>
+<td>Fix: check a platform master with a loudness report against template fields and export one locked version</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">Acceptance checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>bring programme loudness to the platform target while keeping at least 1 dB true-peak headroom is clear at a glance in a platform master with a loudness report</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>dialogue clarity cannot change and only linear gain plus light limiting are allowed is recorded and apply 2.8 dB linear reduction first, then true-peak limiting is ready</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>integrated loudness and true-peak offset meets target within 1 LUFS and peak at or below -1 dBTP and a second person can restate it</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Deviations from 0 CNY and 1 schedule slots are logged</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>All 8 shots or items are numbered against the delivery list</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>When watching RMS instead of LUFS and triggering platform attenuation appears, the team knows where to stop and whom to tell</span></label></li>
+</ul>
+<h2 id="section-8">Reusable template</h2>
+<p><a href="../../../assets/templates/loudness-delivery-calculator-record.en.md" download>Download the Platform Loudness and True-Peak Calculator work record template (Markdown)</a></p>
+<p>The template covers the task card, decision log, failure fixes, acceptance ticks and recalculation row, matching the fields on this page.</p>
+<figure data-media-id="tools-loudness-delivery-calculator-deep-check" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/loudness-delivery-calculator-check-en.svg" width="1280" height="720" alt="Platform Loudness and True-Peak Calculator three-step check diagram" loading="lazy" decoding="async">
+  <figcaption>Compare this three-step check map: look at whether step 1 states the limit, step 2 aligns with meeting integrated loudness and staying below true-peak ceiling, and step 3 reaches integrated loudness and true-peak offset at target within 1 LUFS and peak at or below -1 dBTP; if you see drift or a mismatch, stop and redo. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-tools-audio-mixer-close-up" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-tools-audio-mixer-close-up-400.webp 640w, /assets/media/derived/photo-tools-audio-mixer-close-up-800.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-tools-audio-mixer-close-up-800.webp" alt="Licensed stock context photo related to Platform Loudness and True-Peak Calculator (not a test of this page)" width="1280" height="854" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>Stock/documentary context photo, not a test of this page: Platform Loudness and True-Peak Calculator. <span class="media-credit">Photo: Lchader · CC BY SA 4.0 · Wikimedia Commons · Licence and source: <a href="https://tvcn.org/en/image-credits/">Image credits</a></span> <span class="fig-nature">Licensed photograph for scene context, not a test performed here.</span><span class="media-credit">Photo: Lchader · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-9">Further reading</h2>
+<p>Further reading: <a href="https://story.tvcn.org/article/child-actors/">Directing Children: Give a Task, Not a Line Reading</a>; <a href="https://post.tvcn.org/article/qc/">QC: Black Frames, Frozen Frames, Dead Audio</a>; <a href="https://tvcn.org/article/case-food-composite/">Food case: colour, freshness and thirty seconds</a>. Compare the upstream concept, downstream execution and lateral tool, then return to this checklist.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside><p class="media-disclosure"><strong>Image note.</strong> This page may contain licensed photographs for scene context and original explanatory diagrams. Photographs are not evidence of a test performed here, and diagrams are not measured results. Credits and licenses appear in the captions.</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">Author and exercise note</p><span class="mono">2026-12-17</span></div><div class="article-credit-grid"><div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-tools">TVCN Tools Desk</a></p></div><div><b>Nature</b><p>TVCN editorial content; experience notes cover only the stated conditions and do not replace field testing.</p></div><div><b>Limits</b><p>Methods and values follow the page source block and original references.</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
+<p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<h2 id="section-10">Sources and method</h2>
+<ul>
+<li>[S100] <a href="https://www.afi.com/">American Film Institute: AFI film education</a>. Official entry checked on 2026-12-16 for film education programmes and archive entry points; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261212202513/https://www.afi.com/</li>
+<li>[S101] <a href="https://www.bfi.org.uk/bfi-film-academy">BFI: BFI Film Academy</a>. Official entry checked on 2026-12-16 for youth film programmes and production learning paths; it does not replace a field test and current terms on the official site govern. · No public snapshot (checked 2026-12-16)</li>
+<li>[S105] <a href="https://www.bafta.org/">BAFTA: official site</a>. Official entry checked on 2026-12-16 for UK film and television education programmes; it does not replace a field test and current terms on the official site govern. · Archived snapshot: https://web.archive.org/web/20261213174135/https://www.bafta.org/</li>
+</ul>
+<p>Method: the figures, steps and file names on this page are TVCN teaching exercise settings, not external field tests or client results; sources are used to check terms, norms and method boundaries.</p></aside>
+<div class="related"><a href="https://story.tvcn.org/en/article/child-actors/">Directing Children: Give a Task, Not a Line Reading</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://post.tvcn.org/en/article/qc/">QC: Black Frames, Frozen Frames, Dead Audio</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://tvcn.org/en/article/case-food-composite/">Food case: colour, freshness and thirty seconds</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/location-permit-calculator/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <button type="button" class="copy-link" data-copy-cite>Copy citation</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">Report an issue</a>
+    <a href="../../../en/article/nd-calculator/">Next →</a>
+  </nav>
+</main>
+<footer class="static-footer">
+  <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
+  <div class="static-footer-inner">
+    <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/image-credits/">Image credits</a> · <a href="https://tvcn.org/en/recent/">Recent</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Ftools" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
+  </div>
+</footer>
+<nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+<script src="../../../assets/static-ui.en.js?v=326b30d2" defer></script>
+</body>
+</html>

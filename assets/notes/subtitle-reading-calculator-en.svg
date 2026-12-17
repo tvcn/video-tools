@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Subtitle Reading Speed and Dwell Time…">
+<rect width="1280" height="720" fill="#f6f1e7"/>
+<rect x="0" y="0" width="1280" height="12" fill="#b04421"/>
+<text x="56" y="74" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1b1a17">Subtitle Reading Speed and Dwell Time…</text>
+<text x="56" y="110" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="18" fill="#6b5e51">Decision map: task → action → acceptance</text>
+<rect x="56" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="56" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="80" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Task and limits</text>
+<circle cx="86" cy="244" r="11" fill="#b04421"/>
+<text x="86" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="108" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">a 28-character Chinese dialogue subti</text>
+<text x="108" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">tle</text>
+<circle cx="86" cy="382" r="11" fill="#b04421"/>
+<text x="86" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="108" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">a line stays under 16 Chinese charact</text>
+<text x="108" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">ers and dwell is never below 1.2 seco</text>
+<circle cx="86" cy="520" r="11" fill="#b04421"/>
+<text x="86" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="108" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">calculate dwell time per subtitle and</text>
+<text x="108" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26"> decide whether to rewrite or split</text>
+<path d="M 432 385 L 448 385 M 442 377 L 450 385 L 442 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="454" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="454" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="478" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Key moves</text>
+<circle cx="484" cy="244" r="11" fill="#b04421"/>
+<text x="484" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="506" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Protect: reading speed, complete mean</text>
+<text x="506" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">ing and alignment with cuts</text>
+<circle cx="484" cy="382" r="11" fill="#b04421"/>
+<text x="484" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="506" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Cut: meaningless filler words and sen</text>
+<text x="506" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">tences crossing a camera cut</text>
+<circle cx="484" cy="520" r="11" fill="#b04421"/>
+<text x="484" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="506" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Backup: rewrite the core meaning into</text>
+<text x="506" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26"> two 12-character subtitles</text>
+<path d="M 830 385 L 846 385 M 840 377 L 848 385 L 840 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="852" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="852" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="876" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Acceptance</text>
+<circle cx="882" cy="244" r="11" fill="#b04421"/>
+<text x="882" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="904" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">characters per second and dwell time </text>
+<text x="904" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">per subtitle CPS at or below 6.5 and </text>
+<circle cx="882" cy="382" r="11" fill="#b04421"/>
+<text x="882" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="904" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Deliver: an SRT subtitle sheet that p</text>
+<text x="904" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">asses reading-speed checks</text>
+<circle cx="882" cy="520" r="11" fill="#b04421"/>
+<text x="882" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="904" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Risk: word-for-word timing forcing on</text>
+<text x="904" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">e subtitle across two shots</text>
+<text x="56" y="676" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#6b5e51">Original TVCN diagram · CC BY-SA 4.0 · not a field test</text>
+</svg>

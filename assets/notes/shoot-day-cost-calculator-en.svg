@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Shoot-Day Cost Calculator: Six Verifi…">
+<rect width="1280" height="720" fill="#f6f1e7"/>
+<rect x="0" y="0" width="1280" height="12" fill="#b04421"/>
+<text x="56" y="74" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="34" font-weight="700" fill="#1b1a17">Shoot-Day Cost Calculator: Six Verifi…</text>
+<text x="56" y="110" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="18" fill="#6b5e51">Decision map: task → action → acceptance</text>
+<rect x="56" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="56" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="80" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Task and limits</text>
+<circle cx="86" cy="244" r="11" fill="#b04421"/>
+<text x="86" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="108" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">a single-day quote for six crew over </text>
+<text x="108" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">12 hours</text>
+<circle cx="86" cy="382" r="11" fill="#b04421"/>
+<text x="86" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="108" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">the client demands a capped total and</text>
+<text x="108" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26"> no same-day gear add-ons</text>
+<circle cx="86" cy="520" r="11" fill="#b04421"/>
+<text x="86" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="108" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">break the quote into six checkable co</text>
+<text x="108" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">sts and reserve 15 percent contingenc</text>
+<path d="M 432 385 L 448 385 M 442 377 L 450 385 L 442 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="454" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="454" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="478" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Key moves</text>
+<circle cx="484" cy="244" r="11" fill="#b04421"/>
+<text x="484" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="506" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Protect: transparent overtime labour </text>
+<text x="506" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">and gear rental lines</text>
+<circle cx="484" cy="382" r="11" fill="#b04421"/>
+<text x="484" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="506" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Cut: low-value decorative lights and </text>
+<text x="506" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">duplicate transition gear</text>
+<circle cx="484" cy="520" r="11" fill="#b04421"/>
+<text x="484" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="506" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Backup: reduce to a four-person core </text>
+<text x="506" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">crew and merged gear kits</text>
+<path d="M 830 385 L 846 385 M 840 377 L 848 385 L 840 393" stroke="#b04421" stroke-width="3" fill="none"/>
+<rect x="852" y="146" width="372" height="478" rx="18" fill="#fffdf8" stroke="#d8cdbd" stroke-width="2"/>
+<rect x="852" y="146" width="372" height="62" rx="18" fill="#1b1a17"/>
+<text x="876" y="186" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="24" font-weight="700" fill="#f6f1e7">Acceptance</text>
+<circle cx="882" cy="244" r="11" fill="#b04421"/>
+<text x="882" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">1</text>
+<text x="904" y="250" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">gap between quote and six-line sum 0 </text>
+<text x="904" y="276" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">CNY or less</text>
+<circle cx="882" cy="382" r="11" fill="#b04421"/>
+<text x="882" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">2</text>
+<text x="904" y="388" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Deliver: one printable shoot-day cost</text>
+<text x="904" y="414" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26"> sheet</text>
+<circle cx="882" cy="520" r="11" fill="#b04421"/>
+<text x="882" y="525" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fffdf8">3</text>
+<text x="904" y="526" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">Risk: overtime and venue extension pu</text>
+<text x="904" y="552" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#2d2a26">shing past the cap</text>
+<text x="56" y="676" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" fill="#6b5e51">Original TVCN diagram · CC BY-SA 4.0 · not a field test</text>
+</svg>
