@@ -11,8 +11,11 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/article.css?v=20261127">
+<link rel="stylesheet" href="/assets/tokens.css?v=f94e6500">
+<link rel="stylesheet" href="/assets/article.css?v=f94e6500">
+<link rel="stylesheet" href="/assets/reading.css?v=f94e6500">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+<script>document.addEventListener('DOMContentLoaded',function(){var p=document.getElementById('missing-path');if(p)p.textContent=location.pathname+location.search});</script>
 </head>
 <body class="static-page">
 <a class="skip-link" href="#main">跳到正文</a>
@@ -20,7 +23,7 @@
   <div class="static-header-inner">
     <a class="static-brand" href="/">TVCN<span>影像制作知识库</span></a>
     <nav class="static-nav site-nav" aria-label="站点导航">
-      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main" aria-current="page">主站</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a>
+      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a>
       <a class="icon-btn search-btn" href="/search/" aria-label="搜索全站">搜索</a>
       <a class="icon-btn lang-btn" href="/en/" hreflang="en">EN</a>
       <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗">明暗</button>
@@ -28,41 +31,33 @@
   </div>
 </header>
 <main id="main" class="static-main" tabindex="-1">
-  <div class="wrap">
+<div class="wrap">
     <header class="page-head">
       <p class="eyebrow">404 / NOT FOUND</p>
       <h1>这个页面不存在</h1>
-      <p>地址可能已经变更，或内容并入了别的页面。从首页、搜索或全部文章继续。</p>
+      <p>地址可能已经变更，或内容并入了别的页面。用下面的搜索框查一下，或从热门入口继续。</p>
     </header>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="/">回到首页</a>
-      <a class="btn btn-ghost" href="/search/">搜索知识库</a>
-      <a class="btn btn-ghost" href="/articles/">浏览全部文章</a>
-    </div>
+    <form class="search-shell" action="/search/" method="get" role="search" aria-label="搜索全站">
+      <label class="search-box">
+        <input type="search" name="q" placeholder="搜索文章、术语、工具或片型，例如：三幕、手持、LUT" aria-label="搜索全站" autocomplete="off" spellcheck="false">
+        <button class="btn btn-primary" type="submit">搜索</button>
+      </label>
+    </form>
     <p class="article-meta">请求地址：<span id="missing-path"></span></p>
-    <nav class="site-links" aria-label="站点导航">
-      <a href="https://tvcn.org/" data-site-nav="main">主站</a>
-      <a href="https://story.tvcn.org/" data-site-nav="story">故事</a>
-      <a href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a>
-      <a href="https://post.tvcn.org/" data-site-nav="post">后期</a>
-      <a href="https://ai.tvcn.org/" data-site-nav="ai">AI</a>
-      <a href="https://animation.tvcn.org/" data-site-nav="animation">动画</a>
-      <a href="https://formats.tvcn.org/" data-site-nav="formats">片型</a>
-      <a href="https://tools.tvcn.org/" data-site-nav="tools">工具</a>
-      <a href="https://context.tvcn.org/" data-site-nav="context">影像史</a>
-    </nav>
+    <section class="notfound-section" aria-labelledby="popular-title">
+      <div class="section-head"><div><p class="eyebrow">POPULAR / 热门入口</p><h2 id="popular-title">从这里继续</h2></div></div>
+      <div class="grid-4 popular-grid"><a class="card" href="https://tvcn.org/paths/"><div class="card-kicker">PATHS / 路径</div><h3>学习路径</h3><p>20 条从入门到交付的路线，每一步都有可勾选节点。</p><div class="card-arrow">打开 →</div></a><a class="card" href="/articles/"><div class="card-kicker">LIBRARY / 文章</div><h3>全部文章</h3><p>按分站、类型和阶段筛选全部中英双语指南。</p><div class="card-arrow">打开 →</div></a><a class="card" href="https://tvcn.org/glossary/"><div class="card-kicker">GLOSSARY / 术语</div><h3>术语表</h3><p>镜头、剪辑、声音与 AI 的常用术语和口径。</p><div class="card-arrow">打开 →</div></a><a class="card" href="https://tvcn.org/topics/"><div class="card-kicker">TOPICS / 主题</div><h3>按主题找</h3><p>从故事、拍摄到发行，按问题而不是站名找答案。</p><div class="card-arrow">打开 →</div></a></div>
+    </section>
   </div>
 </main>
 <footer class="static-footer">
-  <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main" aria-current="page">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+  <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="https://tvcn.org/topics/">主题</a> · <a href="/search/">搜索</a> · <a href="/">TVCN</a> · 2026-11-25</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/image-credits/">图片来源</a> · <a href="https://tvcn.org/recent/">最近更新</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Ftools" rel="nofollow">交互版</a> · <a href="/search/">搜索</a> · <a href="/">TVCN</a> · 2026-12-17</span>
   </div>
 </footer>
-<nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main" aria-current="page">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
-<script>(function(){var p=document.getElementById('missing-path');if(p)p.textContent=location.pathname+location.search})();</script>
-<script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
-<script>(function(){var h=location.hostname.replace(/^www\./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
+<nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools" aria-current="page">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+<script src="/assets/static-ui.zh.js?v=f94e6500" defer></script>
 </body>
 </html>
